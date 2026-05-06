@@ -1,0 +1,2501 @@
+﻿movie_id,movie_title,similar_movie_id,similar_movie_title,cosine_score,rank
+1,Săn Mạng,118,Mùa Săn,0.298592,1
+1,Săn Mạng,292,Cuộc Chiến Đa Vũ Trụ,0.292711,2
+1,Săn Mạng,344,Sirat: Chuyến Đi Bão Cát,0.287632,3
+1,Săn Mạng,224,Mèo Đi Hia: Điều Ước Cuối Cùng,0.284111,4
+1,Săn Mạng,457,Biệt Tích - Ghosted,0.276037,5
+2,Phim Super Mario Thiên Hà,138,Một bộ phim Minecraft,0.374425,1
+2,Phim Super Mario Thiên Hà,447,Học Viện Anh Hùng: You're Next,0.357277,2
+2,Phim Super Mario Thiên Hà,193,Cuộc phiêu lưu trong giấc mộng,0.351034,3
+2,Phim Super Mario Thiên Hà,253,Chiến Binh Báo Đen: Wakanda Bất Diệt,0.322271,4
+2,Phim Super Mario Thiên Hà,292,Cuộc Chiến Đa Vũ Trụ,0.307276,5
+3,Cuộc phiêu lưu biến hóa,193,Cuộc phiêu lưu trong giấc mộng,0.387826,1
+3,Cuộc phiêu lưu biến hóa,459,PAW Patrol: Phim Siêu Đẳng,0.374635,2
+3,Cuộc phiêu lưu biến hóa,405,Pinocchio and the Water of Life,0.366172,3
+3,Cuộc phiêu lưu biến hóa,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.365642,4
+3,Cuộc phiêu lưu biến hóa,12,"Tuyển Thủ Dê: ""Mùi"" Vị Chiến Thắng",0.346511,5
+4,Cứu,125,Robot Hoang Dã,0.355879,1
+4,Cứu,284,Cá Voi Sát Thủ,0.329439,2
+4,Cứu,409,Mật Danh: Kế Toán 2,0.311406,3
+4,Cứu,210,Suicide Squad: Điệp Vụ Cảm Tử,0.299297,4
+4,Cứu,389,Sát Nhân Giấu Mặt: Chương 1,0.297159,5
+5,Michael,407,Elvis,0.432601,1
+5,Michael,92,Michael Jackson: Faking It,0.328407,2
+5,Michael,262,Làn Sóng Mới,0.310622,3
+5,Michael,465,Mượn Hồn Đoạt Xác,0.302595,4
+5,Michael,289,Cuộc Sống Nhiệm Màu,0.300218,5
+6,Твоё сердце будет разбито,127,Дур тачаалын эрэлд,1.0,1
+6,Твоё сердце будет разбито,131,Donselya,1.0,2
+6,Твоё сердце будет разбито,199,Beauty from Pain,1.0,3
+6,Твоё сердце будет разбито,232,Tayuan,1.0,4
+6,Твоё сердце будет разбито,287,Ídolos,1.0,5
+7,Chúng Sẽ Đoạt Mạng,28,Monster on a Plane,0.446585,1
+7,Chúng Sẽ Đoạt Mạng,50,หมู่บ้านโคกะโหลก,0.446585,2
+7,Chúng Sẽ Đoạt Mạng,398,भूत बंगला,0.446585,3
+7,Chúng Sẽ Đoạt Mạng,224,Mèo Đi Hia: Điều Ước Cuối Cùng,0.403877,4
+7,Chúng Sẽ Đoạt Mạng,342,Gator Lake,0.393391,5
+8,Yêu Nữ Thích Hàng Hiệu 2,147,Barbie,0.48753,1
+8,Yêu Nữ Thích Hàng Hiệu 2,19,Phi Vụ Động Trời 2,0.342776,2
+8,Yêu Nữ Thích Hàng Hiệu 2,168,Nhà Ven Đường,0.319818,3
+8,Yêu Nữ Thích Hàng Hiệu 2,329,Wonka,0.318125,4
+8,Yêu Nữ Thích Hàng Hiệu 2,247,Elio: Cậu Bé Đến Từ Trái Đất,0.296325,5
+9,Hoppers: Cú Nhảy Kỳ Diệu,125,Robot Hoang Dã,0.285948,1
+9,Hoppers: Cú Nhảy Kỳ Diệu,105,Cô Dâu!,0.250006,2
+9,Hoppers: Cú Nhảy Kỳ Diệu,354,Nàng Tiên Cá,0.240749,3
+9,Hoppers: Cú Nhảy Kỳ Diệu,292,Cuộc Chiến Đa Vũ Trụ,0.238743,4
+9,Hoppers: Cú Nhảy Kỳ Diệu,12,"Tuyển Thủ Dê: ""Mùi"" Vị Chiến Thắng",0.237724,5
+10,Venganza,163,Infiltrate,1.0,1
+10,Venganza,209,Seven Snipers,1.0,2
+10,Venganza,482,One Spoon of Chocolate,0.871296,3
+10,Venganza,172,Don't Mess with Grandma,0.837069,4
+10,Venganza,312,Apex,0.833154,5
+11,Avatar: Lửa và Tro Tàn,406,Án Mạng ở Tòa Đại Sứ,0.330225,1
+11,Avatar: Lửa và Tro Tàn,116,Trận Chiến Sau Trận Chiến,0.317475,2
+11,Avatar: Lửa và Tro Tàn,267,Cuộc Chiến Tương Lai,0.311071,3
+11,Avatar: Lửa và Tro Tàn,463,Ngồi Bên Nòng Súng,0.299485,4
+11,Avatar: Lửa và Tro Tàn,389,Sát Nhân Giấu Mặt: Chương 1,0.29426,5
+12,"Tuyển Thủ Dê: ""Mùi"" Vị Chiến Thắng",3,Cuộc phiêu lưu biến hóa,0.346511,1
+12,"Tuyển Thủ Dê: ""Mùi"" Vị Chiến Thắng",125,Robot Hoang Dã,0.335126,2
+12,"Tuyển Thủ Dê: ""Mùi"" Vị Chiến Thắng",140,Hành Tinh Cát,0.315216,3
+12,"Tuyển Thủ Dê: ""Mùi"" Vị Chiến Thắng",283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.309633,4
+12,"Tuyển Thủ Dê: ""Mùi"" Vị Chiến Thắng",111,Chainsaw Man - The Movie: Chương Reze,0.302636,5
+13,Thoát Khỏi Tận Thế,130,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Cuối Cùng,0.374207,1
+13,Thoát Khỏi Tận Thế,355,Eternals: Chủng Tộc Bất Tử,0.296436,2
+13,Thoát Khỏi Tận Thế,80,Thôn Phệ Tinh Không Movie: Quyết Chiến Nguyên Thủy Tinh,0.2855,3
+13,Thoát Khỏi Tận Thế,125,Robot Hoang Dã,0.267219,4
+13,Thoát Khỏi Tận Thế,191,Greenland: Thảm Họa Thiên Thạch,0.259179,5
+14,Kẻ Ẩn Dật,146,Mật Vụ Phụ Hồ,0.39175,1
+14,Kẻ Ẩn Dật,53,Khá nguy hiểm,0.390513,2
+14,Kẻ Ẩn Dật,463,Ngồi Bên Nòng Súng,0.336503,3
+14,Kẻ Ẩn Dật,130,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Cuối Cùng,0.330729,4
+14,Kẻ Ẩn Dật,322,Báo Thủ Báo Nhà,0.329615,5
+15,Thanh Gươm Diệt Quỷ: Vô Hạn Thành,397,Thanh Gươm Diệt Quỷ: Chuyến Tàu Vô Tận,0.360885,1
+15,Thanh Gươm Diệt Quỷ: Vô Hạn Thành,416,Ngộ Sát II,0.350283,2
+15,Thanh Gươm Diệt Quỷ: Vô Hạn Thành,111,Chainsaw Man - The Movie: Chương Reze,0.340442,3
+15,Thanh Gươm Diệt Quỷ: Vô Hạn Thành,364,Troll: Quỷ núi khổng lồ 2,0.326707,4
+15,Thanh Gươm Diệt Quỷ: Vô Hạn Thành,401,Phiên Chợ Của Quỷ,0.267332,5
+16,The Crucifix: Blood of the Exorcist,30,The Red Book Ritual: Gates of Hell,1.0,1
+16,The Crucifix: Blood of the Exorcist,31,Slaughterhouse On The Hill,1.0,2
+16,The Crucifix: Blood of the Exorcist,156,The Deadly Little Mermaid,1.0,3
+16,The Crucifix: Blood of the Exorcist,169,The House on Haunted Grounds,1.0,4
+16,The Crucifix: Blood of the Exorcist,95,The Yeti,0.899314,5
+17,Brothers Under Fire,482,One Spoon of Chocolate,0.872042,1
+17,Brothers Under Fire,190,Hard Matter,0.792466,2
+17,Brothers Under Fire,263,Vanaveera,0.763009,3
+17,Brothers Under Fire,10,Venganza,0.760194,4
+17,Brothers Under Fire,163,Infiltrate,0.760194,5
+18,Ống Kính Ma Quái,105,Cô Dâu!,0.334128,1
+18,Ống Kính Ma Quái,304,Tenet,0.33381,2
+18,Ống Kính Ma Quái,33,Cô Hầu Gái,0.331249,3
+18,Ống Kính Ma Quái,357,Chó Cưng Đừng Sợ,0.326933,4
+18,Ống Kính Ma Quái,428,Kẻ Gom Xác,0.318282,5
+19,Phi Vụ Động Trời 2,8,Yêu Nữ Thích Hàng Hiệu 2,0.342776,1
+19,Phi Vụ Động Trời 2,21,Tội Phạm 101,0.321394,2
+19,Phi Vụ Động Trời 2,162,Lilo và Stitch,0.316146,3
+19,Phi Vụ Động Trời 2,57,Mike & Nick & Nick & Alice,0.313738,4
+19,Phi Vụ Động Trời 2,247,Elio: Cậu Bé Đến Từ Trái Đất,0.312877,5
+20,Quái Thú Vô Hình: Vùng Đất Chết Chóc,233,Black Adam,0.328201,1
+20,Quái Thú Vô Hình: Vùng Đất Chết Chóc,389,Sát Nhân Giấu Mặt: Chương 1,0.324403,2
+20,Quái Thú Vô Hình: Vùng Đất Chết Chóc,284,Cá Voi Sát Thủ,0.319612,3
+20,Quái Thú Vô Hình: Vùng Đất Chết Chóc,140,Hành Tinh Cát,0.315139,4
+20,Quái Thú Vô Hình: Vùng Đất Chết Chóc,152,Hành Tinh Cát: Phần Hai,0.277154,5
+21,Tội Phạm 101,66,Phi Vụ Thế Kỷ 3: Thoắt Ẩn Thoắt Hiện,0.398222,1
+21,Tội Phạm 101,323,Phi Vụ Bẩn,0.347679,2
+21,Tội Phạm 101,447,Học Viện Anh Hùng: You're Next,0.338093,3
+21,Tội Phạm 101,345,Babylon,0.328027,4
+21,Tội Phạm 101,283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.325499,5
+22,Rise of the Conqueror,197,बॉर्डर २,0.688948,1
+22,Rise of the Conqueror,394,Primitive War,0.670175,2
+22,Rise of the Conqueror,411,صوت هند رجب,0.629805,3
+22,Rise of the Conqueror,55,Starbright,0.61475,4
+22,Rise of the Conqueror,375,Chiếc Xe Tank,0.582974,5
+23,Trợ lý nhà xác,385,Năm Đêm Kinh Hoàng,0.393905,1
+23,Trợ lý nhà xác,299,"""Sói"" Thủ Đối Đầu - Wolfs",0.297612,2
+23,Trợ lý nhà xác,100,tần số ngầm,0.278143,3
+23,Trợ lý nhà xác,186,Lỗi Tại Anh,0.267262,4
+23,Trợ lý nhà xác,33,Cô Hầu Gái,0.252888,5
+24,Tayuan 2,103,Stepdaddy,0.844264,1
+24,Tayuan 2,159,Sundutan,0.844264,2
+24,Tayuan 2,188,Check-In,0.844264,3
+24,Tayuan 2,218,Sarah's Oil,0.844264,4
+24,Tayuan 2,255,Kesong Puti,0.844264,5
+25,Insidious Inferno,89,He Sees You When You're Sleeping,1.0,1
+25,Insidious Inferno,124,Conspiração Fatal,1.0,2
+25,Insidious Inferno,496,Play Dead,1.0,3
+25,Insidious Inferno,305,Deep Water,0.802759,4
+25,Insidious Inferno,288,ข้างบ้าน,0.793854,5
+26,Bổ Phong Truy Ảnh,189,Oscar Shaw,0.313735,1
+26,Bổ Phong Truy Ảnh,248,Normal,0.310047,2
+26,Bổ Phong Truy Ảnh,404,Ikatan Darah,0.310047,3
+26,Bổ Phong Truy Ảnh,164,धुरंधर: द रिवेंज,0.29714,4
+26,Bổ Phong Truy Ảnh,178,धुरंधर,0.29714,5
+27,Cuộc Chiến Giữa Các Thế Giới,296,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Phần 1,0.363729,1
+27,Cuộc Chiến Giữa Các Thế Giới,87,Trốn Chạy Tử Thần,0.321739,2
+27,Cuộc Chiến Giữa Các Thế Giới,246,Xứ Sở Các Nguyên Tố,0.29455,3
+27,Cuộc Chiến Giữa Các Thế Giới,231,Trò Chơi Ảo Giác: Ares,0.292797,4
+27,Cuộc Chiến Giữa Các Thế Giới,75,28 Năm Sau: Ngôi Đền Tử Thần,0.278325,5
+28,Monster on a Plane,50,หมู่บ้านโคกะโหลก,1.0,1
+28,Monster on a Plane,398,भूत बंगला,1.0,2
+28,Monster on a Plane,342,Gator Lake,0.833368,3
+28,Monster on a Plane,25,Insidious Inferno,0.763569,4
+28,Monster on a Plane,89,He Sees You When You're Sleeping,0.763569,5
+29,Xạ Thủ Bắn Tỉa: Vô Tổ Quốc,450,Tyler Rake: Nhiệm vụ giải cứu 2,0.481279,1
+29,Xạ Thủ Bắn Tỉa: Vô Tổ Quốc,83,Humint,0.405043,2
+29,Xạ Thủ Bắn Tỉa: Vô Tổ Quốc,10,Venganza,0.352272,3
+29,Xạ Thủ Bắn Tỉa: Vô Tổ Quốc,163,Infiltrate,0.352272,4
+29,Xạ Thủ Bắn Tỉa: Vô Tổ Quốc,209,Seven Snipers,0.352272,5
+30,The Red Book Ritual: Gates of Hell,16,The Crucifix: Blood of the Exorcist,1.0,1
+30,The Red Book Ritual: Gates of Hell,31,Slaughterhouse On The Hill,1.0,2
+30,The Red Book Ritual: Gates of Hell,156,The Deadly Little Mermaid,1.0,3
+30,The Red Book Ritual: Gates of Hell,169,The House on Haunted Grounds,1.0,4
+30,The Red Book Ritual: Gates of Hell,95,The Yeti,0.899314,5
+31,Slaughterhouse On The Hill,16,The Crucifix: Blood of the Exorcist,1.0,1
+31,Slaughterhouse On The Hill,30,The Red Book Ritual: Gates of Hell,1.0,2
+31,Slaughterhouse On The Hill,156,The Deadly Little Mermaid,1.0,3
+31,Slaughterhouse On The Hill,169,The House on Haunted Grounds,1.0,4
+31,Slaughterhouse On The Hill,95,The Yeti,0.899314,5
+32,Balls Up,55,Starbright,0.848564,1
+32,Balls Up,68,Buen Camino,0.734855,2
+32,Balls Up,172,Don't Mess with Grandma,0.729584,3
+32,Balls Up,223,വാഴ II,0.726182,4
+32,Balls Up,342,Gator Lake,0.725115,5
+33,Cô Hầu Gái,428,Kẻ Gom Xác,0.362102,1
+33,Cô Hầu Gái,18,Ống Kính Ma Quái,0.331249,2
+33,Cô Hầu Gái,220,Yêu Em Nhé,0.320243,3
+33,Cô Hầu Gái,457,Biệt Tích - Ghosted,0.312841,4
+33,Cô Hầu Gái,87,Trốn Chạy Tử Thần,0.311227,5
+34,Tiếng Thét 7,366,Ngày Thứ Sáu Siêu Kỳ Quái,0.41787,1
+34,Tiếng Thét 7,346,Lọ Lem Thời Hiện Đại,0.344648,2
+34,Tiếng Thét 7,356,Sát Nhân Giấu Mặt: Chương 2,0.336944,3
+34,Tiếng Thét 7,273,Cô Gái Bị Nhốt Dưới Hầm,0.321062,4
+34,Tiếng Thét 7,389,Sát Nhân Giấu Mặt: Chương 1,0.299426,5
+35,Cảnh ăn tiền: Câu chuyện về Pornhub,144,Clemente,0.500193,1
+35,Cảnh ăn tiền: Câu chuyện về Pornhub,439,Halina Ni Aliya,0.500193,2
+35,Cảnh ăn tiền: Câu chuyện về Pornhub,301,Obi-Wan Kenobi: Sự Trở Lại Của Jedi,0.413031,3
+35,Cảnh ăn tiền: Câu chuyện về Pornhub,380,Selena Gomez: My Mind & Me,0.336746,4
+35,Cảnh ăn tiền: Câu chuyện về Pornhub,92,Michael Jackson: Faking It,0.318304,5
+36,¿Quieres ser mi novia?,249,¿Quieres ser mi hijo?,1.0,1
+36,¿Quieres ser mi novia?,274,లైలా,1.0,2
+36,¿Quieres ser mi novia?,363,Solo Mio,1.0,3
+36,¿Quieres ser mi novia?,479,"You, Me & Tuscany",1.0,4
+36,¿Quieres ser mi novia?,423,யூத்,0.859695,5
+37,Cá Mập Săn Người,291,Cá Mập Siêu Bạo Chúa 2: Vực Sâu,0.364401,1
+37,Cá Mập Săn Người,353,Godzilla Minus One,0.285732,2
+37,Cá Mập Săn Người,305,Deep Water,0.250322,3
+37,Cá Mập Săn Người,53,Khá nguy hiểm,0.248133,4
+37,Cá Mập Săn Người,288,ข้างบ้าน,0.243064,5
+38,Tân Nương Khát Tình,299,"""Sói"" Thủ Đối Đầu - Wolfs",0.301949,1
+38,Tân Nương Khát Tình,466,Nhóc Trùm: Nối Nghiệp Gia Đình,0.295685,2
+38,Tân Nương Khát Tình,344,Sirat: Chuyến Đi Bão Cát,0.242171,3
+38,Tân Nương Khát Tình,500,Nơi Tình Yêu Kết Thúc,0.239512,4
+38,Tân Nương Khát Tình,202,Ghét Mà Vẫn Yêu,0.239222,5
+39,Thảm Họa Thiên Thạch 2: Đại Di Cư,195,28 Năm Sau: Hậu Tận Thế,0.358312,1
+39,Thảm Họa Thiên Thạch 2: Đại Di Cư,323,Phi Vụ Bẩn,0.284865,2
+39,Thảm Họa Thiên Thạch 2: Đại Di Cư,128,Hành Trình Của Moana 2,0.268883,3
+39,Thảm Họa Thiên Thạch 2: Đại Di Cư,20,Quái Thú Vô Hình: Vùng Đất Chết Chóc,0.262903,4
+39,Thảm Họa Thiên Thạch 2: Đại Di Cư,462,Vùng Đất Câm Lặng: Phần II,0.256996,5
+40,Đụng Độ Siêu Trăn,293,Bão Tố Không Trung,0.310467,1
+40,Đụng Độ Siêu Trăn,487,Anaconda: Khu Rừng Nguyền Rủa,0.290501,2
+40,Đụng Độ Siêu Trăn,262,Làn Sóng Mới,0.276607,3
+40,Đụng Độ Siêu Trăn,390,Dự Án Đẫm Máu,0.273571,4
+40,Đụng Độ Siêu Trăn,472,Kingsman: Khởi Nguồn,0.272201,5
+41,Cỗ máy chiến tranh,197,बॉर्डर २,0.335258,1
+41,Cỗ máy chiến tranh,394,Primitive War,0.297934,2
+41,Cỗ máy chiến tranh,306,Ký Ức Chiến Tranh,0.292217,3
+41,Cỗ máy chiến tranh,353,Godzilla Minus One,0.284558,4
+41,Cỗ máy chiến tranh,231,Trò Chơi Ảo Giác: Ares,0.284382,5
+42,Anh Em Super Mario,128,Hành Trình Của Moana 2,0.290811,1
+42,Anh Em Super Mario,193,Cuộc phiêu lưu trong giấc mộng,0.272469,2
+42,Anh Em Super Mario,285,Thời Vận - Luck,0.272325,3
+42,Anh Em Super Mario,272,Cú Rơi Tử Thần,0.261322,4
+42,Anh Em Super Mario,246,Xứ Sở Các Nguyên Tố,0.260717,5
+43,Lăng Nhăng,167,Gã Điên Báo Thù,0.340918,1
+43,Lăng Nhăng,94,Phi Công Siêu Đẳng: Maverick,0.273766,2
+43,Lăng Nhăng,409,Mật Danh: Kế Toán 2,0.265204,3
+43,Lăng Nhăng,215,Chuộc Lại Tình Yêu,0.249872,4
+43,Lăng Nhăng,425,Những Kẻ Thách Đấu,0.246825,5
+44,Sát Nhân Giấu Mặt: Chương 3,203,Kẻ Vô Danh,0.319734,1
+44,Sát Nhân Giấu Mặt: Chương 3,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.313852,2
+44,Sát Nhân Giấu Mặt: Chương 3,389,Sát Nhân Giấu Mặt: Chương 1,0.313285,3
+44,Sát Nhân Giấu Mặt: Chương 3,484,Điện Thoại Đen,0.291232,4
+44,Sát Nhân Giấu Mặt: Chương 3,409,Mật Danh: Kế Toán 2,0.279893,5
+45,“Đồi Gió Hú”,194,Hãy Hỏi Tôi Điều Bạn Muốn,0.394343,1
+45,“Đồi Gió Hú”,402,Em Yêu,0.300993,2
+45,“Đồi Gió Hú”,261,La Tiểu Hắc chiến ký 2,0.295212,3
+45,“Đồi Gió Hú”,6,Твоё сердце будет разбито,0.273394,4
+45,“Đồi Gió Hú”,127,Дур тачаалын эрэлд,0.273394,5
+46,Quái Vật Biển,353,Godzilla Minus One,0.37679,1
+46,Quái Vật Biển,130,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Cuối Cùng,0.367147,2
+46,Quái Vật Biển,291,Cá Mập Siêu Bạo Chúa 2: Vực Sâu,0.339784,3
+46,Quái Vật Biển,237,Quái Vật Không Gian: Romulus,0.259553,4
+46,Quái Vật Biển,294,Sát Thủ Đối Đầu,0.247049,5
+47,तू या मैं,160,La caja azul,0.972051,1
+47,तू या मैं,234,Taboo: Family Secrets,0.82094,2
+47,तू या मैं,207,Abot Langit,0.804931,3
+47,तू या मैं,370,중년부부 스와핑 워크샵,0.758694,4
+47,तू या मैं,6,Твоё сердце будет разбито,0.649299,5
+48,Người bảo vệ,448,Đứa Trẻ Bị Đánh Cắp,0.383929,1
+48,Người bảo vệ,187,Cắt Ngón Thử Hài,0.373061,2
+48,Người bảo vệ,273,Cô Gái Bị Nhốt Dưới Hầm,0.358206,3
+48,Người bảo vệ,146,Mật Vụ Phụ Hồ,0.349173,4
+48,Người bảo vệ,317,Thành phố sợ hãi,0.346262,5
+49,A Breed Apart,442,A Desert,0.800245,1
+49,A Breed Apart,99,A metros de distancia,0.607992,2
+49,A Breed Apart,17,Brothers Under Fire,0.5564,3
+49,A Breed Apart,25,Insidious Inferno,0.484018,4
+49,A Breed Apart,89,He Sees You When You're Sleeping,0.484018,5
+50,หมู่บ้านโคกะโหลก,28,Monster on a Plane,1.0,1
+50,หมู่บ้านโคกะโหลก,398,भूत बंगला,1.0,2
+50,หมู่บ้านโคกะโหลก,342,Gator Lake,0.833368,3
+50,หมู่บ้านโคกะโหลก,25,Insidious Inferno,0.763569,4
+50,หมู่บ้านโคกะโหลก,89,He Sees You When You're Sleeping,0.763569,5
+51,Từ Khi Chúng Ta Tan Vỡ,134,Lỗi Của Chúng Ta,0.360584,1
+51,Từ Khi Chúng Ta Tan Vỡ,88,Dracula: Bản Tình Ca Bất Diệt,0.26574,2
+51,Từ Khi Chúng Ta Tan Vỡ,6,Твоё сердце будет разбито,0.241628,3
+51,Từ Khi Chúng Ta Tan Vỡ,127,Дур тачаалын эрэлд,0.241628,4
+51,Từ Khi Chúng Ta Tan Vỡ,131,Donselya,0.241628,5
+52,Tiếng Còi Tử Thần,183,Trăm Dặm Tử Thần,0.357935,1
+52,Tiếng Còi Tử Thần,239,Kẻ Dòm Ngó,0.31745,2
+52,Tiếng Còi Tử Thần,182,Khách Sạn Của Quỷ,0.30692,3
+52,Tiếng Còi Tử Thần,484,Điện Thoại Đen,0.29566,4
+52,Tiếng Còi Tử Thần,409,Mật Danh: Kế Toán 2,0.289781,5
+53,Khá nguy hiểm,14,Kẻ Ẩn Dật,0.390513,1
+53,Khá nguy hiểm,284,Cá Voi Sát Thủ,0.353647,2
+53,Khá nguy hiểm,275,Kaguya – Công chúa vũ trụ!,0.341975,3
+53,Khá nguy hiểm,338,Con Đường Băng 2: Trả Đũa,0.32748,4
+53,Khá nguy hiểm,253,Chiến Binh Báo Đen: Wakanda Bất Diệt,0.302725,5
+54,Một bộ phim của Lee Cronin: Xác ướp,181,Linh Trưởng,0.444582,1
+54,Một bộ phim của Lee Cronin: Xác ướp,75,28 Năm Sau: Ngôi Đền Tử Thần,0.341702,2
+54,Một bộ phim của Lee Cronin: Xác ướp,266,Ma Cây Trỗi Dậy,0.324341,3
+54,Một bộ phim của Lee Cronin: Xác ướp,346,Lọ Lem Thời Hiện Đại,0.32356,4
+54,Một bộ phim của Lee Cronin: Xác ướp,166,Lưỡi hái tử thần: Huyết thống,0.301117,5
+55,Starbright,32,Balls Up,0.848564,1
+55,Starbright,170,L'Homme qui rétrécit,0.625883,2
+55,Starbright,10,Venganza,0.619618,3
+55,Starbright,163,Infiltrate,0.619618,4
+55,Starbright,209,Seven Snipers,0.619618,5
+56,Trò Chơi Của Quỷ 2,181,Linh Trưởng,0.267961,1
+56,Trò Chơi Của Quỷ 2,474,Beetlejuice: Ma Siêu Quậy,0.266984,2
+56,Trò Chơi Của Quỷ 2,253,Chiến Binh Báo Đen: Wakanda Bất Diệt,0.264617,3
+56,Trò Chơi Của Quỷ 2,441,Quỷ Dữ,0.26279,4
+56,Trò Chơi Của Quỷ 2,138,Một bộ phim Minecraft,0.246618,5
+57,Mike & Nick & Nick & Alice,186,Lỗi Tại Anh,0.323766,1
+57,Mike & Nick & Nick & Alice,19,Phi Vụ Động Trời 2,0.313738,2
+57,Mike & Nick & Nick & Alice,313,Tội Lỗi: London,0.291733,3
+57,Mike & Nick & Nick & Alice,134,Lỗi Của Chúng Ta,0.286617,4
+57,Mike & Nick & Nick & Alice,141,Graphic Desires,0.279092,5
+58,Ám Ảnh Kinh Hoàng: Nghi Lễ Cuối Cùng,415,Cười,0.267386,1
+58,Ám Ảnh Kinh Hoàng: Nghi Lễ Cuối Cùng,100,tần số ngầm,0.262404,2
+58,Ám Ảnh Kinh Hoàng: Nghi Lễ Cuối Cùng,389,Sát Nhân Giấu Mặt: Chương 1,0.256487,3
+58,Ám Ảnh Kinh Hoàng: Nghi Lễ Cuối Cùng,409,Mật Danh: Kế Toán 2,0.24129,4
+58,Ám Ảnh Kinh Hoàng: Nghi Lễ Cuối Cùng,359,Ám Ảnh Kinh Hoàng: Ma Xui Quỷ Khiến,0.238439,5
+59,Người Nhện: Không Còn Nhà,109,Người Nhện: Du Hành Vũ Trụ Nhện,0.510949,1
+59,Người Nhện: Không Còn Nhà,167,Gã Điên Báo Thù,0.333323,2
+59,Người Nhện: Không Còn Nhà,321,Thor: Tình Yêu và Sấm Sét,0.330119,3
+59,Người Nhện: Không Còn Nhà,409,Mật Danh: Kế Toán 2,0.294317,4
+59,Người Nhện: Không Còn Nhà,428,Kẻ Gom Xác,0.289504,5
+60,Điều Gợi Nhớ Về Anh,238,Ý Niệm Về Anh,0.601193,1
+60,Điều Gợi Nhớ Về Anh,6,Твоё сердце будет разбито,0.600262,2
+60,Điều Gợi Nhớ Về Anh,127,Дур тачаалын эрэлд,0.600262,3
+60,Điều Gợi Nhớ Về Anh,131,Donselya,0.600262,4
+60,Điều Gợi Nhớ Về Anh,199,Beauty from Pain,0.600262,5
+61,Thực Thi Công Lý,327,Phi Vụ Cuối Cùng,0.355102,1
+61,Thực Thi Công Lý,167,Gã Điên Báo Thù,0.336874,2
+61,Thực Thi Công Lý,152,Hành Tinh Cát: Phần Hai,0.332491,3
+61,Thực Thi Công Lý,120,Lửa Địa Ngục,0.330758,4
+61,Thực Thi Công Lý,315,Phát Súng Cuối Cùng,0.315118,5
+62,180,257,Kraven: Thợ Săn Thủ Lĩnh,0.280075,1
+62,180,141,Graphic Desires,0.27031,2
+62,180,433,Wardriver,0.27031,3
+62,180,438,No Ordinary Heist,0.27031,4
+62,180,117,Cú Sốc,0.265197,5
+63,Con Rể,486,Tay Đua Cự Phách,0.253494,1
+63,Con Rể,413,Cá Voi,0.215553,2
+63,Con Rể,91,Đội Thám Tử Cừu: Án Mạng Lúc Nửa Đêm,0.208991,3
+63,Con Rể,337,Điệp Viên 007: Không Phải Lúc Chết,0.208354,4
+63,Con Rể,80,Thôn Phệ Tinh Không Movie: Quyết Chiến Nguyên Thủy Tinh,0.202877,5
+64,Thợ săn quỷ Kpop,462,Vùng Đất Câm Lặng: Phần II,0.309944,1
+64,Thợ săn quỷ Kpop,2,Phim Super Mario Thiên Hà,0.285688,2
+64,Thợ săn quỷ Kpop,246,Xứ Sở Các Nguyên Tố,0.276411,3
+64,Thợ săn quỷ Kpop,275,Kaguya – Công chúa vũ trụ!,0.261822,4
+64,Thợ săn quỷ Kpop,397,Thanh Gươm Diệt Quỷ: Chuyến Tàu Vô Tận,0.260793,5
+65,Hokum,257,Kraven: Thợ Săn Thủ Lĩnh,0.348944,1
+65,Hokum,120,Lửa Địa Ngục,0.321193,2
+65,Hokum,86,Đồi Câm Lặng: Ác Mộng Trong Sương,0.305897,3
+65,Hokum,258,Quái Vật Dưới Gầm Giường,0.289551,4
+65,Hokum,138,Một bộ phim Minecraft,0.283948,5
+66,Phi Vụ Thế Kỷ 3: Thoắt Ẩn Thoắt Hiện,21,Tội Phạm 101,0.398222,1
+66,Phi Vụ Thế Kỷ 3: Thoắt Ẩn Thoắt Hiện,323,Phi Vụ Bẩn,0.363264,2
+66,Phi Vụ Thế Kỷ 3: Thoắt Ẩn Thoắt Hiện,420,Lằn Ranh Đỏ,0.339511,3
+66,Phi Vụ Thế Kỷ 3: Thoắt Ẩn Thoắt Hiện,94,Phi Công Siêu Đẳng: Maverick,0.299623,4
+66,Phi Vụ Thế Kỷ 3: Thoắt Ẩn Thoắt Hiện,96,Mật Vụ Ong,0.284496,5
+67,F1 Phim Điện Ảnh,327,Phi Vụ Cuối Cùng,0.327504,1
+67,F1 Phim Điện Ảnh,138,Một bộ phim Minecraft,0.32407,2
+67,F1 Phim Điện Ảnh,105,Cô Dâu!,0.319864,3
+67,F1 Phim Điện Ảnh,389,Sát Nhân Giấu Mặt: Chương 1,0.316506,4
+67,F1 Phim Điện Ảnh,338,Con Đường Băng 2: Trả Đũa,0.294793,5
+68,Buen Camino,405,Pinocchio and the Water of Life,0.773241,1
+68,Buen Camino,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.768429,2
+68,Buen Camino,32,Balls Up,0.734855,3
+68,Buen Camino,342,Gator Lake,0.698343,4
+68,Buen Camino,229,熊猫计划之部落奇遇记,0.657616,5
+69,Tên tôi là Agneta,324,Yêu Nhầm Tội Nhân,0.352035,1
+69,Tên tôi là Agneta,214,Buổi Hẹn Chơi,0.330904,2
+69,Tên tôi là Agneta,467,Dính Lẹo,0.32467,3
+69,Tên tôi là Agneta,176,Không Còn Lựa Chọn,0.289262,4
+69,Tên tôi là Agneta,194,Hãy Hỏi Tôi Điều Bạn Muốn,0.280611,5
+70,Tay Nghiệp Dư,338,Con Đường Băng 2: Trả Đũa,0.341894,1
+70,Tay Nghiệp Dư,315,Phát Súng Cuối Cùng,0.29893,2
+70,Tay Nghiệp Dư,257,Kraven: Thợ Săn Thủ Lĩnh,0.289575,3
+70,Tay Nghiệp Dư,14,Kẻ Ẩn Dật,0.281922,4
+70,Tay Nghiệp Dư,167,Gã Điên Báo Thù,0.264209,5
+71,Kẻ Phá Vỡ Thế Giới,324,Yêu Nhầm Tội Nhân,0.324565,1
+71,Kẻ Phá Vỡ Thế Giới,111,Chainsaw Man - The Movie: Chương Reze,0.324401,2
+71,Kẻ Phá Vỡ Thế Giới,448,Đứa Trẻ Bị Đánh Cắp,0.322691,3
+71,Kẻ Phá Vỡ Thế Giới,456,Alpha,0.316203,4
+71,Kẻ Phá Vỡ Thế Giới,463,Ngồi Bên Nòng Súng,0.314124,5
+72,Biệt Đội Đập Phá,290,Muôn Kiếp Nhân Duyên,0.301006,1
+72,Biệt Đội Đập Phá,406,Án Mạng ở Tòa Đại Sứ,0.279823,2
+72,Biệt Đội Đập Phá,409,Mật Danh: Kế Toán 2,0.251521,3
+72,Biệt Đội Đập Phá,42,Anh Em Super Mario,0.250595,4
+72,Biệt Đội Đập Phá,320,Thiện Ác Đối Đầu 3,0.244312,5
+73,Ranh giới tội ác,248,Normal,0.307611,1
+73,Ranh giới tội ác,404,Ikatan Darah,0.307611,2
+73,Ranh giới tội ác,189,Oscar Shaw,0.303995,3
+73,Ranh giới tội ác,164,धुरंधर: द रिवेंज,0.303008,4
+73,Ranh giới tội ác,178,धुरंधर,0.303008,5
+74,Thế Giới Khủng Long: Tái Sinh,279,Thế Giới Khủng Long: Lãnh Địa,0.587171,1
+74,Thế Giới Khủng Long: Tái Sinh,340,Hành Tinh Khỉ: Vương Quốc Mới,0.230274,2
+74,Thế Giới Khủng Long: Tái Sinh,344,Sirat: Chuyến Đi Bão Cát,0.223849,3
+74,Thế Giới Khủng Long: Tái Sinh,345,Babylon,0.206964,4
+74,Thế Giới Khủng Long: Tái Sinh,138,Một bộ phim Minecraft,0.203685,5
+75,28 Năm Sau: Ngôi Đền Tử Thần,407,Elvis,0.342972,1
+75,28 Năm Sau: Ngôi Đền Tử Thần,54,Một bộ phim của Lee Cronin: Xác ướp,0.341702,2
+75,28 Năm Sau: Ngôi Đền Tử Thần,168,Nhà Ven Đường,0.33934,3
+75,28 Năm Sau: Ngôi Đền Tử Thần,428,Kẻ Gom Xác,0.329957,4
+75,28 Năm Sau: Ngôi Đền Tử Thần,261,La Tiểu Hắc chiến ký 2,0.325847,5
+76,Kỳ Nghỉ Thác Loạn,420,Lằn Ranh Đỏ,0.343998,1
+76,Kỳ Nghỉ Thác Loạn,273,Cô Gái Bị Nhốt Dưới Hầm,0.297867,2
+76,Kỳ Nghỉ Thác Loạn,413,Cá Voi,0.29314,3
+76,Kỳ Nghỉ Thác Loạn,146,Mật Vụ Phụ Hồ,0.290743,4
+76,Kỳ Nghỉ Thác Loạn,187,Cắt Ngón Thử Hài,0.278178,5
+77,Dưới Bóng Điện Hạ,311,Mufasa: Vua Sư Tử,0.36911,1
+77,Dưới Bóng Điện Hạ,98,Vua David,0.361265,2
+77,Dưới Bóng Điện Hạ,407,Elvis,0.32003,3
+77,Dưới Bóng Điện Hạ,105,Cô Dâu!,0.297884,4
+77,Dưới Bóng Điện Hạ,168,Nhà Ven Đường,0.287627,5
+78,Chú Thuật Hồi Chiến: -BIến Cố Shibuya x Tử Diệt Hồi Du-,336,Chú Thuật Hồi Chiến 0,0.986583,1
+78,Chú Thuật Hồi Chiến: -BIến Cố Shibuya x Tử Diệt Hồi Du-,386,"Miraculous World : Tokyo, Stellar Force",0.882568,2
+78,Chú Thuật Hồi Chiến: -BIến Cố Shibuya x Tử Diệt Hồi Du-,352,ಕಾಂತಾರ: ಅಧ್ಯಾಯ - ೧,0.714211,3
+78,Chú Thuật Hồi Chiến: -BIến Cố Shibuya x Tử Diệt Hồi Du-,405,Pinocchio and the Water of Life,0.687367,4
+78,Chú Thuật Hồi Chiến: -BIến Cố Shibuya x Tử Diệt Hồi Du-,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.681107,5
+79,Tội Lỗi,313,Tội Lỗi: London,0.487337,1
+79,Tội Lỗi,346,Lọ Lem Thời Hiện Đại,0.372688,2
+79,Tội Lỗi,134,Lỗi Của Chúng Ta,0.335079,3
+79,Tội Lỗi,277,Cô Gái Thế Kỷ 20,0.308838,4
+79,Tội Lỗi,171,Cruella,0.293903,5
+80,Thôn Phệ Tinh Không Movie: Quyết Chiến Nguyên Thủy Tinh,283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.335097,1
+80,Thôn Phệ Tinh Không Movie: Quyết Chiến Nguyên Thủy Tinh,327,Phi Vụ Cuối Cùng,0.331606,2
+80,Thôn Phệ Tinh Không Movie: Quyết Chiến Nguyên Thủy Tinh,330,Godzilla Đại Chiến Kong,0.305595,3
+80,Thôn Phệ Tinh Không Movie: Quyết Chiến Nguyên Thủy Tinh,253,Chiến Binh Báo Đen: Wakanda Bất Diệt,0.305032,4
+80,Thôn Phệ Tinh Không Movie: Quyết Chiến Nguyên Thủy Tinh,111,Chainsaw Man - The Movie: Chương Reze,0.300112,5
+81,Bằng Chứng Sinh Tử,164,धुरंधर: द रिवेंज,0.48952,1
+81,Bằng Chứng Sinh Tử,178,धुरंधर,0.48952,2
+81,Bằng Chứng Sinh Tử,248,Normal,0.482194,3
+81,Bằng Chứng Sinh Tử,404,Ikatan Darah,0.482194,4
+81,Bằng Chứng Sinh Tử,189,Oscar Shaw,0.463627,5
+82,Deadpool và Wolverine,421,Biệt Đội Đánh Thuê 4,0.332951,1
+82,Deadpool và Wolverine,338,Con Đường Băng 2: Trả Đũa,0.317777,2
+82,Deadpool và Wolverine,327,Phi Vụ Cuối Cùng,0.31015,3
+82,Deadpool và Wolverine,59,Người Nhện: Không Còn Nhà,0.278517,4
+82,Deadpool và Wolverine,134,Lỗi Của Chúng Ta,0.25451,5
+83,Humint,29,Xạ Thủ Bắn Tỉa: Vô Tổ Quốc,0.405043,1
+83,Humint,409,Mật Danh: Kế Toán 2,0.311945,2
+83,Humint,457,Biệt Tích - Ghosted,0.294814,3
+83,Humint,94,Phi Công Siêu Đẳng: Maverick,0.274698,4
+83,Humint,97,Hẻm Núi - The Gorge,0.269087,5
+84,Kung Fu Panda 4,405,Pinocchio and the Water of Life,0.415147,1
+84,Kung Fu Panda 4,155,Bí Kíp Luyện Rồng,0.411583,2
+84,Kung Fu Panda 4,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.406505,3
+84,Kung Fu Panda 4,386,"Miraculous World : Tokyo, Stellar Force",0.390255,4
+84,Kung Fu Panda 4,229,熊猫计划之部落奇遇记,0.368331,5
+85,Tội Đồ,474,Beetlejuice: Ma Siêu Quậy,0.315527,1
+85,Tội Đồ,299,"""Sói"" Thủ Đối Đầu - Wolfs",0.263329,2
+85,Tội Đồ,90,Superman,0.255301,3
+85,Tội Đồ,428,Kẻ Gom Xác,0.252485,4
+85,Tội Đồ,224,Mèo Đi Hia: Điều Ước Cuối Cùng,0.248688,5
+86,Đồi Câm Lặng: Ác Mộng Trong Sương,406,Án Mạng ở Tòa Đại Sứ,0.325313,1
+86,Đồi Câm Lặng: Ác Mộng Trong Sương,65,Hokum,0.305897,2
+86,Đồi Câm Lặng: Ác Mộng Trong Sương,94,Phi Công Siêu Đẳng: Maverick,0.302663,3
+86,Đồi Câm Lặng: Ác Mộng Trong Sương,315,Phát Súng Cuối Cùng,0.279381,4
+86,Đồi Câm Lặng: Ác Mộng Trong Sương,33,Cô Hầu Gái,0.275203,5
+87,Trốn Chạy Tử Thần,27,Cuộc Chiến Giữa Các Thế Giới,0.321739,1
+87,Trốn Chạy Tử Thần,33,Cô Hầu Gái,0.311227,2
+87,Trốn Chạy Tử Thần,94,Phi Công Siêu Đẳng: Maverick,0.297314,3
+87,Trốn Chạy Tử Thần,216,Vệ Binh Dải Ngân Hà 3,0.2901,4
+87,Trốn Chạy Tử Thần,315,Phát Súng Cuối Cùng,0.279275,5
+88,Dracula: Bản Tình Ca Bất Diệt,142,SpongeBob: Lời Nguyền Hải Tặc,0.310459,1
+88,Dracula: Bản Tình Ca Bất Diệt,108,Señorita yêu dấu của tôi,0.28924,2
+88,Dracula: Bản Tình Ca Bất Diệt,243,Сводишь с ума,0.270254,3
+88,Dracula: Bản Tình Ca Bất Diệt,51,Từ Khi Chúng Ta Tan Vỡ,0.26574,4
+88,Dracula: Bản Tình Ca Bất Diệt,321,Thor: Tình Yêu và Sấm Sét,0.263328,5
+89,He Sees You When You're Sleeping,25,Insidious Inferno,1.0,1
+89,He Sees You When You're Sleeping,124,Conspiração Fatal,1.0,2
+89,He Sees You When You're Sleeping,496,Play Dead,1.0,3
+89,He Sees You When You're Sleeping,305,Deep Water,0.802759,4
+89,He Sees You When You're Sleeping,288,ข้างบ้าน,0.793854,5
+90,Superman,253,Chiến Binh Báo Đen: Wakanda Bất Diệt,0.320078,1
+90,Superman,221,Thần Dược,0.311159,2
+90,Superman,173,Băng Đảng Quái Kiệt 2,0.287431,3
+90,Superman,278,Cười 2,0.285677,4
+90,Superman,230,Thunderbolts*,0.263528,5
+91,Đội Thám Tử Cừu: Án Mạng Lúc Nửa Đêm,165,Những Kẻ Theo Dõi,0.268678,1
+91,Đội Thám Tử Cừu: Án Mạng Lúc Nửa Đêm,428,Kẻ Gom Xác,0.265845,2
+91,Đội Thám Tử Cừu: Án Mạng Lúc Nửa Đêm,12,"Tuyển Thủ Dê: ""Mùi"" Vị Chiến Thắng",0.261077,3
+91,Đội Thám Tử Cừu: Án Mạng Lúc Nửa Đêm,3,Cuộc phiêu lưu biến hóa,0.260421,4
+91,Đội Thám Tử Cừu: Án Mạng Lúc Nửa Đêm,307,Encanto: Vùng Đất Thần Kỳ,0.252364,5
+92,Michael Jackson: Faking It,144,Clemente,0.636362,1
+92,Michael Jackson: Faking It,439,Halina Ni Aliya,0.636362,2
+92,Michael Jackson: Faking It,301,Obi-Wan Kenobi: Sự Trở Lại Của Jedi,0.500849,3
+92,Michael Jackson: Faking It,480,Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),0.369287,4
+92,Michael Jackson: Faking It,141,Graphic Desires,0.340612,5
+93,Ice Skater,328,Соври мне правду,1.0,1
+93,Ice Skater,316,Pose,0.935727,2
+93,Ice Skater,309,Good Boy,0.91773,3
+93,Ice Skater,263,Vanaveera,0.346628,4
+93,Ice Skater,129,给阿嬷的情书,0.327874,5
+94,Phi Công Siêu Đẳng: Maverick,425,Những Kẻ Thách Đấu,0.389864,1
+94,Phi Công Siêu Đẳng: Maverick,296,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Phần 1,0.337977,2
+94,Phi Công Siêu Đẳng: Maverick,313,Tội Lỗi: London,0.332794,3
+94,Phi Công Siêu Đẳng: Maverick,327,Phi Vụ Cuối Cùng,0.31838,4
+94,Phi Công Siêu Đẳng: Maverick,253,Chiến Binh Báo Đen: Wakanda Bất Diệt,0.315785,5
+95,The Yeti,376,Janur Ireng: Sewu Dino the Prequel,1.0,1
+95,The Yeti,16,The Crucifix: Blood of the Exorcist,0.899314,2
+95,The Yeti,30,The Red Book Ritual: Gates of Hell,0.899314,3
+95,The Yeti,31,Slaughterhouse On The Hill,0.899314,4
+95,The Yeti,156,The Deadly Little Mermaid,0.899314,5
+96,Mật Vụ Ong,171,Cruella,0.333097,1
+96,Mật Vụ Ong,105,Cô Dâu!,0.321029,2
+96,Mật Vụ Ong,146,Mật Vụ Phụ Hồ,0.300251,3
+96,Mật Vụ Ong,476,Nhà Búp Bê Của Gabby: Phim Điện Ảnh,0.297771,4
+96,Mật Vụ Ong,66,Phi Vụ Thế Kỷ 3: Thoắt Ẩn Thoắt Hiện,0.284496,5
+97,Hẻm Núi - The Gorge,299,"""Sói"" Thủ Đối Đầu - Wolfs",0.272603,1
+97,Hẻm Núi - The Gorge,290,Muôn Kiếp Nhân Duyên,0.269518,2
+97,Hẻm Núi - The Gorge,83,Humint,0.269087,3
+97,Hẻm Núi - The Gorge,208,Kho Lạnh Chết Chóc,0.262106,4
+97,Hẻm Núi - The Gorge,446,Bên Lề 2: Pha Chặn Bóng,0.257021,5
+98,Vua David,311,Mufasa: Vua Sư Tử,0.504384,1
+98,Vua David,77,Dưới Bóng Điện Hạ,0.361265,2
+98,Vua David,464,Quái Vật,0.351302,3
+98,Vua David,407,Elvis,0.341009,4
+98,Vua David,337,Điệp Viên 007: Không Phải Lúc Chết,0.296696,5
+99,A metros de distancia,442,A Desert,0.6593,1
+99,A metros de distancia,49,A Breed Apart,0.607992,2
+99,A metros de distancia,32,Balls Up,0.52064,3
+99,A metros de distancia,68,Buen Camino,0.501417,4
+99,A metros de distancia,223,വാഴ II,0.496554,5
+100,tần số ngầm,429,Ma Cà Rồng Nosferatu,0.345611,1
+100,tần số ngầm,415,Cười,0.293189,2
+100,tần số ngầm,23,Trợ lý nhà xác,0.278143,3
+100,tần số ngầm,276,Nước Sâu,0.268288,4
+100,tần số ngầm,65,Hokum,0.268102,5
+101,Bóng ma Anh Quốc: Người bất tử,185,Quá Nhanh Quá Nguy Hiểm 10,0.31658,1
+101,Bóng ma Anh Quốc: Người bất tử,241,Captain America: Thế Giới Mới,0.299259,2
+101,Bóng ma Anh Quốc: Người bất tử,187,Cắt Ngón Thử Hài,0.281727,3
+101,Bóng ma Anh Quốc: Người bất tử,94,Phi Công Siêu Đẳng: Maverick,0.276321,4
+101,Bóng ma Anh Quốc: Người bất tử,48,Người bảo vệ,0.275479,5
+102,Na Tra 2: Ma Đồng Náo Hải,193,Cuộc phiêu lưu trong giấc mộng,0.373007,1
+102,Na Tra 2: Ma Đồng Náo Hải,128,Hành Trình Của Moana 2,0.346098,2
+102,Na Tra 2: Ma Đồng Náo Hải,420,Lằn Ranh Đỏ,0.32613,3
+102,Na Tra 2: Ma Đồng Náo Hải,230,Thunderbolts*,0.31269,4
+102,Na Tra 2: Ma Đồng Náo Hải,443,Cuộc Săn Lùng,0.311262,5
+103,Stepdaddy,159,Sundutan,1.0,1
+103,Stepdaddy,188,Check-In,1.0,2
+103,Stepdaddy,218,Sarah's Oil,1.0,3
+103,Stepdaddy,255,Kesong Puti,1.0,4
+103,Stepdaddy,297,Kulong,1.0,5
+104,Bạn cùng phòng,499,Qua Ô Cửa Sổ,0.561231,1
+104,Bạn cùng phòng,359,Ám Ảnh Kinh Hoàng: Ma Xui Quỷ Khiến,0.260053,2
+104,Bạn cùng phòng,206,Nàng Bạch Tuyết,0.258238,3
+104,Bạn cùng phòng,295,Kẻ Đồng Hành,0.233321,4
+104,Bạn cùng phòng,348,Em Sẽ Khử Anh,0.206812,5
+105,Cô Dâu!,254,Wicked: Phần 2,0.368448,1
+105,Cô Dâu!,138,Một bộ phim Minecraft,0.364823,2
+105,Cô Dâu!,484,Điện Thoại Đen,0.361319,3
+105,Cô Dâu!,418,Thảm Họa Chernobyl,0.356065,4
+105,Cô Dâu!,171,Cruella,0.339967,5
+106,Trái Cấm,254,Wicked: Phần 2,0.343679,1
+106,Trái Cấm,171,Cruella,0.331312,2
+106,Trái Cấm,392,Lốc Xoáy Tử Thần,0.306091,3
+106,Trái Cấm,116,Trận Chiến Sau Trận Chiến,0.305869,4
+106,Trái Cấm,230,Thunderbolts*,0.298711,5
+107,Những Mảnh Ghép Cảm Xúc 2,220,Yêu Em Nhé,0.360581,1
+107,Những Mảnh Ghép Cảm Xúc 2,140,Hành Tinh Cát,0.30408,2
+107,Những Mảnh Ghép Cảm Xúc 2,254,Wicked: Phần 2,0.291525,3
+107,Những Mảnh Ghép Cảm Xúc 2,175,Kẻ Vô Danh 2,0.270543,4
+107,Những Mảnh Ghép Cảm Xúc 2,261,La Tiểu Hắc chiến ký 2,0.270037,5
+108,Señorita yêu dấu của tôi,346,Lọ Lem Thời Hiện Đại,0.36134,1
+108,Señorita yêu dấu của tôi,430,Poor Things,0.328268,2
+108,Señorita yêu dấu của tôi,500,Nơi Tình Yêu Kết Thúc,0.304863,3
+108,Señorita yêu dấu của tôi,321,Thor: Tình Yêu và Sấm Sét,0.298381,4
+108,Señorita yêu dấu của tôi,88,Dracula: Bản Tình Ca Bất Diệt,0.28924,5
+109,Người Nhện: Du Hành Vũ Trụ Nhện,59,Người Nhện: Không Còn Nhà,0.510949,1
+109,Người Nhện: Du Hành Vũ Trụ Nhện,213,Phù Thủy Tối Thượng: Đa Vũ Trụ Hỗn Loạn,0.339494,2
+109,Người Nhện: Du Hành Vũ Trụ Nhện,11,Avatar: Lửa và Tro Tàn,0.284778,3
+109,Người Nhện: Du Hành Vũ Trụ Nhện,111,Chainsaw Man - The Movie: Chương Reze,0.261695,4
+109,Người Nhện: Du Hành Vũ Trụ Nhện,2,Phim Super Mario Thiên Hà,0.255822,5
+110,Già Gân Báo Thù 2,382,Khế Ước,0.384448,1
+110,Già Gân Báo Thù 2,197,बॉर्डर २,0.331153,2
+110,Già Gân Báo Thù 2,306,Ký Ức Chiến Tranh,0.315737,3
+110,Già Gân Báo Thù 2,394,Primitive War,0.289046,4
+110,Già Gân Báo Thù 2,368,Kế Hoạch Bảo Vệ Gia Đình - The Family Plan,0.278776,5
+111,Chainsaw Man - The Movie: Chương Reze,397,Thanh Gươm Diệt Quỷ: Chuyến Tàu Vô Tận,0.374323,1
+111,Chainsaw Man - The Movie: Chương Reze,337,Điệp Viên 007: Không Phải Lúc Chết,0.355872,2
+111,Chainsaw Man - The Movie: Chương Reze,154,Solo Leveling -reawakening-,0.348099,3
+111,Chainsaw Man - The Movie: Chương Reze,15,Thanh Gươm Diệt Quỷ: Vô Hạn Thành,0.340442,4
+111,Chainsaw Man - The Movie: Chương Reze,283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.333767,5
+112,Oppenheimer,407,Elvis,0.397762,1
+112,Oppenheimer,411,صوت هند رجب,0.335621,2
+112,Oppenheimer,212,Mật Nghị Vatican,0.29403,3
+112,Oppenheimer,204,Nuremberg: Phiên Tòa Lịch Sử,0.289763,4
+112,Oppenheimer,5,Michael,0.275782,5
+113,Con trai của Shakespeare,411,صوت هند رجب,0.42995,1
+113,Con trai của Shakespeare,6,Твоё сердце будет разбито,0.351838,2
+113,Con trai của Shakespeare,127,Дур тачаалын эрэлд,0.351838,3
+113,Con trai của Shakespeare,131,Donselya,0.351838,4
+113,Con trai của Shakespeare,199,Beauty from Pain,0.351838,5
+114,"Chúc May Mắn Và Vui Lên, Đừng Chết",312,Apex,0.474237,1
+114,"Chúc May Mắn Và Vui Lên, Đừng Chết",172,Don't Mess with Grandma,0.444985,2
+114,"Chúc May Mắn Và Vui Lên, Đừng Chết",223,വാഴ II,0.44291,3
+114,"Chúc May Mắn Và Vui Lên, Đừng Chết",190,Hard Matter,0.435279,4
+114,"Chúc May Mắn Và Vui Lên, Đừng Chết",32,Balls Up,0.430341,5
+115,Sát Nhân Điên Loạn,184,Điện Thoại Đen 2,0.31557,1
+115,Sát Nhân Điên Loạn,136,Mardaani 3,0.298434,2
+115,Sát Nhân Điên Loạn,105,Cô Dâu!,0.263151,3
+115,Sát Nhân Điên Loạn,153,Người Dơi: Vạch Trần Sự Thật,0.260685,4
+115,Sát Nhân Điên Loạn,33,Cô Hầu Gái,0.25665,5
+116,Trận Chiến Sau Trận Chiến,48,Người bảo vệ,0.340227,1
+116,Trận Chiến Sau Trận Chiến,11,Avatar: Lửa và Tro Tàn,0.317475,2
+116,Trận Chiến Sau Trận Chiến,106,Trái Cấm,0.305869,3
+116,Trận Chiến Sau Trận Chiến,151,Mèo Rừng,0.298676,4
+116,Trận Chiến Sau Trận Chiến,330,Godzilla Đại Chiến Kong,0.295177,5
+117,Cú Sốc,373,Thực Đơn Bí Ẩn,0.42861,1
+117,Cú Sốc,467,Dính Lẹo,0.358789,2
+117,Cú Sốc,423,யூத்,0.323602,3
+117,Cú Sốc,262,Làn Sóng Mới,0.304272,4
+117,Cú Sốc,180,Venom: Kèo Cuối,0.283249,5
+118,Mùa Săn,420,Lằn Ranh Đỏ,0.344465,1
+118,Mùa Săn,478,Mùa Hè Của Luca,0.322527,2
+118,Mùa Săn,447,Học Viện Anh Hùng: You're Next,0.299865,3
+118,Mùa Săn,1,Săn Mạng,0.298592,4
+118,Mùa Săn,472,Kingsman: Khởi Nguồn,0.272239,5
+119,Wicked,132,Shang-Chi và Huyền Thoại Thập Luân,0.405719,1
+119,Wicked,354,Nàng Tiên Cá,0.290371,2
+119,Wicked,388,Joker: Điên Có Đôi,0.287012,3
+119,Wicked,407,Elvis,0.256649,4
+119,Wicked,350,Phim Xì Trum,0.245726,5
+120,Lửa Địa Ngục,409,Mật Danh: Kế Toán 2,0.366783,1
+120,Lửa Địa Ngục,61,Thực Thi Công Lý,0.330758,2
+120,Lửa Địa Ngục,65,Hokum,0.321193,3
+120,Lửa Địa Ngục,269,Kẻ đâm lén: Đánh thức người chết,0.316178,4
+120,Lửa Địa Ngục,477,Cô Bé Ma Cà Rồng,0.282009,5
+121,Năm Đêm Kinh Hoàng 2,356,Sát Nhân Giấu Mặt: Chương 2,0.367647,1
+121,Năm Đêm Kinh Hoàng 2,385,Năm Đêm Kinh Hoàng,0.34199,2
+121,Năm Đêm Kinh Hoàng 2,295,Kẻ Đồng Hành,0.276332,3
+121,Năm Đêm Kinh Hoàng 2,389,Sát Nhân Giấu Mặt: Chương 1,0.273225,4
+121,Năm Đêm Kinh Hoàng 2,86,Đồi Câm Lặng: Ác Mộng Trong Sương,0.270147,5
+122,Nhân Quả - Outcome,448,Đứa Trẻ Bị Đánh Cắp,0.322029,1
+122,Nhân Quả - Outcome,94,Phi Công Siêu Đẳng: Maverick,0.309001,2
+122,Nhân Quả - Outcome,322,Báo Thủ Báo Nhà,0.284249,3
+122,Nhân Quả - Outcome,329,Wonka,0.280241,4
+122,Nhân Quả - Outcome,338,Con Đường Băng 2: Trả Đũa,0.278555,5
+123,Avatar:  Dòng Chảy Của Nước,276,Nước Sâu,0.372258,1
+123,Avatar:  Dòng Chảy Của Nước,233,Black Adam,0.323156,2
+123,Avatar:  Dòng Chảy Của Nước,340,Hành Tinh Khỉ: Vương Quốc Mới,0.312953,3
+123,Avatar:  Dòng Chảy Của Nước,418,Thảm Họa Chernobyl,0.312475,4
+123,Avatar:  Dòng Chảy Của Nước,171,Cruella,0.308135,5
+124,Conspiração Fatal,25,Insidious Inferno,1.0,1
+124,Conspiração Fatal,89,He Sees You When You're Sleeping,1.0,2
+124,Conspiração Fatal,496,Play Dead,1.0,3
+124,Conspiração Fatal,305,Deep Water,0.802759,4
+124,Conspiração Fatal,288,ข้างบ้าน,0.793854,5
+125,Robot Hoang Dã,4,Cứu,0.355879,1
+125,Robot Hoang Dã,12,"Tuyển Thủ Dê: ""Mùi"" Vị Chiến Thắng",0.335126,2
+125,Robot Hoang Dã,210,Suicide Squad: Điệp Vụ Cảm Tử,0.329746,3
+125,Robot Hoang Dã,130,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Cuối Cùng,0.308773,4
+125,Robot Hoang Dã,3,Cuộc phiêu lưu biến hóa,0.303684,5
+126,रॉकी और रानी की प्रेम कहानी,242,Animal Farm,0.818265,1
+126,रॉकी और रानी की प्रेम कहानी,423,யூத்,0.69692,2
+126,रॉकी और रानी की प्रेम कहानी,414,Versa,0.685634,3
+126,रॉकी और रानी की प्रेम कहानी,454,বনলতা এক্সপ্রেস,0.639061,4
+126,रॉकी और रानी की प्रेम कहानी,6,Твоё сердце будет разбито,0.600087,5
+127,Дур тачаалын эрэлд,6,Твоё сердце будет разбито,1.0,1
+127,Дур тачаалын эрэлд,131,Donselya,1.0,2
+127,Дур тачаалын эрэлд,199,Beauty from Pain,1.0,3
+127,Дур тачаалын эрэлд,232,Tayuan,1.0,4
+127,Дур тачаалын эрэлд,287,Ídolos,1.0,5
+128,Hành Trình Của Moana 2,193,Cuộc phiêu lưu trong giấc mộng,0.360442,1
+128,Hành Trình Của Moana 2,233,Black Adam,0.350024,2
+128,Hành Trình Của Moana 2,102,Na Tra 2: Ma Đồng Náo Hải,0.346098,3
+128,Hành Trình Của Moana 2,261,La Tiểu Hắc chiến ký 2,0.331759,4
+128,Hành Trình Của Moana 2,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.322885,5
+129,给阿嬷的情书,263,Vanaveera,0.608374,1
+129,给阿嬷的情书,482,One Spoon of Chocolate,0.569486,2
+129,给阿嬷的情书,68,Buen Camino,0.563151,3
+129,给阿嬷的情书,6,Твоё сердце будет разбито,0.553384,4
+129,给阿嬷的情书,127,Дур тачаалын эрэлд,0.553384,5
+130,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Cuối Cùng,294,Sát Thủ Đối Đầu,0.392794,1
+130,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Cuối Cùng,13,Thoát Khỏi Tận Thế,0.374207,2
+130,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Cuối Cùng,46,Quái Vật Biển,0.367147,3
+130,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Cuối Cùng,14,Kẻ Ẩn Dật,0.330729,4
+130,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Cuối Cùng,125,Robot Hoang Dã,0.308773,5
+131,Donselya,6,Твоё сердце будет разбито,1.0,1
+131,Donselya,127,Дур тачаалын эрэлд,1.0,2
+131,Donselya,199,Beauty from Pain,1.0,3
+131,Donselya,232,Tayuan,1.0,4
+131,Donselya,287,Ídolos,1.0,5
+132,Shang-Chi và Huyền Thoại Thập Luân,119,Wicked,0.405719,1
+132,Shang-Chi và Huyền Thoại Thập Luân,424,Căn Nhà Ký Ức,0.317795,2
+132,Shang-Chi và Huyền Thoại Thập Luân,171,Cruella,0.313247,3
+132,Shang-Chi và Huyền Thoại Thập Luân,425,Những Kẻ Thách Đấu,0.305556,4
+132,Shang-Chi và Huyền Thoại Thập Luân,407,Elvis,0.292413,5
+133,Frankenstein,352,ಕಾಂತಾರ: ಅಧ್ಯಾಯ - ೧,0.346086,1
+133,Frankenstein,113,Con trai của Shakespeare,0.340305,2
+133,Frankenstein,329,Wonka,0.339406,3
+133,Frankenstein,233,Black Adam,0.332697,4
+133,Frankenstein,333,Người Nhân Bản,0.319973,5
+134,Lỗi Của Chúng Ta,313,Tội Lỗi: London,0.509429,1
+134,Lỗi Của Chúng Ta,186,Lỗi Tại Anh,0.465248,2
+134,Lỗi Của Chúng Ta,51,Từ Khi Chúng Ta Tan Vỡ,0.360584,3
+134,Lỗi Của Chúng Ta,79,Tội Lỗi,0.335079,4
+134,Lỗi Của Chúng Ta,215,Chuộc Lại Tình Yêu,0.289936,5
+135,Exit 8: Ga Tàu Vô Tận,166,Lưỡi hái tử thần: Huyết thống,0.319485,1
+135,Exit 8: Ga Tàu Vô Tận,409,Mật Danh: Kế Toán 2,0.271822,2
+135,Exit 8: Ga Tàu Vô Tận,484,Điện Thoại Đen,0.269658,3
+135,Exit 8: Ga Tàu Vô Tận,183,Trăm Dặm Tử Thần,0.247849,4
+135,Exit 8: Ga Tàu Vô Tận,332,Tiếng Thét 6,0.247204,5
+136,Mardaani 3,248,Normal,0.318028,1
+136,Mardaani 3,404,Ikatan Darah,0.318028,2
+136,Mardaani 3,427,Nữ Chiến Binh Sonja,0.317581,3
+136,Mardaani 3,189,Oscar Shaw,0.31429,4
+136,Mardaani 3,164,धुरंधर: द रिवेंज,0.313269,5
+137,Mortal Kombat: Cuộc Chiến Sinh Tử,155,Bí Kíp Luyện Rồng,0.302182,1
+137,Mortal Kombat: Cuộc Chiến Sinh Tử,337,Điệp Viên 007: Không Phải Lúc Chết,0.295761,2
+137,Mortal Kombat: Cuộc Chiến Sinh Tử,256,Ngục Tối & Rồng: Danh Dự Của Kẻ Trộm,0.285747,3
+137,Mortal Kombat: Cuộc Chiến Sinh Tử,267,Cuộc Chiến Tương Lai,0.282714,4
+137,Mortal Kombat: Cuộc Chiến Sinh Tử,413,Cá Voi,0.282078,5
+138,Một bộ phim Minecraft,2,Phim Super Mario Thiên Hà,0.374425,1
+138,Một bộ phim Minecraft,344,Sirat: Chuyến Đi Bão Cát,0.365095,2
+138,Một bộ phim Minecraft,105,Cô Dâu!,0.364823,3
+138,Một bộ phim Minecraft,389,Sát Nhân Giấu Mặt: Chương 1,0.36456,4
+138,Một bộ phim Minecraft,447,Học Viện Anh Hùng: You're Next,0.364468,5
+139,Bộ Tứ Siêu Đẳng: Bước Đi Đầu Tiên,233,Black Adam,0.381745,1
+139,Bộ Tứ Siêu Đẳng: Bước Đi Đầu Tiên,321,Thor: Tình Yêu và Sấm Sét,0.290104,2
+139,Bộ Tứ Siêu Đẳng: Bước Đi Đầu Tiên,168,Nhà Ven Đường,0.27346,3
+139,Bộ Tứ Siêu Đẳng: Bước Đi Đầu Tiên,283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.268644,4
+139,Bộ Tứ Siêu Đẳng: Bước Đi Đầu Tiên,447,Học Viện Anh Hùng: You're Next,0.266767,5
+140,Hành Tinh Cát,152,Hành Tinh Cát: Phần Hai,0.426779,1
+140,Hành Tinh Cát,283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.395257,2
+140,Hành Tinh Cát,267,Cuộc Chiến Tương Lai,0.324271,3
+140,Hành Tinh Cát,12,"Tuyển Thủ Dê: ""Mùi"" Vị Chiến Thắng",0.315216,4
+140,Hành Tinh Cát,20,Quái Thú Vô Hình: Vùng Đất Chết Chóc,0.315139,5
+141,Graphic Desires,433,Wardriver,1.0,1
+141,Graphic Desires,438,No Ordinary Heist,1.0,2
+141,Graphic Desires,189,Oscar Shaw,0.777725,3
+141,Graphic Desires,248,Normal,0.75379,4
+141,Graphic Desires,404,Ikatan Darah,0.75379,5
+142,SpongeBob: Lời Nguyền Hải Tặc,405,Pinocchio and the Water of Life,0.832944,1
+142,SpongeBob: Lời Nguyền Hải Tặc,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.826581,2
+142,SpongeBob: Lời Nguyền Hải Tặc,386,"Miraculous World : Tokyo, Stellar Force",0.689171,3
+142,SpongeBob: Lời Nguyền Hải Tặc,395,Prep & Landing: The Snowball Protocol,0.664721,4
+142,SpongeBob: Lời Nguyền Hải Tặc,68,Buen Camino,0.644067,5
+143,Nhím Sonic 3,361,Nhím Sonic 2,0.553802,1
+143,Nhím Sonic 3,310,Nhím Sonic,0.545669,2
+143,Nhím Sonic 3,498,Ác Quỷ Ma Sơ II,0.24475,3
+143,Nhím Sonic 3,447,Học Viện Anh Hùng: You're Next,0.216106,4
+143,Nhím Sonic 3,230,Thunderbolts*,0.21061,5
+144,Clemente,439,Halina Ni Aliya,1.0,1
+144,Clemente,301,Obi-Wan Kenobi: Sự Trở Lại Của Jedi,0.787051,2
+144,Clemente,92,Michael Jackson: Faking It,0.636362,3
+144,Clemente,480,Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),0.558377,4
+144,Clemente,35,Cảnh ăn tiền: Câu chuyện về Pornhub,0.500193,5
+145,Bāhubali: The Epic,263,Vanaveera,0.704438,1
+145,Bāhubali: The Epic,16,The Crucifix: Blood of the Exorcist,0.643541,2
+145,Bāhubali: The Epic,30,The Red Book Ritual: Gates of Hell,0.643541,3
+145,Bāhubali: The Epic,31,Slaughterhouse On The Hill,0.643541,4
+145,Bāhubali: The Epic,156,The Deadly Little Mermaid,0.643541,5
+146,Mật Vụ Phụ Hồ,14,Kẻ Ẩn Dật,0.39175,1
+146,Mật Vụ Phụ Hồ,48,Người bảo vệ,0.349173,2
+146,Mật Vụ Phụ Hồ,350,Phim Xì Trum,0.322261,3
+146,Mật Vụ Phụ Hồ,402,Em Yêu,0.314255,4
+146,Mật Vụ Phụ Hồ,463,Ngồi Bên Nòng Súng,0.302622,5
+147,Barbie,8,Yêu Nữ Thích Hàng Hiệu 2,0.48753,1
+147,Barbie,299,"""Sói"" Thủ Đối Đầu - Wolfs",0.317499,2
+147,Barbie,329,Wonka,0.292244,3
+147,Barbie,192,Godzilla x Kong: Đế Chế Mới,0.290768,4
+147,Barbie,247,Elio: Cậu Bé Đến Từ Trái Đất,0.283437,5
+148,Marty Vô Song,407,Elvis,0.369103,1
+148,Marty Vô Song,171,Cruella,0.352419,2
+148,Marty Vô Song,360,Bên Lề: Chàng Tiền Vệ Và Tôi,0.325888,3
+148,Marty Vô Song,400,Transformers: Quái Thú Trỗi Dậy,0.299393,4
+148,Marty Vô Song,345,Babylon,0.281359,5
+149,Giờ Mất Tích,54,Một bộ phim của Lee Cronin: Xác ướp,0.294677,1
+149,Giờ Mất Tích,348,Em Sẽ Khử Anh,0.292297,2
+149,Giờ Mất Tích,406,Án Mạng ở Tòa Đại Sứ,0.291634,3
+149,Giờ Mất Tích,86,Đồi Câm Lặng: Ác Mộng Trong Sương,0.256213,4
+149,Giờ Mất Tích,75,28 Năm Sau: Ngôi Đền Tử Thần,0.239228,5
+150,Kẻ Trộm Mặt Trăng 4,412,Minions: Sự Trỗi Dậy Của Gru,0.531342,1
+150,Kẻ Trộm Mặt Trăng 4,205,Gấu Đỏ Biến Hình,0.270819,2
+150,Kẻ Trộm Mặt Trăng 4,94,Phi Công Siêu Đẳng: Maverick,0.231054,3
+150,Kẻ Trộm Mặt Trăng 4,354,Nàng Tiên Cá,0.222374,4
+150,Kẻ Trộm Mặt Trăng 4,236,Kế Hoạch Bảo Vệ Gia Đình 2 - The Family Plan 2,0.217736,5
+151,Mèo Rừng,230,Thunderbolts*,0.305656,1
+151,Mèo Rừng,116,Trận Chiến Sau Trận Chiến,0.298676,2
+151,Mèo Rừng,21,Tội Phạm 101,0.282605,3
+151,Mèo Rừng,327,Phi Vụ Cuối Cùng,0.266978,4
+151,Mèo Rừng,463,Ngồi Bên Nòng Súng,0.260026,5
+152,Hành Tinh Cát: Phần Hai,140,Hành Tinh Cát,0.426779,1
+152,Hành Tinh Cát: Phần Hai,61,Thực Thi Công Lý,0.332491,2
+152,Hành Tinh Cát: Phần Hai,158,Từ Vũ Trụ John Wick: Ballerina,0.323172,3
+152,Hành Tinh Cát: Phần Hai,315,Phát Súng Cuối Cùng,0.321022,4
+152,Hành Tinh Cát: Phần Hai,463,Ngồi Bên Nòng Súng,0.306788,5
+153,Người Dơi: Vạch Trần Sự Thật,409,Mật Danh: Kế Toán 2,0.33031,1
+153,Người Dơi: Vạch Trần Sự Thật,225,Võ Sĩ Giác Đấu II,0.304034,2
+153,Người Dơi: Vạch Trần Sự Thật,286,M3GAN 2.0,0.301002,3
+153,Người Dơi: Vạch Trần Sự Thật,95,The Yeti,0.294397,4
+153,Người Dơi: Vạch Trần Sự Thật,376,Janur Ireng: Sewu Dino the Prequel,0.294397,5
+154,Solo Leveling -reawakening-,111,Chainsaw Man - The Movie: Chương Reze,0.348099,1
+154,Solo Leveling -reawakening-,478,Mùa Hè Của Luca,0.338512,2
+154,Solo Leveling -reawakening-,231,Trò Chơi Ảo Giác: Ares,0.30606,3
+154,Solo Leveling -reawakening-,494,Thợ Săn Cổ Vật,0.297705,4
+154,Solo Leveling -reawakening-,383,Mật Mã Đỏ,0.290515,5
+155,Bí Kíp Luyện Rồng,84,Kung Fu Panda 4,0.411583,1
+155,Bí Kíp Luyện Rồng,256,Ngục Tối & Rồng: Danh Dự Của Kẻ Trộm,0.407931,2
+155,Bí Kíp Luyện Rồng,137,Mortal Kombat: Cuộc Chiến Sinh Tử,0.302182,3
+155,Bí Kíp Luyện Rồng,133,Frankenstein,0.291134,4
+155,Bí Kíp Luyện Rồng,396,Raya và Rồng Thần Cuối Cùng,0.269208,5
+156,The Deadly Little Mermaid,16,The Crucifix: Blood of the Exorcist,1.0,1
+156,The Deadly Little Mermaid,30,The Red Book Ritual: Gates of Hell,1.0,2
+156,The Deadly Little Mermaid,31,Slaughterhouse On The Hill,1.0,3
+156,The Deadly Little Mermaid,169,The House on Haunted Grounds,1.0,4
+156,The Deadly Little Mermaid,95,The Yeti,0.899314,5
+157,Oán Thai Đòi Mẹ,390,Dự Án Đẫm Máu,0.233907,1
+157,Oán Thai Đòi Mẹ,110,Già Gân Báo Thù 2,0.232645,2
+157,Oán Thai Đòi Mẹ,304,Tenet,0.210351,3
+157,Oán Thai Đòi Mẹ,231,Trò Chơi Ảo Giác: Ares,0.209221,4
+157,Oán Thai Đòi Mẹ,288,ข้างบ้าน,0.20919,5
+158,Từ Vũ Trụ John Wick: Ballerina,152,Hành Tinh Cát: Phần Hai,0.323172,1
+158,Từ Vũ Trụ John Wick: Ballerina,189,Oscar Shaw,0.266731,2
+158,Từ Vũ Trụ John Wick: Ballerina,248,Normal,0.263596,3
+158,Từ Vũ Trụ John Wick: Ballerina,404,Ikatan Darah,0.263596,4
+158,Từ Vũ Trụ John Wick: Ballerina,168,Nhà Ven Đường,0.258959,5
+159,Sundutan,103,Stepdaddy,1.0,1
+159,Sundutan,188,Check-In,1.0,2
+159,Sundutan,218,Sarah's Oil,1.0,3
+159,Sundutan,255,Kesong Puti,1.0,4
+159,Sundutan,297,Kulong,1.0,5
+160,La caja azul,47,तू या मैं,0.972051,1
+160,La caja azul,234,Taboo: Family Secrets,0.885212,2
+160,La caja azul,207,Abot Langit,0.811102,3
+160,La caja azul,6,Твоё сердце будет разбито,0.706769,4
+160,La caja azul,127,Дур тачаалын эрэлд,0.706769,5
+161,Beurtkrag,1,Săn Mạng,0.0,1
+161,Beurtkrag,2,Phim Super Mario Thiên Hà,0.0,2
+161,Beurtkrag,3,Cuộc phiêu lưu biến hóa,0.0,3
+161,Beurtkrag,4,Cứu,0.0,4
+161,Beurtkrag,5,Michael,0.0,5
+162,Lilo và Stitch,247,Elio: Cậu Bé Đến Từ Trái Đất,0.429245,1
+162,Lilo và Stitch,289,Cuộc Sống Nhiệm Màu,0.352905,2
+162,Lilo và Stitch,205,Gấu Đỏ Biến Hình,0.330628,3
+162,Lilo và Stitch,19,Phi Vụ Động Trời 2,0.316146,4
+162,Lilo và Stitch,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.284055,5
+163,Infiltrate,10,Venganza,1.0,1
+163,Infiltrate,209,Seven Snipers,1.0,2
+163,Infiltrate,482,One Spoon of Chocolate,0.871296,3
+163,Infiltrate,172,Don't Mess with Grandma,0.837069,4
+163,Infiltrate,312,Apex,0.833154,5
+164,धुरंधर: द रिवेंज,178,धुरंधर,1.0,1
+164,धुरंधर: द रिवेंज,248,Normal,0.985035,2
+164,धुरंधर: द रिवेंज,404,Ikatan Darah,0.985035,3
+164,धुरंधर: द रिवेंज,189,Oscar Shaw,0.947106,4
+164,धुरंधर: द रिवेंज,141,Graphic Desires,0.705537,5
+165,Những Kẻ Theo Dõi,389,Sát Nhân Giấu Mặt: Chương 1,0.294564,1
+165,Những Kẻ Theo Dõi,484,Điện Thoại Đen,0.288566,2
+165,Những Kẻ Theo Dõi,487,Anaconda: Khu Rừng Nguyền Rủa,0.271746,3
+165,Những Kẻ Theo Dõi,91,Đội Thám Tử Cừu: Án Mạng Lúc Nửa Đêm,0.268678,4
+165,Những Kẻ Theo Dõi,379,Sát Thủ Nhân Tạo 2 : Mẫu Vật Còn Lại,0.266674,5
+166,Lưỡi hái tử thần: Huyết thống,135,Exit 8: Ga Tàu Vô Tận,0.319485,1
+166,Lưỡi hái tử thần: Huyết thống,54,Một bộ phim của Lee Cronin: Xác ướp,0.301117,2
+166,Lưỡi hái tử thần: Huyết thống,402,Em Yêu,0.291909,3
+166,Lưỡi hái tử thần: Huyết thống,346,Lọ Lem Thời Hiện Đại,0.286651,4
+166,Lưỡi hái tử thần: Huyết thống,307,Encanto: Vùng Đất Thần Kỳ,0.285631,5
+167,Gã Điên Báo Thù,257,Kraven: Thợ Săn Thủ Lĩnh,0.365633,1
+167,Gã Điên Báo Thù,322,Báo Thủ Báo Nhà,0.364672,2
+167,Gã Điên Báo Thù,43,Lăng Nhăng,0.340918,3
+167,Gã Điên Báo Thù,61,Thực Thi Công Lý,0.336874,4
+167,Gã Điên Báo Thù,59,Người Nhện: Không Còn Nhà,0.333323,5
+168,Nhà Ven Đường,329,Wonka,0.435233,1
+168,Nhà Ven Đường,345,Babylon,0.394285,2
+168,Nhà Ven Đường,75,28 Năm Sau: Ngôi Đền Tử Thần,0.33934,3
+168,Nhà Ven Đường,390,Dự Án Đẫm Máu,0.334935,4
+168,Nhà Ven Đường,233,Black Adam,0.328191,5
+169,The House on Haunted Grounds,16,The Crucifix: Blood of the Exorcist,1.0,1
+169,The House on Haunted Grounds,30,The Red Book Ritual: Gates of Hell,1.0,2
+169,The House on Haunted Grounds,31,Slaughterhouse On The Hill,1.0,3
+169,The House on Haunted Grounds,156,The Deadly Little Mermaid,1.0,4
+169,The House on Haunted Grounds,95,The Yeti,0.899314,5
+170,L'Homme qui rétrécit,198,Broken Time,0.67092,1
+170,L'Homme qui rétrécit,55,Starbright,0.625883,2
+170,L'Homme qui rétrécit,312,Apex,0.620434,3
+170,L'Homme qui rétrécit,201,Phục Tùng,0.595128,4
+170,L'Homme qui rétrécit,190,Hard Matter,0.590638,5
+171,Cruella,345,Babylon,0.384476,1
+171,Cruella,402,Em Yêu,0.359939,2
+171,Cruella,337,Điệp Viên 007: Không Phải Lúc Chết,0.352938,3
+171,Cruella,148,Marty Vô Song,0.352419,4
+171,Cruella,105,Cô Dâu!,0.339967,5
+172,Don't Mess with Grandma,10,Venganza,0.837069,1
+172,Don't Mess with Grandma,163,Infiltrate,0.837069,2
+172,Don't Mess with Grandma,209,Seven Snipers,0.837069,3
+172,Don't Mess with Grandma,223,വാഴ II,0.750893,4
+172,Don't Mess with Grandma,32,Balls Up,0.729584,5
+173,Băng Đảng Quái Kiệt 2,327,Phi Vụ Cuối Cùng,0.34819,1
+173,Băng Đảng Quái Kiệt 2,90,Superman,0.287431,2
+173,Băng Đảng Quái Kiệt 2,177,Phi Vụ Thanh Toán Hào Môn,0.28168,3
+173,Băng Đảng Quái Kiệt 2,413,Cá Voi,0.269126,4
+173,Băng Đảng Quái Kiệt 2,134,Lỗi Của Chúng Ta,0.265518,5
+174,飞驰人生3,461,Et plus si affinités,1.0,1
+174,飞驰人生3,378,"Sobriedad, me estás matando",0.905346,2
+174,飞驰人生3,454,বনলতা এক্সপ্রেস,0.760606,3
+174,飞驰人生3,453,Một Người Đàn Ông Khác,0.668233,4
+174,飞驰人生3,263,Vanaveera,0.417844,5
+175,Kẻ Vô Danh 2,281,시누이의 맛 2,0.33001,1
+175,Kẻ Vô Danh 2,432,아들의 여친 아빠의 여친 2,0.33001,2
+175,Kẻ Vô Danh 2,128,Hành Trình Của Moana 2,0.313949,3
+175,Kẻ Vô Danh 2,368,Kế Hoạch Bảo Vệ Gia Đình - The Family Plan,0.275636,4
+175,Kẻ Vô Danh 2,132,Shang-Chi và Huyền Thoại Thập Luân,0.272525,5
+176,Không Còn Lựa Chọn,466,Nhóc Trùm: Nối Nghiệp Gia Đình,0.31724,1
+176,Không Còn Lựa Chọn,299,"""Sói"" Thủ Đối Đầu - Wolfs",0.309178,2
+176,Không Còn Lựa Chọn,203,Kẻ Vô Danh,0.301197,3
+176,Không Còn Lựa Chọn,69,Tên tôi là Agneta,0.289262,4
+176,Không Còn Lựa Chọn,110,Già Gân Báo Thù 2,0.277281,5
+177,Phi Vụ Thanh Toán Hào Môn,378,"Sobriedad, me estás matando",0.311226,1
+177,Phi Vụ Thanh Toán Hào Môn,174,飞驰人生3,0.291664,2
+177,Phi Vụ Thanh Toán Hào Môn,461,Et plus si affinités,0.291664,3
+177,Phi Vụ Thanh Toán Hào Môn,173,Băng Đảng Quái Kiệt 2,0.28168,4
+177,Phi Vụ Thanh Toán Hào Môn,90,Superman,0.244494,5
+178,धुरंधर,164,धुरंधर: द रिवेंज,1.0,1
+178,धुरंधर,248,Normal,0.985035,2
+178,धुरंधर,404,Ikatan Darah,0.985035,3
+178,धुरंधर,189,Oscar Shaw,0.947106,4
+178,धुरंधर,141,Graphic Desires,0.705537,5
+179,Sát Thủ John Wick: Phần 4,435,Дур тачаалын эрэлд 4,0.367155,1
+179,Sát Thủ John Wick: Phần 4,471,Mantis,0.293879,2
+179,Sát Thủ John Wick: Phần 4,320,Thiện Ác Đối Đầu 3,0.291879,3
+179,Sát Thủ John Wick: Phần 4,419,Scorpio Nights 4,0.284433,4
+179,Sát Thủ John Wick: Phần 4,284,Cá Voi Sát Thủ,0.283505,5
+180,Venom: Kèo Cuối,262,Làn Sóng Mới,0.386835,1
+180,Venom: Kèo Cuối,295,Kẻ Đồng Hành,0.357728,2
+180,Venom: Kèo Cuối,254,Wicked: Phần 2,0.338593,3
+180,Venom: Kèo Cuối,337,Điệp Viên 007: Không Phải Lúc Chết,0.315435,4
+180,Venom: Kèo Cuối,388,Joker: Điên Có Đôi,0.291749,5
+181,Linh Trưởng,54,Một bộ phim của Lee Cronin: Xác ướp,0.444582,1
+181,Linh Trưởng,346,Lọ Lem Thời Hiện Đại,0.33113,2
+181,Linh Trưởng,392,Lốc Xoáy Tử Thần,0.322761,3
+181,Linh Trưởng,278,Cười 2,0.300964,4
+181,Linh Trưởng,11,Avatar: Lửa và Tro Tàn,0.292555,5
+182,Khách Sạn Của Quỷ,428,Kẻ Gom Xác,0.374945,1
+182,Khách Sạn Của Quỷ,484,Điện Thoại Đen,0.314384,2
+182,Khách Sạn Của Quỷ,52,Tiếng Còi Tử Thần,0.30692,3
+182,Khách Sạn Của Quỷ,219,Điệp Viên Zeta,0.299913,4
+182,Khách Sạn Của Quỷ,392,Lốc Xoáy Tử Thần,0.29366,5
+183,Trăm Dặm Tử Thần,52,Tiếng Còi Tử Thần,0.357935,1
+183,Trăm Dặm Tử Thần,75,28 Năm Sau: Ngôi Đền Tử Thần,0.312516,2
+183,Trăm Dặm Tử Thần,418,Thảm Họa Chernobyl,0.286346,3
+183,Trăm Dặm Tử Thần,12,"Tuyển Thủ Dê: ""Mùi"" Vị Chiến Thắng",0.283903,4
+183,Trăm Dặm Tử Thần,337,Điệp Viên 007: Không Phải Lúc Chết,0.278013,5
+184,Điện Thoại Đen 2,484,Điện Thoại Đen,0.398661,1
+184,Điện Thoại Đen 2,409,Mật Danh: Kế Toán 2,0.366426,2
+184,Điện Thoại Đen 2,428,Kẻ Gom Xác,0.317576,3
+184,Điện Thoại Đen 2,389,Sát Nhân Giấu Mặt: Chương 1,0.316966,4
+184,Điện Thoại Đen 2,115,Sát Nhân Điên Loạn,0.31557,5
+185,Quá Nhanh Quá Nguy Hiểm 10,248,Normal,0.336359,1
+185,Quá Nhanh Quá Nguy Hiểm 10,404,Ikatan Darah,0.336359,2
+185,Quá Nhanh Quá Nguy Hiểm 10,189,Oscar Shaw,0.332405,3
+185,Quá Nhanh Quá Nguy Hiểm 10,164,धुरंधर: द रिवेंज,0.331326,4
+185,Quá Nhanh Quá Nguy Hiểm 10,178,धुरंधर,0.331326,5
+186,Lỗi Tại Anh,313,Tội Lỗi: London,0.489056,1
+186,Lỗi Tại Anh,134,Lỗi Của Chúng Ta,0.465248,2
+186,Lỗi Tại Anh,500,Nơi Tình Yêu Kết Thúc,0.358756,3
+186,Lỗi Tại Anh,57,Mike & Nick & Nick & Alice,0.323766,4
+186,Lỗi Tại Anh,79,Tội Lỗi,0.290348,5
+187,Cắt Ngón Thử Hài,346,Lọ Lem Thời Hiện Đại,0.376815,1
+187,Cắt Ngón Thử Hài,48,Người bảo vệ,0.373061,2
+187,Cắt Ngón Thử Hài,413,Cá Voi,0.344524,3
+187,Cắt Ngón Thử Hài,273,Cô Gái Bị Nhốt Dưới Hầm,0.338198,4
+187,Cắt Ngón Thử Hài,366,Ngày Thứ Sáu Siêu Kỳ Quái,0.327132,5
+188,Check-In,103,Stepdaddy,1.0,1
+188,Check-In,159,Sundutan,1.0,2
+188,Check-In,218,Sarah's Oil,1.0,3
+188,Check-In,255,Kesong Puti,1.0,4
+188,Check-In,297,Kulong,1.0,5
+189,Oscar Shaw,248,Normal,0.988245,1
+189,Oscar Shaw,404,Ikatan Darah,0.988245,2
+189,Oscar Shaw,164,धुरंधर: द रिवेंज,0.947106,3
+189,Oscar Shaw,178,धुरंधर,0.947106,4
+189,Oscar Shaw,141,Graphic Desires,0.777725,5
+190,Hard Matter,312,Apex,0.922307,1
+190,Hard Matter,482,One Spoon of Chocolate,0.89042,2
+190,Hard Matter,198,Broken Time,0.811018,3
+190,Hard Matter,17,Brothers Under Fire,0.792466,4
+190,Hard Matter,263,Vanaveera,0.779089,5
+191,Greenland: Thảm Họa Thiên Thạch,284,Cá Voi Sát Thủ,0.297884,1
+191,Greenland: Thảm Họa Thiên Thạch,382,Khế Ước,0.28039,2
+191,Greenland: Thảm Họa Thiên Thạch,13,Thoát Khỏi Tận Thế,0.259179,3
+191,Greenland: Thảm Họa Thiên Thạch,455,Đặc Vụ Mật,0.24807,4
+191,Greenland: Thảm Họa Thiên Thạch,200,Quái Thú Vô Hình: Săn Mồi,0.247766,5
+192,Godzilla x Kong: Đế Chế Mới,7,Chúng Sẽ Đoạt Mạng,0.331527,1
+192,Godzilla x Kong: Đế Chế Mới,147,Barbie,0.290768,2
+192,Godzilla x Kong: Đế Chế Mới,299,"""Sói"" Thủ Đối Đầu - Wolfs",0.270137,3
+192,Godzilla x Kong: Đế Chế Mới,233,Black Adam,0.250109,4
+192,Godzilla x Kong: Đế Chế Mới,312,Apex,0.241876,5
+193,Cuộc phiêu lưu trong giấc mộng,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.6219,1
+193,Cuộc phiêu lưu trong giấc mộng,405,Pinocchio and the Water of Life,0.616741,2
+193,Cuộc phiêu lưu trong giấc mộng,68,Buen Camino,0.567422,3
+193,Cuộc phiêu lưu trong giấc mộng,142,SpongeBob: Lời Nguyền Hải Tặc,0.513711,4
+193,Cuộc phiêu lưu trong giấc mộng,386,"Miraculous World : Tokyo, Stellar Force",0.477368,5
+194,Hãy Hỏi Tôi Điều Bạn Muốn,45,“Đồi Gió Hú”,0.394343,1
+194,Hãy Hỏi Tôi Điều Bạn Muốn,402,Em Yêu,0.357877,2
+194,Hãy Hỏi Tôi Điều Bạn Muốn,171,Cruella,0.322848,3
+194,Hãy Hỏi Tôi Điều Bạn Muốn,329,Wonka,0.309937,4
+194,Hãy Hỏi Tôi Điều Bạn Muốn,407,Elvis,0.295242,5
+195,28 Năm Sau: Hậu Tận Thế,39,Thảm Họa Thiên Thạch 2: Đại Di Cư,0.358312,1
+195,28 Năm Sau: Hậu Tận Thế,210,Suicide Squad: Điệp Vụ Cảm Tử,0.268316,2
+195,28 Năm Sau: Hậu Tận Thế,396,Raya và Rồng Thần Cuối Cùng,0.257423,3
+195,28 Năm Sau: Hậu Tận Thế,20,Quái Thú Vô Hình: Vùng Đất Chết Chóc,0.252681,4
+195,28 Năm Sau: Hậu Tận Thế,217,Flash,0.23599,5
+196,Băng Tan,382,Khế Ước,0.259018,1
+196,Băng Tan,323,Phi Vụ Bẩn,0.253188,2
+196,Băng Tan,457,Biệt Tích - Ghosted,0.224381,3
+196,Băng Tan,210,Suicide Squad: Điệp Vụ Cảm Tử,0.214139,4
+196,Băng Tan,344,Sirat: Chuyến Đi Bão Cát,0.213807,5
+197,बॉर्डर २,375,Chiếc Xe Tank,0.797048,1
+197,बॉर्डर २,394,Primitive War,0.75091,2
+197,बॉर्डर २,22,Rise of the Conqueror,0.688948,3
+197,बॉर्डर २,263,Vanaveera,0.657037,4
+197,बॉर्डर २,482,One Spoon of Chocolate,0.575339,5
+198,Broken Time,312,Apex,0.882866,1
+198,Broken Time,201,Phục Tùng,0.846855,2
+198,Broken Time,190,Hard Matter,0.811018,3
+198,Broken Time,170,L'Homme qui rétrécit,0.67092,4
+198,Broken Time,10,Venganza,0.591776,5
+199,Beauty from Pain,6,Твоё сердце будет разбито,1.0,1
+199,Beauty from Pain,127,Дур тачаалын эрэлд,1.0,2
+199,Beauty from Pain,131,Donselya,1.0,3
+199,Beauty from Pain,232,Tayuan,1.0,4
+199,Beauty from Pain,287,Ídolos,1.0,5
+200,Quái Thú Vô Hình: Săn Mồi,392,Lốc Xoáy Tử Thần,0.311922,1
+200,Quái Thú Vô Hình: Săn Mồi,400,Transformers: Quái Thú Trỗi Dậy,0.273562,2
+200,Quái Thú Vô Hình: Săn Mồi,278,Cười 2,0.271821,3
+200,Quái Thú Vô Hình: Săn Mồi,14,Kẻ Ẩn Dật,0.271598,4
+200,Quái Thú Vô Hình: Săn Mồi,324,Yêu Nhầm Tội Nhân,0.258695,5
+201,Phục Tùng,198,Broken Time,0.846855,1
+201,Phục Tùng,305,Deep Water,0.846855,2
+201,Phục Tùng,288,ข้างบ้าน,0.783431,3
+201,Phục Tùng,312,Apex,0.775221,4
+201,Phục Tùng,190,Hard Matter,0.73243,5
+202,Ghét Mà Vẫn Yêu,500,Nơi Tình Yêu Kết Thúc,0.270167,1
+202,Ghét Mà Vẫn Yêu,303,Cuộc Tình Vụng Trộm,0.255148,2
+202,Ghét Mà Vẫn Yêu,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.251889,3
+202,Ghét Mà Vẫn Yêu,220,Yêu Em Nhé,0.250605,4
+202,Ghét Mà Vẫn Yêu,38,Tân Nương Khát Tình,0.239222,5
+203,Kẻ Vô Danh,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.398355,1
+203,Kẻ Vô Danh,409,Mật Danh: Kế Toán 2,0.376228,2
+203,Kẻ Vô Danh,472,Kingsman: Khởi Nguồn,0.370247,3
+203,Kẻ Vô Danh,368,Kế Hoạch Bảo Vệ Gia Đình - The Family Plan,0.333296,4
+203,Kẻ Vô Danh,425,Những Kẻ Thách Đấu,0.331437,5
+204,Nuremberg: Phiên Tòa Lịch Sử,411,صوت هند رجب,0.560834,1
+204,Nuremberg: Phiên Tòa Lịch Sử,22,Rise of the Conqueror,0.466555,2
+204,Nuremberg: Phiên Tòa Lịch Sử,244,镖人：风起大漠,0.44024,3
+204,Nuremberg: Phiên Tòa Lịch Sử,436,राजा शिवाजी,0.44024,4
+204,Nuremberg: Phiên Tòa Lịch Sử,252,I Swear,0.399448,5
+205,Gấu Đỏ Biến Hình,247,Elio: Cậu Bé Đến Từ Trái Đất,0.356748,1
+205,Gấu Đỏ Biến Hình,366,Ngày Thứ Sáu Siêu Kỳ Quái,0.349454,2
+205,Gấu Đỏ Biến Hình,162,Lilo và Stitch,0.330628,3
+205,Gấu Đỏ Biến Hình,464,Quái Vật,0.326678,4
+205,Gấu Đỏ Biến Hình,393,SCARLET,0.299912,5
+206,Nàng Bạch Tuyết,354,Nàng Tiên Cá,0.324074,1
+206,Nàng Bạch Tuyết,79,Tội Lỗi,0.285166,2
+206,Nàng Bạch Tuyết,104,Bạn cùng phòng,0.258238,3
+206,Nàng Bạch Tuyết,246,Xứ Sở Các Nguyên Tố,0.25565,4
+206,Nàng Bạch Tuyết,277,Cô Gái Thế Kỷ 20,0.221711,5
+207,Abot Langit,370,중년부부 스와핑 워크샵,0.942557,1
+207,Abot Langit,160,La caja azul,0.811102,2
+207,Abot Langit,6,Твоё сердце будет разбито,0.806651,3
+207,Abot Langit,127,Дур тачаалын эрэлд,0.806651,4
+207,Abot Langit,131,Donselya,0.806651,5
+208,Kho Lạnh Chết Chóc,355,Eternals: Chủng Tộc Bất Tử,0.346008,1
+208,Kho Lạnh Chết Chóc,284,Cá Voi Sát Thủ,0.314589,2
+208,Kho Lạnh Chết Chóc,3,Cuộc phiêu lưu biến hóa,0.262451,3
+208,Kho Lạnh Chết Chóc,97,Hẻm Núi - The Gorge,0.262106,4
+208,Kho Lạnh Chết Chóc,53,Khá nguy hiểm,0.259065,5
+209,Seven Snipers,10,Venganza,1.0,1
+209,Seven Snipers,163,Infiltrate,1.0,2
+209,Seven Snipers,482,One Spoon of Chocolate,0.871296,3
+209,Seven Snipers,172,Don't Mess with Grandma,0.837069,4
+209,Seven Snipers,312,Apex,0.833154,5
+210,Suicide Squad: Điệp Vụ Cảm Tử,125,Robot Hoang Dã,0.329746,1
+210,Suicide Squad: Điệp Vụ Cảm Tử,323,Phi Vụ Bẩn,0.321023,2
+210,Suicide Squad: Điệp Vụ Cảm Tử,338,Con Đường Băng 2: Trả Đũa,0.31836,3
+210,Suicide Squad: Điệp Vụ Cảm Tử,230,Thunderbolts*,0.306319,4
+210,Suicide Squad: Điệp Vụ Cảm Tử,231,Trò Chơi Ảo Giác: Ares,0.299918,5
+211,Bĩ Cực Thái Lai,105,Cô Dâu!,0.298882,1
+211,Bĩ Cực Thái Lai,96,Mật Vụ Ong,0.283352,2
+211,Bĩ Cực Thái Lai,251,Đừng nhìn lên,0.272704,3
+211,Bĩ Cực Thái Lai,235,Cuộc Chiến Ngoài Hành Tinh,0.252716,4
+211,Bĩ Cực Thái Lai,428,Kẻ Gom Xác,0.250622,5
+212,Mật Nghị Vatican,29,Xạ Thủ Bắn Tỉa: Vô Tổ Quốc,0.351338,1
+212,Mật Nghị Vatican,241,Captain America: Thế Giới Mới,0.327416,2
+212,Mật Nghị Vatican,112,Oppenheimer,0.29403,3
+212,Mật Nghị Vatican,358,Otto: Bác Hàng Xóm Khó Ở,0.29359,4
+212,Mật Nghị Vatican,262,Làn Sóng Mới,0.288019,5
+213,Phù Thủy Tối Thượng: Đa Vũ Trụ Hỗn Loạn,109,Người Nhện: Du Hành Vũ Trụ Nhện,0.339494,1
+213,Phù Thủy Tối Thượng: Đa Vũ Trụ Hỗn Loạn,462,Vùng Đất Câm Lặng: Phần II,0.291896,2
+213,Phù Thủy Tối Thượng: Đa Vũ Trụ Hỗn Loạn,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.284202,3
+213,Phù Thủy Tối Thượng: Đa Vũ Trụ Hỗn Loạn,59,Người Nhện: Không Còn Nhà,0.280277,4
+213,Phù Thủy Tối Thượng: Đa Vũ Trụ Hỗn Loạn,18,Ống Kính Ma Quái,0.278375,5
+214,Buổi Hẹn Chơi,257,Kraven: Thợ Săn Thủ Lĩnh,0.529492,1
+214,Buổi Hẹn Chơi,69,Tên tôi là Agneta,0.330904,2
+214,Buổi Hẹn Chơi,302,Aquaman và Vương Quốc Thất Lạc,0.291787,3
+214,Buổi Hẹn Chơi,120,Lửa Địa Ngục,0.256171,4
+214,Buổi Hẹn Chơi,146,Mật Vụ Phụ Hồ,0.244701,5
+215,Chuộc Lại Tình Yêu,94,Phi Công Siêu Đẳng: Maverick,0.303345,1
+215,Chuộc Lại Tình Yêu,463,Ngồi Bên Nòng Súng,0.298538,2
+215,Chuộc Lại Tình Yêu,134,Lỗi Của Chúng Ta,0.289936,3
+215,Chuộc Lại Tình Yêu,313,Tội Lỗi: London,0.284488,4
+215,Chuộc Lại Tình Yêu,430,Poor Things,0.283295,5
+216,Vệ Binh Dải Ngân Hà 3,87,Trốn Chạy Tử Thần,0.2901,1
+216,Vệ Binh Dải Ngân Hà 3,245,여직원들 : 직장 연애사 3,0.283465,2
+216,Vệ Binh Dải Ngân Hà 3,265,Princess Cut 3: Beauty from Ashes,0.273636,3
+216,Vệ Binh Dải Ngân Hà 3,367,예쁜 여동생 3,0.273636,4
+216,Vệ Binh Dải Ngân Hà 3,275,Kaguya – Công chúa vũ trụ!,0.268614,5
+217,Flash,268,"Giải Cứu ""Guy""",0.348596,1
+217,Flash,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.311657,2
+217,Flash,337,Điệp Viên 007: Không Phải Lúc Chết,0.30505,3
+217,Flash,327,Phi Vụ Cuối Cùng,0.304834,4
+217,Flash,408,Transformers Một,0.303985,5
+218,Sarah's Oil,103,Stepdaddy,1.0,1
+218,Sarah's Oil,159,Sundutan,1.0,2
+218,Sarah's Oil,188,Check-In,1.0,3
+218,Sarah's Oil,255,Kesong Puti,1.0,4
+218,Sarah's Oil,297,Kulong,1.0,5
+219,Điệp Viên Zeta,182,Khách Sạn Của Quỷ,0.299913,1
+219,Điệp Viên Zeta,286,M3GAN 2.0,0.27177,2
+219,Điệp Viên Zeta,292,Cuộc Chiến Đa Vũ Trụ,0.250053,3
+219,Điệp Viên Zeta,212,Mật Nghị Vatican,0.24469,4
+219,Điệp Viên Zeta,345,Babylon,0.243065,5
+220,Yêu Em Nhé,107,Những Mảnh Ghép Cảm Xúc 2,0.360581,1
+220,Yêu Em Nhé,393,SCARLET,0.338366,2
+220,Yêu Em Nhé,425,Những Kẻ Thách Đấu,0.336667,3
+220,Yêu Em Nhé,327,Phi Vụ Cuối Cùng,0.334392,4
+220,Yêu Em Nhé,277,Cô Gái Thế Kỷ 20,0.323963,5
+221,Thần Dược,90,Superman,0.311159,1
+221,Thần Dược,333,Người Nhân Bản,0.279725,2
+221,Thần Dược,33,Cô Hầu Gái,0.276818,3
+221,Thần Dược,346,Lọ Lem Thời Hiện Đại,0.276347,4
+221,Thần Dược,273,Cô Gái Bị Nhốt Dưới Hầm,0.269645,5
+222,Lạc Trôi,362,Garfield - Mèo Béo Siêu Quậy,0.300158,1
+222,Lạc Trôi,476,Nhà Búp Bê Của Gabby: Phim Điện Ảnh,0.290887,2
+222,Lạc Trôi,459,PAW Patrol: Phim Siêu Đẳng,0.268528,3
+222,Lạc Trôi,357,Chó Cưng Đừng Sợ,0.262623,4
+222,Lạc Trôi,261,La Tiểu Hắc chiến ký 2,0.244104,5
+223,വാഴ II,263,Vanaveera,0.838731,1
+223,വാഴ II,172,Don't Mess with Grandma,0.750893,2
+223,വാഴ II,482,One Spoon of Chocolate,0.73444,3
+223,വാഴ II,32,Balls Up,0.726182,4
+223,വാഴ II,423,யூத்,0.699417,5
+224,Mèo Đi Hia: Điều Ước Cuối Cùng,7,Chúng Sẽ Đoạt Mạng,0.403877,1
+224,Mèo Đi Hia: Điều Ước Cuối Cùng,128,Hành Trình Của Moana 2,0.30716,2
+224,Mèo Đi Hia: Điều Ước Cuối Cùng,296,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Phần 1,0.292476,3
+224,Mèo Đi Hia: Điều Ước Cuối Cùng,1,Săn Mạng,0.284111,4
+224,Mèo Đi Hia: Điều Ước Cuối Cùng,61,Thực Thi Công Lý,0.277154,5
+225,Võ Sĩ Giác Đấu II,484,Điện Thoại Đen,0.332702,1
+225,Võ Sĩ Giác Đấu II,105,Cô Dâu!,0.315819,2
+225,Võ Sĩ Giác Đấu II,349,Siêu Nhí Karate: Những Câu Chuyện Huyền Thoại,0.306293,3
+225,Võ Sĩ Giác Đấu II,153,Người Dơi: Vạch Trần Sự Thật,0.304034,4
+225,Võ Sĩ Giác Đấu II,451,Đấu Trường Sinh Tử: Khúc Hát Của Chim Ca & Rắn Độc,0.301297,5
+226,Những Gã Trai Hư: Chơi Hay Bị Xơi,444,Tyler Rake: Nhiệm vụ giải cứu,0.302411,1
+226,Những Gã Trai Hư: Chơi Hay Bị Xơi,185,Quá Nhanh Quá Nguy Hiểm 10,0.280965,2
+226,Những Gã Trai Hư: Chơi Hay Bị Xơi,248,Normal,0.265935,3
+226,Những Gã Trai Hư: Chơi Hay Bị Xơi,404,Ikatan Darah,0.265935,4
+226,Những Gã Trai Hư: Chơi Hay Bị Xơi,189,Oscar Shaw,0.26549,5
+227,Họng Súng Vô Hình,171,Cruella,0.278365,1
+227,Họng Súng Vô Hình,463,Ngồi Bên Nòng Súng,0.276074,2
+227,Họng Súng Vô Hình,273,Cô Gái Bị Nhốt Dưới Hầm,0.250773,3
+227,Họng Súng Vô Hình,315,Phát Súng Cuối Cùng,0.234824,4
+227,Họng Súng Vô Hình,26,Bổ Phong Truy Ảnh,0.232715,5
+228,Ám Ảnh,409,Mật Danh: Kế Toán 2,0.296556,1
+228,Ám Ảnh,220,Yêu Em Nhé,0.274699,2
+228,Ám Ảnh,428,Kẻ Gom Xác,0.262867,3
+228,Ám Ảnh,65,Hokum,0.257184,4
+228,Ám Ảnh,120,Lửa Địa Ngục,0.253977,5
+229,熊猫计划之部落奇遇记,386,"Miraculous World : Tokyo, Stellar Force",0.803157,1
+229,熊猫计划之部落奇遇记,405,Pinocchio and the Water of Life,0.767929,2
+229,熊猫计划之部落奇遇记,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.749667,3
+229,熊猫计划之部落奇遇记,352,ಕಾಂತಾರ: ಅಧ್ಯಾಯ - ೧,0.722793,4
+229,熊猫计划之部落奇遇记,395,Prep & Landing: The Snowball Protocol,0.691335,5
+230,Thunderbolts*,409,Mật Danh: Kế Toán 2,0.378652,1
+230,Thunderbolts*,296,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Phần 1,0.34113,2
+230,Thunderbolts*,284,Cá Voi Sát Thủ,0.332125,3
+230,Thunderbolts*,355,Eternals: Chủng Tộc Bất Tử,0.329005,4
+230,Thunderbolts*,434,Venom: Đối Mặt Tử Thù,0.323517,5
+231,Trò Chơi Ảo Giác: Ares,233,Black Adam,0.327597,1
+231,Trò Chơi Ảo Giác: Ares,296,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Phần 1,0.312862,2
+231,Trò Chơi Ảo Giác: Ares,154,Solo Leveling -reawakening-,0.30606,3
+231,Trò Chơi Ảo Giác: Ares,210,Suicide Squad: Điệp Vụ Cảm Tử,0.299918,4
+231,Trò Chơi Ảo Giác: Ares,283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.294195,5
+232,Tayuan,6,Твоё сердце будет разбито,1.0,1
+232,Tayuan,127,Дур тачаалын эрэлд,1.0,2
+232,Tayuan,131,Donselya,1.0,3
+232,Tayuan,199,Beauty from Pain,1.0,4
+232,Tayuan,287,Ídolos,1.0,5
+233,Black Adam,283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.38192,1
+233,Black Adam,139,Bộ Tứ Siêu Đẳng: Bước Đi Đầu Tiên,0.381745,2
+233,Black Adam,128,Hành Trình Của Moana 2,0.350024,3
+233,Black Adam,133,Frankenstein,0.332697,4
+233,Black Adam,20,Quái Thú Vô Hình: Vùng Đất Chết Chóc,0.328201,5
+234,Taboo: Family Secrets,6,Твоё сердце будет разбито,0.889061,1
+234,Taboo: Family Secrets,127,Дур тачаалын эрэлд,0.889061,2
+234,Taboo: Family Secrets,131,Donselya,0.889061,3
+234,Taboo: Family Secrets,199,Beauty from Pain,0.889061,4
+234,Taboo: Family Secrets,232,Tayuan,0.889061,5
+235,Cuộc Chiến Ngoài Hành Tinh,355,Eternals: Chủng Tộc Bất Tử,0.357789,1
+235,Cuộc Chiến Ngoài Hành Tinh,2,Phim Super Mario Thiên Hà,0.297251,2
+235,Cuộc Chiến Ngoài Hành Tinh,53,Khá nguy hiểm,0.27866,3
+235,Cuộc Chiến Ngoài Hành Tinh,140,Hành Tinh Cát,0.276506,4
+235,Cuộc Chiến Ngoài Hành Tinh,29,Xạ Thủ Bắn Tỉa: Vô Tổ Quốc,0.276246,5
+236,Kế Hoạch Bảo Vệ Gia Đình 2 - The Family Plan 2,368,Kế Hoạch Bảo Vệ Gia Đình - The Family Plan,0.347514,1
+236,Kế Hoạch Bảo Vệ Gia Đình 2 - The Family Plan 2,466,Nhóc Trùm: Nối Nghiệp Gia Đình,0.30736,2
+236,Kế Hoạch Bảo Vệ Gia Đình 2 - The Family Plan 2,474,Beetlejuice: Ma Siêu Quậy,0.292665,3
+236,Kế Hoạch Bảo Vệ Gia Đình 2 - The Family Plan 2,463,Ngồi Bên Nòng Súng,0.29157,4
+236,Kế Hoạch Bảo Vệ Gia Đình 2 - The Family Plan 2,61,Thực Thi Công Lý,0.263853,5
+237,Quái Vật Không Gian: Romulus,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.290367,1
+237,Quái Vật Không Gian: Romulus,230,Thunderbolts*,0.280403,2
+237,Quái Vật Không Gian: Romulus,427,Nữ Chiến Binh Sonja,0.271764,3
+237,Quái Vật Không Gian: Romulus,140,Hành Tinh Cát,0.264158,4
+237,Quái Vật Không Gian: Romulus,283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.260389,5
+238,Ý Niệm Về Anh,240,Todos los lados de la cama,0.723058,1
+238,Ý Niệm Về Anh,423,யூத்,0.64244,2
+238,Ý Niệm Về Anh,60,Điều Gợi Nhớ Về Anh,0.601193,3
+238,Ý Niệm Về Anh,6,Твоё сердце будет разбито,0.56864,4
+238,Ý Niệm Về Anh,127,Дур тачаалын эрэлд,0.56864,5
+239,Kẻ Dòm Ngó,316,Pose,0.340723,1
+239,Kẻ Dòm Ngó,93,Ice Skater,0.318824,2
+239,Kẻ Dòm Ngó,328,Соври мне правду,0.318824,3
+239,Kẻ Dòm Ngó,443,Cuộc Săn Lùng,0.318367,4
+239,Kẻ Dòm Ngó,52,Tiếng Còi Tử Thần,0.31745,5
+240,Todos los lados de la cama,238,Ý Niệm Về Anh,0.723058,1
+240,Todos los lados de la cama,480,Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),0.488997,2
+240,Todos los lados de la cama,260,Đấu Trường Âm Nhạc 2,0.338653,3
+240,Todos los lados de la cama,28,Monster on a Plane,0.334324,4
+240,Todos los lados de la cama,50,หมู่บ้านโคกะโหลก,0.334324,5
+241,Captain America: Thế Giới Mới,212,Mật Nghị Vatican,0.327416,1
+241,Captain America: Thế Giới Mới,230,Thunderbolts*,0.312539,2
+241,Captain America: Thế Giới Mới,406,Án Mạng ở Tòa Đại Sứ,0.311168,3
+241,Captain America: Thế Giới Mới,75,28 Năm Sau: Ngôi Đền Tử Thần,0.311155,4
+241,Captain America: Thế Giới Mới,330,Godzilla Đại Chiến Kong,0.30869,5
+242,Animal Farm,414,Versa,0.856075,1
+242,Animal Farm,126,रॉकी और रानी की प्रेम कहानी,0.818265,2
+242,Animal Farm,454,বনলতা এক্সপ্রেস,0.628869,3
+242,Animal Farm,223,വാഴ II,0.479663,4
+242,Animal Farm,405,Pinocchio and the Water of Life,0.461865,5
+243,Сводишь с ума,36,¿Quieres ser mi novia?,0.802909,1
+243,Сводишь с ума,249,¿Quieres ser mi hijo?,0.802909,2
+243,Сводишь с ума,274,లైలా,0.802909,3
+243,Сводишь с ума,363,Solo Mio,0.802909,4
+243,Сводишь с ума,479,"You, Me & Tuscany",0.802909,5
+244,镖人：风起大漠,436,राजा शिवाजी,1.0,1
+244,镖人：风起大漠,411,صوت هند رجب,0.784973,2
+244,镖人：风起大漠,252,I Swear,0.559088,3
+244,镖人：风起大漠,486,Tay Đua Cự Phách,0.554103,4
+244,镖人：风起大漠,22,Rise of the Conqueror,0.49438,5
+245,여직원들 : 직장 연애사 3,265,Princess Cut 3: Beauty from Ashes,0.908945,1
+245,여직원들 : 직장 연애사 3,367,예쁜 여동생 3,0.908945,2
+245,여직원들 : 직장 연애사 3,207,Abot Langit,0.580775,3
+245,여직원들 : 직장 연애사 3,370,중년부부 스와핑 워크샵,0.547414,4
+245,여직원들 : 직장 연애사 3,160,La caja azul,0.471068,5
+246,Xứ Sở Các Nguyên Tố,402,Em Yêu,0.412308,1
+246,Xứ Sở Các Nguyên Tố,171,Cruella,0.325971,2
+246,Xứ Sở Các Nguyên Tố,285,Thời Vận - Luck,0.297416,3
+246,Xứ Sở Các Nguyên Tố,341,Gã Hề Điên Loạn 3,0.295348,4
+246,Xứ Sở Các Nguyên Tố,27,Cuộc Chiến Giữa Các Thế Giới,0.29455,5
+247,Elio: Cậu Bé Đến Từ Trái Đất,162,Lilo và Stitch,0.429245,1
+247,Elio: Cậu Bé Đến Từ Trái Đất,300,Shin - Cậu Bé Bút Chì 33: Nóng Bỏng Tay! Những Vũ Công Siêu Cay Kasukabe,0.396653,2
+247,Elio: Cậu Bé Đến Từ Trái Đất,205,Gấu Đỏ Biến Hình,0.356748,3
+247,Elio: Cậu Bé Đến Từ Trái Đất,19,Phi Vụ Động Trời 2,0.312877,4
+247,Elio: Cậu Bé Đến Từ Trái Đất,289,Cuộc Sống Nhiệm Màu,0.308217,5
+248,Normal,404,Ikatan Darah,1.0,1
+248,Normal,189,Oscar Shaw,0.988245,2
+248,Normal,164,धुरंधर: द रिवेंज,0.985035,3
+248,Normal,178,धुरंधर,0.985035,4
+248,Normal,141,Graphic Desires,0.75379,5
+249,¿Quieres ser mi hijo?,36,¿Quieres ser mi novia?,1.0,1
+249,¿Quieres ser mi hijo?,274,లైలా,1.0,2
+249,¿Quieres ser mi hijo?,363,Solo Mio,1.0,3
+249,¿Quieres ser mi hijo?,479,"You, Me & Tuscany",1.0,4
+249,¿Quieres ser mi hijo?,423,யூத்,0.859695,5
+250,Furiosa: Câu Chuyện Từ Max Điên,123,Avatar:  Dòng Chảy Của Nước,0.248537,1
+250,Furiosa: Câu Chuyện Từ Max Điên,217,Flash,0.243312,2
+250,Furiosa: Câu Chuyện Từ Max Điên,170,L'Homme qui rétrécit,0.237059,3
+250,Furiosa: Câu Chuyện Từ Max Điên,133,Frankenstein,0.231386,4
+250,Furiosa: Câu Chuyện Từ Max Điên,350,Phim Xì Trum,0.230004,5
+251,Đừng nhìn lên,114,"Chúc May Mắn Và Vui Lên, Đừng Chết",0.302243,1
+251,Đừng nhìn lên,211,Bĩ Cực Thái Lai,0.272704,2
+251,Đừng nhìn lên,445,Đại hồng thủy,0.247102,3
+251,Đừng nhìn lên,355,Eternals: Chủng Tộc Bất Tử,0.229222,4
+251,Đừng nhìn lên,360,Bên Lề: Chàng Tiền Vệ Và Tôi,0.220735,5
+252,I Swear,485,İki Dünya Bir Dilek,0.734462,1
+252,I Swear,411,صوت هند رجب,0.712239,2
+252,I Swear,244,镖人：风起大漠,0.559088,3
+252,I Swear,436,राजा शिवाजी,0.559088,4
+252,I Swear,359,Ám Ảnh Kinh Hoàng: Ma Xui Quỷ Khiến,0.498418,5
+253,Chiến Binh Báo Đen: Wakanda Bất Diệt,447,Học Viện Anh Hùng: You're Next,0.354022,1
+253,Chiến Binh Báo Đen: Wakanda Bất Diệt,330,Godzilla Đại Chiến Kong,0.340127,2
+253,Chiến Binh Báo Đen: Wakanda Bất Diệt,138,Một bộ phim Minecraft,0.335049,3
+253,Chiến Binh Báo Đen: Wakanda Bất Diệt,409,Mật Danh: Kế Toán 2,0.32847,4
+253,Chiến Binh Báo Đen: Wakanda Bất Diệt,2,Phim Super Mario Thiên Hà,0.322271,5
+254,Wicked: Phần 2,278,Cười 2,0.377208,1
+254,Wicked: Phần 2,105,Cô Dâu!,0.368448,2
+254,Wicked: Phần 2,106,Trái Cấm,0.343679,3
+254,Wicked: Phần 2,180,Venom: Kèo Cuối,0.338593,4
+254,Wicked: Phần 2,171,Cruella,0.331751,5
+255,Kesong Puti,103,Stepdaddy,1.0,1
+255,Kesong Puti,159,Sundutan,1.0,2
+255,Kesong Puti,188,Check-In,1.0,3
+255,Kesong Puti,218,Sarah's Oil,1.0,4
+255,Kesong Puti,297,Kulong,1.0,5
+256,Ngục Tối & Rồng: Danh Dự Của Kẻ Trộm,155,Bí Kíp Luyện Rồng,0.407931,1
+256,Ngục Tối & Rồng: Danh Dự Của Kẻ Trộm,84,Kung Fu Panda 4,0.342647,2
+256,Ngục Tối & Rồng: Danh Dự Của Kẻ Trộm,322,Báo Thủ Báo Nhà,0.33931,3
+256,Ngục Tối & Rồng: Danh Dự Của Kẻ Trộm,171,Cruella,0.311741,4
+256,Ngục Tối & Rồng: Danh Dự Của Kẻ Trộm,21,Tội Phạm 101,0.298336,5
+257,Kraven: Thợ Săn Thủ Lĩnh,214,Buổi Hẹn Chơi,0.529492,1
+257,Kraven: Thợ Săn Thủ Lĩnh,167,Gã Điên Báo Thù,0.365633,2
+257,Kraven: Thợ Săn Thủ Lĩnh,65,Hokum,0.348944,3
+257,Kraven: Thợ Săn Thủ Lĩnh,327,Phi Vụ Cuối Cùng,0.334424,4
+257,Kraven: Thợ Săn Thủ Lĩnh,296,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Phần 1,0.313042,5
+258,Quái Vật Dưới Gầm Giường,65,Hokum,0.289551,1
+258,Quái Vật Dưới Gầm Giường,483,Khách Sạn Huyền Bí: Ma Cà Rồng Biến Hình,0.288293,2
+258,Quái Vật Dưới Gầm Giường,473,Kaiju No.8: Nhiệm Vụ Trinh Sát,0.281258,3
+258,Quái Vật Dưới Gầm Giường,229,熊猫计划之部落奇遇记,0.255939,4
+258,Quái Vật Dưới Gầm Giường,428,Kẻ Gom Xác,0.252622,5
+259,Tom & Jerry: Chiến La Bàn Kỳ Bí,405,Pinocchio and the Water of Life,0.99236,1
+259,Tom & Jerry: Chiến La Bàn Kỳ Bí,142,SpongeBob: Lời Nguyền Hải Tặc,0.826581,2
+259,Tom & Jerry: Chiến La Bàn Kỳ Bí,386,"Miraculous World : Tokyo, Stellar Force",0.80088,3
+259,Tom & Jerry: Chiến La Bàn Kỳ Bí,395,Prep & Landing: The Snowball Protocol,0.796449,4
+259,Tom & Jerry: Chiến La Bàn Kỳ Bí,68,Buen Camino,0.768429,5
+260,Đấu Trường Âm Nhạc 2,240,Todos los lados de la cama,0.338653,1
+260,Đấu Trường Âm Nhạc 2,238,Ý Niệm Về Anh,0.323584,2
+260,Đấu Trường Âm Nhạc 2,449,Hào Quang Trở Lại,0.294663,3
+260,Đấu Trường Âm Nhạc 2,225,Võ Sĩ Giác Đấu II,0.274193,4
+260,Đấu Trường Âm Nhạc 2,405,Pinocchio and the Water of Life,0.271333,5
+261,La Tiểu Hắc chiến ký 2,138,Một bộ phim Minecraft,0.361405,1
+261,La Tiểu Hắc chiến ký 2,128,Hành Trình Của Moana 2,0.331759,2
+261,La Tiểu Hắc chiến ký 2,75,28 Năm Sau: Ngôi Đền Tử Thần,0.325847,3
+261,La Tiểu Hắc chiến ký 2,254,Wicked: Phần 2,0.306264,4
+261,La Tiểu Hắc chiến ký 2,330,Godzilla Đại Chiến Kong,0.30449,5
+262,Làn Sóng Mới,180,Venom: Kèo Cuối,0.386835,1
+262,Làn Sóng Mới,411,صوت هند رجب,0.378915,2
+262,Làn Sóng Mới,373,Thực Đơn Bí Ẩn,0.329293,3
+262,Làn Sóng Mới,390,Dự Án Đẫm Máu,0.3254,4
+262,Làn Sóng Mới,5,Michael,0.310622,5
+263,Vanaveera,482,One Spoon of Chocolate,0.875657,1
+263,Vanaveera,223,വാഴ II,0.838731,2
+263,Vanaveera,352,ಕಾಂತಾರ: ಅಧ್ಯಾಯ - ೧,0.817218,3
+263,Vanaveera,190,Hard Matter,0.779089,4
+263,Vanaveera,17,Brothers Under Fire,0.763009,5
+264,Дур тачаалын эрэлд 5,6,Твоё сердце будет разбито,0.641737,1
+264,Дур тачаалын эрэлд 5,127,Дур тачаалын эрэлд,0.641737,2
+264,Дур тачаалын эрэлд 5,131,Donselya,0.641737,3
+264,Дур тачаалын эрэлд 5,199,Beauty from Pain,0.641737,4
+264,Дур тачаалын эрэлд 5,232,Tayuan,0.641737,5
+265,Princess Cut 3: Beauty from Ashes,367,예쁜 여동생 3,1.0,1
+265,Princess Cut 3: Beauty from Ashes,245,여직원들 : 직장 연애사 3,0.908945,2
+265,Princess Cut 3: Beauty from Ashes,6,Твоё сердце будет разбито,0.701063,3
+265,Princess Cut 3: Beauty from Ashes,127,Дур тачаалын эрэлд,0.701063,4
+265,Princess Cut 3: Beauty from Ashes,131,Donselya,0.701063,5
+266,Ma Cây Trỗi Dậy,346,Lọ Lem Thời Hiện Đại,0.335231,1
+266,Ma Cây Trỗi Dậy,54,Một bộ phim của Lee Cronin: Xác ướp,0.324341,2
+266,Ma Cây Trỗi Dậy,431,Resident Evil: Quỷ Dữ Trỗi Dậy,0.299231,3
+266,Ma Cây Trỗi Dậy,366,Ngày Thứ Sáu Siêu Kỳ Quái,0.292751,4
+266,Ma Cây Trỗi Dậy,448,Đứa Trẻ Bị Đánh Cắp,0.279275,5
+267,Cuộc Chiến Tương Lai,440,Kẻ Kiến Tạo,0.364275,1
+267,Cuộc Chiến Tương Lai,472,Kingsman: Khởi Nguồn,0.334946,2
+267,Cuộc Chiến Tương Lai,140,Hành Tinh Cát,0.324271,3
+267,Cuộc Chiến Tương Lai,11,Avatar: Lửa và Tro Tàn,0.311071,4
+267,Cuộc Chiến Tương Lai,152,Hành Tinh Cát: Phần Hai,0.30211,5
+268,"Giải Cứu ""Guy""",217,Flash,0.348596,1
+268,"Giải Cứu ""Guy""",292,Cuộc Chiến Đa Vũ Trụ,0.345742,2
+268,"Giải Cứu ""Guy""",315,Phát Súng Cuối Cùng,0.311298,3
+268,"Giải Cứu ""Guy""",61,Thực Thi Công Lý,0.301157,4
+268,"Giải Cứu ""Guy""",283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.286851,5
+269,Kẻ đâm lén: Đánh thức người chết,120,Lửa Địa Ngục,0.316178,1
+269,Kẻ đâm lén: Đánh thức người chết,184,Điện Thoại Đen 2,0.283659,2
+269,Kẻ đâm lén: Đánh thức người chết,343,Tiếng Thét 5,0.268619,3
+269,Kẻ đâm lén: Đánh thức người chết,17,Brothers Under Fire,0.258759,4
+269,Kẻ đâm lén: Đánh thức người chết,356,Sát Nhân Giấu Mặt: Chương 2,0.257553,5
+270,Kẻ Thế Thân,345,Babylon,0.340296,1
+270,Kẻ Thế Thân,21,Tội Phạm 101,0.284609,2
+270,Kẻ Thế Thân,372,Gia Đình Cho Thuê,0.27486,3
+270,Kẻ Thế Thân,90,Superman,0.262836,4
+270,Kẻ Thế Thân,168,Nhà Ven Đường,0.261975,5
+271,Thực Tập,475,Paging Mr. Darcy,0.413675,1
+271,Thực Tập,369,Kentucky Roses,0.392066,2
+271,Thực Tập,282,Chúng Tôi Đơn Giản Là Gấu,0.326869,3
+271,Thực Tập,292,Cuộc Chiến Đa Vũ Trụ,0.283212,4
+271,Thực Tập,87,Trốn Chạy Tử Thần,0.261439,5
+272,Cú Rơi Tử Thần,4,Cứu,0.276313,1
+272,Cú Rơi Tử Thần,331,Monkey Man Báo Thù,0.27172,2
+272,Cú Rơi Tử Thần,42,Anh Em Super Mario,0.261322,3
+272,Cú Rơi Tử Thần,484,Điện Thoại Đen,0.259705,4
+272,Cú Rơi Tử Thần,286,M3GAN 2.0,0.259021,5
+273,Cô Gái Bị Nhốt Dưới Hầm,277,Cô Gái Thế Kỷ 20,0.493785,1
+273,Cô Gái Bị Nhốt Dưới Hầm,346,Lọ Lem Thời Hiện Đại,0.387806,2
+273,Cô Gái Bị Nhốt Dưới Hầm,366,Ngày Thứ Sáu Siêu Kỳ Quái,0.385776,3
+273,Cô Gái Bị Nhốt Dưới Hầm,48,Người bảo vệ,0.358206,4
+273,Cô Gái Bị Nhốt Dưới Hầm,448,Đứa Trẻ Bị Đánh Cắp,0.346725,5
+274,లైలా,36,¿Quieres ser mi novia?,1.0,1
+274,లైలా,249,¿Quieres ser mi hijo?,1.0,2
+274,లైలా,363,Solo Mio,1.0,3
+274,లైలా,479,"You, Me & Tuscany",1.0,4
+274,లైలా,423,யூத்,0.859695,5
+275,Kaguya – Công chúa vũ trụ!,346,Lọ Lem Thời Hiện Đại,0.373779,1
+275,Kaguya – Công chúa vũ trụ!,430,Poor Things,0.347608,2
+275,Kaguya – Công chúa vũ trụ!,53,Khá nguy hiểm,0.341975,3
+275,Kaguya – Công chúa vũ trụ!,273,Cô Gái Bị Nhốt Dưới Hầm,0.297714,4
+275,Kaguya – Công chúa vũ trụ!,336,Chú Thuật Hồi Chiến 0,0.292769,5
+276,Nước Sâu,123,Avatar:  Dòng Chảy Của Nước,0.372258,1
+276,Nước Sâu,407,Elvis,0.313863,2
+276,Nước Sâu,138,Một bộ phim Minecraft,0.300387,3
+276,Nước Sâu,389,Sát Nhân Giấu Mặt: Chương 1,0.300318,4
+276,Nước Sâu,474,Beetlejuice: Ma Siêu Quậy,0.286799,5
+277,Cô Gái Thế Kỷ 20,273,Cô Gái Bị Nhốt Dưới Hầm,0.493785,1
+277,Cô Gái Thế Kỷ 20,346,Lọ Lem Thời Hiện Đại,0.437595,2
+277,Cô Gái Thế Kỷ 20,366,Ngày Thứ Sáu Siêu Kỳ Quái,0.378177,3
+277,Cô Gái Thế Kỷ 20,448,Đứa Trẻ Bị Đánh Cắp,0.363375,4
+277,Cô Gái Thế Kỷ 20,48,Người bảo vệ,0.345321,5
+278,Cười 2,415,Cười,0.393755,1
+278,Cười 2,254,Wicked: Phần 2,0.377208,2
+278,Cười 2,273,Cô Gái Bị Nhốt Dưới Hầm,0.326221,3
+278,Cười 2,313,Tội Lỗi: London,0.319252,4
+278,Cười 2,425,Những Kẻ Thách Đấu,0.318917,5
+279,Thế Giới Khủng Long: Lãnh Địa,74,Thế Giới Khủng Long: Tái Sinh,0.587171,1
+279,Thế Giới Khủng Long: Lãnh Địa,71,Kẻ Phá Vỡ Thế Giới,0.269962,2
+279,Thế Giới Khủng Long: Lãnh Địa,220,Yêu Em Nhé,0.23482,3
+279,Thế Giới Khủng Long: Lãnh Địa,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.227016,4
+279,Thế Giới Khủng Long: Lãnh Địa,428,Kẻ Gom Xác,0.222871,5
+280,Black Widow: Góa Phụ Đen,170,L'Homme qui rétrécit,0.31129,1
+280,Black Widow: Góa Phụ Đen,451,Đấu Trường Sinh Tử: Khúc Hát Của Chim Ca & Rắn Độc,0.309638,2
+280,Black Widow: Góa Phụ Đen,55,Starbright,0.301433,3
+280,Black Widow: Góa Phụ Đen,312,Apex,0.295668,4
+280,Black Widow: Góa Phụ Đen,190,Hard Matter,0.289447,5
+281,시누이의 맛 2,432,아들의 여친 아빠의 여친 2,1.0,1
+281,시누이의 맛 2,207,Abot Langit,0.645561,2
+281,시누이의 맛 2,370,중년부부 스와핑 워크샵,0.608478,3
+281,시누이의 맛 2,160,La caja azul,0.523616,4
+281,시누이의 맛 2,6,Твоё сердце будет разбито,0.520743,5
+282,Chúng Tôi Đơn Giản Là Gấu,405,Pinocchio and the Water of Life,0.695233,1
+282,Chúng Tôi Đơn Giản Là Gấu,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.691012,2
+282,Chúng Tôi Đơn Giản Là Gấu,68,Buen Camino,0.650618,3
+282,Chúng Tôi Đơn Giản Là Gấu,475,Paging Mr. Darcy,0.632465,4
+282,Chúng Tôi Đơn Giản Là Gấu,142,SpongeBob: Lời Nguyền Hải Tặc,0.57909,5
+283,Liên Minh Công Lý Phiên bản của Zack Snyder,447,Học Viện Anh Hùng: You're Next,0.413606,1
+283,Liên Minh Công Lý Phiên bản của Zack Snyder,140,Hành Tinh Cát,0.395257,2
+283,Liên Minh Công Lý Phiên bản của Zack Snyder,233,Black Adam,0.38192,3
+283,Liên Minh Công Lý Phiên bản của Zack Snyder,80,Thôn Phệ Tinh Không Movie: Quyết Chiến Nguyên Thủy Tinh,0.335097,4
+283,Liên Minh Công Lý Phiên bản của Zack Snyder,111,Chainsaw Man - The Movie: Chương Reze,0.333767,5
+284,Cá Voi Sát Thủ,53,Khá nguy hiểm,0.353647,1
+284,Cá Voi Sát Thủ,230,Thunderbolts*,0.332125,2
+284,Cá Voi Sát Thủ,4,Cứu,0.329439,3
+284,Cá Voi Sát Thủ,20,Quái Thú Vô Hình: Vùng Đất Chết Chóc,0.319612,4
+284,Cá Voi Sát Thủ,208,Kho Lạnh Chết Chóc,0.314589,5
+285,Thời Vận - Luck,405,Pinocchio and the Water of Life,0.428973,1
+285,Thời Vận - Luck,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.425695,2
+285,Thời Vận - Luck,142,SpongeBob: Lời Nguyền Hải Tặc,0.35731,3
+285,Thời Vận - Luck,386,"Miraculous World : Tokyo, Stellar Force",0.354928,4
+285,Thời Vận - Luck,395,Prep & Landing: The Snowball Protocol,0.342336,5
+286,M3GAN 2.0,379,Sát Thủ Nhân Tạo 2 : Mẫu Vật Còn Lại,0.323596,1
+286,M3GAN 2.0,391,Sisu: Già Gân Báo Thù,0.309999,2
+286,M3GAN 2.0,153,Người Dơi: Vạch Trần Sự Thật,0.301002,3
+286,M3GAN 2.0,400,Transformers: Quái Thú Trỗi Dậy,0.30098,4
+286,M3GAN 2.0,225,Võ Sĩ Giác Đấu II,0.295752,5
+287,Ídolos,6,Твоё сердце будет разбито,1.0,1
+287,Ídolos,127,Дур тачаалын эрэлд,1.0,2
+287,Ídolos,131,Donselya,1.0,3
+287,Ídolos,199,Beauty from Pain,1.0,4
+287,Ídolos,232,Tayuan,1.0,5
+288,ข้างบ้าน,305,Deep Water,0.971005,1
+288,ข้างบ้าน,25,Insidious Inferno,0.793854,2
+288,ข้างบ้าน,89,He Sees You When You're Sleeping,0.793854,3
+288,ข้างบ้าน,124,Conspiração Fatal,0.793854,4
+288,ข้างบ้าน,496,Play Dead,0.793854,5
+289,Cuộc Sống Nhiệm Màu,332,Tiếng Thét 6,0.366625,1
+289,Cuộc Sống Nhiệm Màu,162,Lilo và Stitch,0.352905,2
+289,Cuộc Sống Nhiệm Màu,413,Cá Voi,0.345913,3
+289,Cuộc Sống Nhiệm Màu,247,Elio: Cậu Bé Đến Từ Trái Đất,0.308217,4
+289,Cuộc Sống Nhiệm Màu,5,Michael,0.300218,5
+290,Muôn Kiếp Nhân Duyên,230,Thunderbolts*,0.315157,1
+290,Muôn Kiếp Nhân Duyên,460,Người Khổng Lồ Cuối Cùng,0.308338,2
+290,Muôn Kiếp Nhân Duyên,299,"""Sói"" Thủ Đối Đầu - Wolfs",0.303669,3
+290,Muôn Kiếp Nhân Duyên,72,Biệt Đội Đập Phá,0.301006,4
+290,Muôn Kiếp Nhân Duyên,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.285019,5
+291,Cá Mập Siêu Bạo Chúa 2: Vực Sâu,353,Godzilla Minus One,0.468252,1
+291,Cá Mập Siêu Bạo Chúa 2: Vực Sâu,37,Cá Mập Săn Người,0.364401,2
+291,Cá Mập Siêu Bạo Chúa 2: Vực Sâu,46,Quái Vật Biển,0.339784,3
+291,Cá Mập Siêu Bạo Chúa 2: Vực Sâu,285,Thời Vận - Luck,0.328729,4
+291,Cá Mập Siêu Bạo Chúa 2: Vực Sâu,201,Phục Tùng,0.262954,5
+292,Cuộc Chiến Đa Vũ Trụ,268,"Giải Cứu ""Guy""",0.345742,1
+292,Cuộc Chiến Đa Vũ Trụ,170,L'Homme qui rétrécit,0.316844,2
+292,Cuộc Chiến Đa Vũ Trụ,55,Starbright,0.309666,3
+292,Cuộc Chiến Đa Vũ Trụ,2,Phim Super Mario Thiên Hà,0.307276,4
+292,Cuộc Chiến Đa Vũ Trụ,430,Poor Things,0.303683,5
+293,Bão Tố Không Trung,40,Đụng Độ Siêu Trăn,0.310467,1
+293,Bão Tố Không Trung,55,Starbright,0.289144,2
+293,Bão Tố Không Trung,138,Một bộ phim Minecraft,0.267092,3
+293,Bão Tố Không Trung,54,Một bộ phim của Lee Cronin: Xác ướp,0.259611,4
+293,Bão Tố Không Trung,352,ಕಾಂತಾರ: ಅಧ್ಯಾಯ - ೧,0.257581,5
+294,Sát Thủ Đối Đầu,130,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Cuối Cùng,0.392794,1
+294,Sát Thủ Đối Đầu,375,Chiếc Xe Tank,0.291041,2
+294,Sát Thủ Đối Đầu,337,Điệp Viên 007: Không Phải Lúc Chết,0.290171,3
+294,Sát Thủ Đối Đầu,368,Kế Hoạch Bảo Vệ Gia Đình - The Family Plan,0.275394,4
+294,Sát Thủ Đối Đầu,80,Thôn Phệ Tinh Không Movie: Quyết Chiến Nguyên Thủy Tinh,0.273503,5
+295,Kẻ Đồng Hành,180,Venom: Kèo Cuối,0.357728,1
+295,Kẻ Đồng Hành,442,A Desert,0.326639,2
+295,Kẻ Đồng Hành,121,Năm Đêm Kinh Hoàng 2,0.276332,3
+295,Kẻ Đồng Hành,230,Thunderbolts*,0.275423,4
+295,Kẻ Đồng Hành,407,Elvis,0.274093,5
+296,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Phần 1,27,Cuộc Chiến Giữa Các Thế Giới,0.363729,1
+296,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Phần 1,230,Thunderbolts*,0.34113,2
+296,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Phần 1,94,Phi Công Siêu Đẳng: Maverick,0.337977,3
+296,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Phần 1,364,Troll: Quỷ núi khổng lồ 2,0.32974,4
+296,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Phần 1,257,Kraven: Thợ Săn Thủ Lĩnh,0.313042,5
+297,Kulong,103,Stepdaddy,1.0,1
+297,Kulong,159,Sundutan,1.0,2
+297,Kulong,188,Check-In,1.0,3
+297,Kulong,218,Sarah's Oil,1.0,4
+297,Kulong,255,Kesong Puti,1.0,5
+298,Nhà Vịt Di Cư,193,Cuộc phiêu lưu trong giấc mộng,0.153728,1
+298,Nhà Vịt Di Cư,464,Quái Vật,0.149121,2
+298,Nhà Vịt Di Cư,491,Giai Điệu Con Tim - CODA,0.140356,3
+298,Nhà Vịt Di Cư,138,Một bộ phim Minecraft,0.139201,4
+298,Nhà Vịt Di Cư,476,Nhà Búp Bê Của Gabby: Phim Điện Ảnh,0.135721,5
+299,"""Sói"" Thủ Đối Đầu - Wolfs",147,Barbie,0.317499,1
+299,"""Sói"" Thủ Đối Đầu - Wolfs",176,Không Còn Lựa Chọn,0.309178,2
+299,"""Sói"" Thủ Đối Đầu - Wolfs",290,Muôn Kiếp Nhân Duyên,0.303669,3
+299,"""Sói"" Thủ Đối Đầu - Wolfs",38,Tân Nương Khát Tình,0.301949,4
+299,"""Sói"" Thủ Đối Đầu - Wolfs",23,Trợ lý nhà xác,0.297612,5
+300,Shin - Cậu Bé Bút Chì 33: Nóng Bỏng Tay! Những Vũ Công Siêu Cay Kasukabe,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.461104,1
+300,Shin - Cậu Bé Bút Chì 33: Nóng Bỏng Tay! Những Vũ Công Siêu Cay Kasukabe,405,Pinocchio and the Water of Life,0.460466,2
+300,Shin - Cậu Bé Bút Chì 33: Nóng Bỏng Tay! Những Vũ Công Siêu Cay Kasukabe,486,Tay Đua Cự Phách,0.443463,3
+300,Shin - Cậu Bé Bút Chì 33: Nóng Bỏng Tay! Những Vũ Công Siêu Cay Kasukabe,247,Elio: Cậu Bé Đến Từ Trái Đất,0.396653,4
+300,Shin - Cậu Bé Bút Chì 33: Nóng Bỏng Tay! Những Vũ Công Siêu Cay Kasukabe,32,Balls Up,0.395961,5
+301,Obi-Wan Kenobi: Sự Trở Lại Của Jedi,144,Clemente,0.787051,1
+301,Obi-Wan Kenobi: Sự Trở Lại Của Jedi,439,Halina Ni Aliya,0.787051,2
+301,Obi-Wan Kenobi: Sự Trở Lại Của Jedi,92,Michael Jackson: Faking It,0.500849,3
+301,Obi-Wan Kenobi: Sự Trở Lại Của Jedi,480,Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),0.439471,4
+301,Obi-Wan Kenobi: Sự Trở Lại Của Jedi,35,Cảnh ăn tiền: Câu chuyện về Pornhub,0.413031,5
+302,Aquaman và Vương Quốc Thất Lạc,214,Buổi Hẹn Chơi,0.291787,1
+302,Aquaman và Vương Quốc Thất Lạc,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.271837,2
+302,Aquaman và Vương Quốc Thất Lạc,337,Điệp Viên 007: Không Phải Lúc Chết,0.227085,3
+302,Aquaman và Vương Quốc Thất Lạc,82,Deadpool và Wolverine,0.224963,4
+302,Aquaman và Vương Quốc Thất Lạc,41,Cỗ máy chiến tranh,0.224811,5
+303,Cuộc Tình Vụng Trộm,203,Kẻ Vô Danh,0.291708,1
+303,Cuộc Tình Vụng Trộm,254,Wicked: Phần 2,0.289916,2
+303,Cuộc Tình Vụng Trộm,168,Nhà Ven Đường,0.269805,3
+303,Cuộc Tình Vụng Trộm,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.265226,4
+303,Cuộc Tình Vụng Trộm,290,Muôn Kiếp Nhân Duyên,0.262884,5
+304,Tenet,418,Thảm Họa Chernobyl,0.365642,1
+304,Tenet,18,Ống Kính Ma Quái,0.33381,2
+304,Tenet,33,Cô Hầu Gái,0.287953,3
+304,Tenet,140,Hành Tinh Cát,0.28708,4
+304,Tenet,484,Điện Thoại Đen,0.282717,5
+305,Deep Water,288,ข้างบ้าน,0.971005,1
+305,Deep Water,201,Phục Tùng,0.846855,2
+305,Deep Water,25,Insidious Inferno,0.802759,3
+305,Deep Water,89,He Sees You When You're Sleeping,0.802759,4
+305,Deep Water,124,Conspiração Fatal,0.802759,5
+306,Ký Ức Chiến Tranh,197,बॉर्डर २,0.456927,1
+306,Ký Ức Chiến Tranh,394,Primitive War,0.386523,2
+306,Ký Ức Chiến Tranh,399,Ngày Tàn Của Đế Quốc,0.380064,3
+306,Ký Ức Chiến Tranh,375,Chiếc Xe Tank,0.358601,4
+306,Ký Ức Chiến Tranh,22,Rise of the Conqueror,0.354629,5
+307,Encanto: Vùng Đất Thần Kỳ,448,Đứa Trẻ Bị Đánh Cắp,0.352424,1
+307,Encanto: Vùng Đất Thần Kỳ,430,Poor Things,0.341557,2
+307,Encanto: Vùng Đất Thần Kỳ,346,Lọ Lem Thời Hiện Đại,0.321456,3
+307,Encanto: Vùng Đất Thần Kỳ,193,Cuộc phiêu lưu trong giấc mộng,0.305985,4
+307,Encanto: Vùng Đất Thần Kỳ,428,Kẻ Gom Xác,0.301444,5
+308,Le mage du Kremlin,103,Stepdaddy,1.0,1
+308,Le mage du Kremlin,159,Sundutan,1.0,2
+308,Le mage du Kremlin,188,Check-In,1.0,3
+308,Le mage du Kremlin,218,Sarah's Oil,1.0,4
+308,Le mage du Kremlin,255,Kesong Puti,1.0,5
+309,Good Boy,93,Ice Skater,0.91773,1
+309,Good Boy,328,Соври мне правду,0.91773,2
+309,Good Boy,316,Pose,0.84463,3
+309,Good Boy,17,Brothers Under Fire,0.520871,4
+309,Good Boy,263,Vanaveera,0.372976,5
+310,Nhím Sonic,361,Nhím Sonic 2,0.635353,1
+310,Nhím Sonic,143,Nhím Sonic 3,0.545669,2
+310,Nhím Sonic,12,"Tuyển Thủ Dê: ""Mùi"" Vị Chiến Thắng",0.278184,3
+310,Nhím Sonic,447,Học Viện Anh Hùng: You're Next,0.266117,4
+310,Nhím Sonic,459,PAW Patrol: Phim Siêu Đẳng,0.254066,5
+311,Mufasa: Vua Sư Tử,98,Vua David,0.504384,1
+311,Mufasa: Vua Sư Tử,77,Dưới Bóng Điện Hạ,0.36911,2
+311,Mufasa: Vua Sư Tử,407,Elvis,0.278943,3
+311,Mufasa: Vua Sư Tử,354,Nàng Tiên Cá,0.271352,4
+311,Mufasa: Vua Sư Tử,128,Hành Trình Của Moana 2,0.270079,5
+312,Apex,190,Hard Matter,0.922307,1
+312,Apex,198,Broken Time,0.882866,2
+312,Apex,10,Venganza,0.833154,3
+312,Apex,163,Infiltrate,0.833154,4
+312,Apex,209,Seven Snipers,0.833154,5
+313,Tội Lỗi: London,134,Lỗi Của Chúng Ta,0.509429,1
+313,Tội Lỗi: London,186,Lỗi Tại Anh,0.489056,2
+313,Tội Lỗi: London,79,Tội Lỗi,0.487337,3
+313,Tội Lỗi: London,366,Ngày Thứ Sáu Siêu Kỳ Quái,0.383594,4
+313,Tội Lỗi: London,346,Lọ Lem Thời Hiện Đại,0.362267,5
+314,예쁜 여동생,6,Твоё сердце будет разбито,1.0,1
+314,예쁜 여동생,127,Дур тачаалын эрэлд,1.0,2
+314,예쁜 여동생,131,Donselya,1.0,3
+314,예쁜 여동생,199,Beauty from Pain,1.0,4
+314,예쁜 여동생,232,Tayuan,1.0,5
+315,Phát Súng Cuối Cùng,327,Phi Vụ Cuối Cùng,0.365208,1
+315,Phát Súng Cuối Cùng,152,Hành Tinh Cát: Phần Hai,0.321022,2
+315,Phát Súng Cuối Cùng,61,Thực Thi Công Lý,0.315118,3
+315,Phát Súng Cuối Cùng,268,"Giải Cứu ""Guy""",0.311298,4
+315,Phát Súng Cuối Cùng,94,Phi Công Siêu Đẳng: Maverick,0.300073,5
+316,Pose,93,Ice Skater,0.935727,1
+316,Pose,328,Соври мне правду,0.935727,2
+316,Pose,309,Good Boy,0.84463,3
+316,Pose,239,Kẻ Dòm Ngó,0.340723,4
+316,Pose,326,Người Giấu Mặt,0.320459,5
+317,Thành phố sợ hãi,48,Người bảo vệ,0.346262,1
+317,Thành phố sợ hãi,189,Oscar Shaw,0.337628,2
+317,Thành phố sợ hãi,248,Normal,0.333659,3
+317,Thành phố sợ hãi,404,Ikatan Darah,0.333659,4
+317,Thành phố sợ hãi,81,Bằng Chứng Sinh Tử,0.329273,5
+318,Trong Nháy Mắt,345,Babylon,0.282913,1
+318,Trong Nháy Mắt,171,Cruella,0.259236,2
+318,Trong Nháy Mắt,113,Con trai của Shakespeare,0.256795,3
+318,Trong Nháy Mắt,254,Wicked: Phần 2,0.234197,4
+318,Trong Nháy Mắt,105,Cô Dâu!,0.231672,5
+319,Thiếu Niên Và Chim Diệc,464,Quái Vật,0.352939,1
+319,Thiếu Niên Và Chim Diệc,111,Chainsaw Man - The Movie: Chương Reze,0.329844,2
+319,Thiếu Niên Và Chim Diệc,138,Một bộ phim Minecraft,0.321812,3
+319,Thiếu Niên Và Chim Diệc,75,28 Năm Sau: Ngôi Đền Tử Thần,0.310532,4
+319,Thiếu Niên Và Chim Diệc,407,Elvis,0.297429,5
+320,Thiện Ác Đối Đầu 3,179,Sát Thủ John Wick: Phần 4,0.291879,1
+320,Thiện Ác Đối Đầu 3,248,Normal,0.28319,2
+320,Thiện Ác Đối Đầu 3,404,Ikatan Darah,0.28319,3
+320,Thiện Ác Đối Đầu 3,189,Oscar Shaw,0.279861,4
+320,Thiện Ác Đối Đầu 3,164,धुरंधर: द रिवेंज,0.278952,5
+321,Thor: Tình Yêu và Sấm Sét,59,Người Nhện: Không Còn Nhà,0.330119,1
+321,Thor: Tình Yêu và Sấm Sét,413,Cá Voi,0.327478,2
+321,Thor: Tình Yêu và Sấm Sét,108,Señorita yêu dấu của tôi,0.298381,3
+321,Thor: Tình Yêu và Sấm Sét,139,Bộ Tứ Siêu Đẳng: Bước Đi Đầu Tiên,0.290104,4
+321,Thor: Tình Yêu và Sấm Sét,327,Phi Vụ Cuối Cùng,0.282811,5
+322,Báo Thủ Báo Nhà,167,Gã Điên Báo Thù,0.364672,1
+322,Báo Thủ Báo Nhà,256,Ngục Tối & Rồng: Danh Dự Của Kẻ Trộm,0.33931,2
+322,Báo Thủ Báo Nhà,185,Quá Nhanh Quá Nguy Hiểm 10,0.330068,3
+322,Báo Thủ Báo Nhà,14,Kẻ Ẩn Dật,0.329615,4
+322,Báo Thủ Báo Nhà,331,Monkey Man Báo Thù,0.313839,5
+323,Phi Vụ Bẩn,66,Phi Vụ Thế Kỷ 3: Thoắt Ẩn Thoắt Hiện,0.363264,1
+323,Phi Vụ Bẩn,21,Tội Phạm 101,0.347679,2
+323,Phi Vụ Bẩn,210,Suicide Squad: Điệp Vụ Cảm Tử,0.321023,3
+323,Phi Vụ Bẩn,327,Phi Vụ Cuối Cùng,0.307402,4
+323,Phi Vụ Bẩn,337,Điệp Viên 007: Không Phải Lúc Chết,0.285667,5
+324,Yêu Nhầm Tội Nhân,69,Tên tôi là Agneta,0.352035,1
+324,Yêu Nhầm Tội Nhân,366,Ngày Thứ Sáu Siêu Kỳ Quái,0.327679,2
+324,Yêu Nhầm Tội Nhân,71,Kẻ Phá Vỡ Thế Giới,0.324565,3
+324,Yêu Nhầm Tội Nhân,402,Em Yêu,0.320944,4
+324,Yêu Nhầm Tội Nhân,447,Học Viện Anh Hùng: You're Next,0.318212,5
+325,Hannah Waddingham: Đêm Giáng Sinh Ấm Áp,385,Năm Đêm Kinh Hoàng,0.25416,1
+325,Hannah Waddingham: Đêm Giáng Sinh Ấm Áp,64,Thợ săn quỷ Kpop,0.227332,2
+325,Hannah Waddingham: Đêm Giáng Sinh Ấm Áp,23,Trợ lý nhà xác,0.220857,3
+325,Hannah Waddingham: Đêm Giáng Sinh Ấm Áp,275,Kaguya – Công chúa vũ trụ!,0.218093,4
+325,Hannah Waddingham: Đêm Giáng Sinh Ấm Áp,449,Hào Quang Trở Lại,0.21602,5
+326,Người Giấu Mặt,309,Good Boy,0.348668,1
+326,Người Giấu Mặt,316,Pose,0.320459,2
+326,Người Giấu Mặt,93,Ice Skater,0.313316,3
+326,Người Giấu Mặt,328,Соври мне правду,0.313316,4
+326,Người Giấu Mặt,278,Cười 2,0.3014,5
+327,Phi Vụ Cuối Cùng,315,Phát Súng Cuối Cùng,0.365208,1
+327,Phi Vụ Cuối Cùng,61,Thực Thi Công Lý,0.355102,2
+327,Phi Vụ Cuối Cùng,173,Băng Đảng Quái Kiệt 2,0.34819,3
+327,Phi Vụ Cuối Cùng,257,Kraven: Thợ Săn Thủ Lĩnh,0.334424,4
+327,Phi Vụ Cuối Cùng,220,Yêu Em Nhé,0.334392,5
+328,Соври мне правду,93,Ice Skater,1.0,1
+328,Соври мне правду,316,Pose,0.935727,2
+328,Соври мне правду,309,Good Boy,0.91773,3
+328,Соври мне правду,263,Vanaveera,0.346628,4
+328,Соври мне правду,129,给阿嬷的情书,0.327874,5
+329,Wonka,168,Nhà Ven Đường,0.435233,1
+329,Wonka,345,Babylon,0.366042,2
+329,Wonka,133,Frankenstein,0.339406,3
+329,Wonka,8,Yêu Nữ Thích Hàng Hiệu 2,0.318125,4
+329,Wonka,75,28 Năm Sau: Ngôi Đền Tử Thần,0.315294,5
+330,Godzilla Đại Chiến Kong,253,Chiến Binh Báo Đen: Wakanda Bất Diệt,0.340127,1
+330,Godzilla Đại Chiến Kong,447,Học Viện Anh Hùng: You're Next,0.311879,2
+330,Godzilla Đại Chiến Kong,241,Captain America: Thế Giới Mới,0.30869,3
+330,Godzilla Đại Chiến Kong,71,Kẻ Phá Vỡ Thế Giới,0.307583,4
+330,Godzilla Đại Chiến Kong,138,Một bộ phim Minecraft,0.306459,5
+331,Monkey Man Báo Thù,322,Báo Thủ Báo Nhà,0.313839,1
+331,Monkey Man Báo Thù,152,Hành Tinh Cát: Phần Hai,0.289844,2
+331,Monkey Man Báo Thù,110,Già Gân Báo Thù 2,0.275042,3
+331,Monkey Man Báo Thù,272,Cú Rơi Tử Thần,0.27172,4
+331,Monkey Man Báo Thù,348,Em Sẽ Khử Anh,0.265084,5
+332,Tiếng Thét 6,289,Cuộc Sống Nhiệm Màu,0.366625,1
+332,Tiếng Thét 6,413,Cá Voi,0.270852,2
+332,Tiếng Thét 6,81,Bằng Chứng Sinh Tử,0.264133,3
+332,Tiếng Thét 6,272,Cú Rơi Tử Thần,0.255642,4
+332,Tiếng Thét 6,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.255219,5
+333,Người Nhân Bản,133,Frankenstein,0.319973,1
+333,Người Nhân Bản,221,Thần Dược,0.279725,2
+333,Người Nhân Bản,253,Chiến Binh Báo Đen: Wakanda Bất Diệt,0.279274,3
+333,Người Nhân Bản,447,Học Viện Anh Hùng: You're Next,0.26627,4
+333,Người Nhân Bản,283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.251517,5
+334,Chọn Chồng Nơi Chín Suối,430,Poor Things,0.282554,1
+334,Chọn Chồng Nơi Chín Suối,246,Xứ Sở Các Nguyên Tố,0.273254,2
+334,Chọn Chồng Nơi Chín Suối,425,Những Kẻ Thách Đấu,0.25667,3
+334,Chọn Chồng Nơi Chín Suối,110,Già Gân Báo Thù 2,0.25187,4
+334,Chọn Chồng Nơi Chín Suối,428,Kẻ Gom Xác,0.250717,5
+335,Unang Tikim,6,Твоё сердце будет разбито,1.0,1
+335,Unang Tikim,127,Дур тачаалын эрэлд,1.0,2
+335,Unang Tikim,131,Donselya,1.0,3
+335,Unang Tikim,199,Beauty from Pain,1.0,4
+335,Unang Tikim,232,Tayuan,1.0,5
+336,Chú Thuật Hồi Chiến 0,78,Chú Thuật Hồi Chiến: -BIến Cố Shibuya x Tử Diệt Hồi Du-,0.986583,1
+336,Chú Thuật Hồi Chiến 0,386,"Miraculous World : Tokyo, Stellar Force",0.915334,2
+336,Chú Thuật Hồi Chiến 0,352,ಕಾಂತಾರ: ಅಧ್ಯಾಯ - ೧,0.757161,3
+336,Chú Thuật Hồi Chiến 0,405,Pinocchio and the Water of Life,0.728699,4
+336,Chú Thuật Hồi Chiến 0,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.703984,5
+337,Điệp Viên 007: Không Phải Lúc Chết,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.414391,1
+337,Điệp Viên 007: Không Phải Lúc Chết,111,Chainsaw Man - The Movie: Chương Reze,0.355872,2
+337,Điệp Viên 007: Không Phải Lúc Chết,171,Cruella,0.352938,3
+337,Điệp Viên 007: Không Phải Lúc Chết,180,Venom: Kèo Cuối,0.315435,4
+337,Điệp Viên 007: Không Phải Lúc Chết,393,SCARLET,0.31295,5
+338,Con Đường Băng 2: Trả Đũa,344,Sirat: Chuyến Đi Bão Cát,0.349303,1
+338,Con Đường Băng 2: Trả Đũa,70,Tay Nghiệp Dư,0.341894,2
+338,Con Đường Băng 2: Trả Đũa,53,Khá nguy hiểm,0.32748,3
+338,Con Đường Băng 2: Trả Đũa,210,Suicide Squad: Điệp Vụ Cảm Tử,0.31836,4
+338,Con Đường Băng 2: Trả Đũa,82,Deadpool và Wolverine,0.317777,5
+339,Pizza Phê Pha,422,Toàn Trí Độc Giả,0.256461,1
+339,Pizza Phê Pha,40,Đụng Độ Siêu Trăn,0.243912,2
+339,Pizza Phê Pha,378,"Sobriedad, me estás matando",0.232649,3
+339,Pizza Phê Pha,3,Cuộc phiêu lưu biến hóa,0.22625,4
+339,Pizza Phê Pha,88,Dracula: Bản Tình Ca Bất Diệt,0.22444,5
+340,Hành Tinh Khỉ: Vương Quốc Mới,430,Poor Things,0.315301,1
+340,Hành Tinh Khỉ: Vương Quốc Mới,396,Raya và Rồng Thần Cuối Cùng,0.313495,2
+340,Hành Tinh Khỉ: Vương Quốc Mới,123,Avatar:  Dòng Chảy Của Nước,0.312953,3
+340,Hành Tinh Khỉ: Vương Quốc Mới,241,Captain America: Thế Giới Mới,0.308412,4
+340,Hành Tinh Khỉ: Vương Quốc Mới,233,Black Adam,0.294125,5
+341,Gã Hề Điên Loạn 3,133,Frankenstein,0.309769,1
+341,Gã Hề Điên Loạn 3,246,Xứ Sở Các Nguyên Tố,0.295348,2
+341,Gã Hề Điên Loạn 3,16,The Crucifix: Blood of the Exorcist,0.2673,3
+341,Gã Hề Điên Loạn 3,30,The Red Book Ritual: Gates of Hell,0.2673,4
+341,Gã Hề Điên Loạn 3,31,Slaughterhouse On The Hill,0.2673,5
+342,Gator Lake,28,Monster on a Plane,0.833368,1
+342,Gator Lake,50,หมู่บ้านโคกะโหลก,0.833368,2
+342,Gator Lake,398,भूत बंगला,0.833368,3
+342,Gator Lake,32,Balls Up,0.725115,4
+342,Gator Lake,68,Buen Camino,0.698343,5
+343,Tiếng Thét 5,409,Mật Danh: Kế Toán 2,0.325211,1
+343,Tiếng Thét 5,484,Điện Thoại Đen,0.324991,2
+343,Tiếng Thét 5,34,Tiếng Thét 7,0.296284,3
+343,Tiếng Thét 5,105,Cô Dâu!,0.283711,4
+343,Tiếng Thét 5,418,Thảm Họa Chernobyl,0.273297,5
+344,Sirat: Chuyến Đi Bão Cát,464,Quái Vật,0.40218,1
+344,Sirat: Chuyến Đi Bão Cát,138,Một bộ phim Minecraft,0.365095,2
+344,Sirat: Chuyến Đi Bão Cát,338,Con Đường Băng 2: Trả Đũa,0.349303,3
+344,Sirat: Chuyến Đi Bão Cát,393,SCARLET,0.327783,4
+344,Sirat: Chuyến Đi Bão Cát,418,Thảm Họa Chernobyl,0.316828,5
+345,Babylon,168,Nhà Ven Đường,0.394285,1
+345,Babylon,171,Cruella,0.384476,2
+345,Babylon,329,Wonka,0.366042,3
+345,Babylon,270,Kẻ Thế Thân,0.340296,4
+345,Babylon,21,Tội Phạm 101,0.328027,5
+346,Lọ Lem Thời Hiện Đại,366,Ngày Thứ Sáu Siêu Kỳ Quái,0.442952,1
+346,Lọ Lem Thời Hiện Đại,277,Cô Gái Thế Kỷ 20,0.437595,2
+346,Lọ Lem Thời Hiện Đại,430,Poor Things,0.416927,3
+346,Lọ Lem Thời Hiện Đại,273,Cô Gái Bị Nhốt Dưới Hầm,0.387806,4
+346,Lọ Lem Thời Hiện Đại,187,Cắt Ngón Thử Hài,0.376815,5
+347,Kaulayaw,103,Stepdaddy,1.0,1
+347,Kaulayaw,159,Sundutan,1.0,2
+347,Kaulayaw,188,Check-In,1.0,3
+347,Kaulayaw,218,Sarah's Oil,1.0,4
+347,Kaulayaw,255,Kesong Puti,1.0,5
+348,Em Sẽ Khử Anh,406,Án Mạng ở Tòa Đại Sứ,0.296743,1
+348,Em Sẽ Khử Anh,149,Giờ Mất Tích,0.292297,2
+348,Em Sẽ Khử Anh,459,PAW Patrol: Phim Siêu Đẳng,0.270963,3
+348,Em Sẽ Khử Anh,331,Monkey Man Báo Thù,0.265084,4
+348,Em Sẽ Khử Anh,54,Một bộ phim của Lee Cronin: Xác ướp,0.256907,5
+349,Siêu Nhí Karate: Những Câu Chuyện Huyền Thoại,225,Võ Sĩ Giác Đấu II,0.306293,1
+349,Siêu Nhí Karate: Những Câu Chuyện Huyền Thoại,105,Cô Dâu!,0.294131,2
+349,Siêu Nhí Karate: Những Câu Chuyện Huyền Thoại,253,Chiến Binh Báo Đen: Wakanda Bất Diệt,0.293732,3
+349,Siêu Nhí Karate: Những Câu Chuyện Huyền Thoại,412,Minions: Sự Trỗi Dậy Của Gru,0.29146,4
+349,Siêu Nhí Karate: Những Câu Chuyện Huyền Thoại,138,Một bộ phim Minecraft,0.284174,5
+350,Phim Xì Trum,138,Một bộ phim Minecraft,0.323143,1
+350,Phim Xì Trum,146,Mật Vụ Phụ Hồ,0.322261,2
+350,Phim Xì Trum,253,Chiến Binh Báo Đen: Wakanda Bất Diệt,0.308879,3
+350,Phim Xì Trum,292,Cuộc Chiến Đa Vũ Trụ,0.303662,4
+350,Phim Xì Trum,354,Nàng Tiên Cá,0.292126,5
+351,Thảm Kịch Dị Giáo,409,Mật Danh: Kế Toán 2,0.373059,1
+351,Thảm Kịch Dị Giáo,484,Điện Thoại Đen,0.275038,2
+351,Thảm Kịch Dị Giáo,343,Tiếng Thét 5,0.272076,3
+351,Thảm Kịch Dị Giáo,447,Học Viện Anh Hùng: You're Next,0.263195,4
+351,Thảm Kịch Dị Giáo,434,Venom: Đối Mặt Tử Thù,0.25208,5
+352,ಕಾಂತಾರ: ಅಧ್ಯಾಯ - ೧,263,Vanaveera,0.817218,1
+352,ಕಾಂತಾರ: ಅಧ್ಯಾಯ - ೧,336,Chú Thuật Hồi Chiến 0,0.757161,2
+352,ಕಾಂತಾರ: ಅಧ್ಯಾಯ - ೧,482,One Spoon of Chocolate,0.7435,3
+352,ಕಾಂತಾರ: ಅಧ್ಯಾಯ - ೧,229,熊猫计划之部落奇遇记,0.722793,4
+352,ಕಾಂತಾರ: ಅಧ್ಯಾಯ - ೧,386,"Miraculous World : Tokyo, Stellar Force",0.718255,5
+353,Godzilla Minus One,291,Cá Mập Siêu Bạo Chúa 2: Vực Sâu,0.468252,1
+353,Godzilla Minus One,46,Quái Vật Biển,0.37679,2
+353,Godzilla Minus One,391,Sisu: Già Gân Báo Thù,0.297864,3
+353,Godzilla Minus One,37,Cá Mập Săn Người,0.285732,4
+353,Godzilla Minus One,41,Cỗ máy chiến tranh,0.284558,5
+354,Nàng Tiên Cá,366,Ngày Thứ Sáu Siêu Kỳ Quái,0.371309,1
+354,Nàng Tiên Cá,206,Nàng Bạch Tuyết,0.324074,2
+354,Nàng Tiên Cá,402,Em Yêu,0.322386,3
+354,Nàng Tiên Cá,273,Cô Gái Bị Nhốt Dưới Hầm,0.320184,4
+354,Nàng Tiên Cá,111,Chainsaw Man - The Movie: Chương Reze,0.319961,5
+355,Eternals: Chủng Tộc Bất Tử,235,Cuộc Chiến Ngoài Hành Tinh,0.357789,1
+355,Eternals: Chủng Tộc Bất Tử,208,Kho Lạnh Chết Chóc,0.346008,2
+355,Eternals: Chủng Tộc Bất Tử,230,Thunderbolts*,0.329005,3
+355,Eternals: Chủng Tộc Bất Tử,13,Thoát Khỏi Tận Thế,0.296436,4
+355,Eternals: Chủng Tộc Bất Tử,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.287206,5
+356,Sát Nhân Giấu Mặt: Chương 2,389,Sát Nhân Giấu Mặt: Chương 1,0.377794,1
+356,Sát Nhân Giấu Mặt: Chương 2,121,Năm Đêm Kinh Hoàng 2,0.367647,2
+356,Sát Nhân Giấu Mặt: Chương 2,34,Tiếng Thét 7,0.336944,3
+356,Sát Nhân Giấu Mặt: Chương 2,184,Điện Thoại Đen 2,0.282511,4
+356,Sát Nhân Giấu Mặt: Chương 2,120,Lửa Địa Ngục,0.276956,5
+357,Chó Cưng Đừng Sợ,18,Ống Kính Ma Quái,0.326933,1
+357,Chó Cưng Đừng Sợ,374,Khu Chó 51,0.288253,2
+357,Chó Cưng Đừng Sợ,442,A Desert,0.285164,3
+357,Chó Cưng Đừng Sợ,222,Lạc Trôi,0.262623,4
+357,Chó Cưng Đừng Sợ,49,A Breed Apart,0.252926,5
+358,Otto: Bác Hàng Xóm Khó Ở,372,Gia Đình Cho Thuê,0.357536,1
+358,Otto: Bác Hàng Xóm Khó Ở,61,Thực Thi Công Lý,0.305758,2
+358,Otto: Bác Hàng Xóm Khó Ở,262,Làn Sóng Mới,0.304422,3
+358,Otto: Bác Hàng Xóm Khó Ở,212,Mật Nghị Vatican,0.29359,4
+358,Otto: Bác Hàng Xóm Khó Ở,402,Em Yêu,0.291405,5
+359,Ám Ảnh Kinh Hoàng: Ma Xui Quỷ Khiến,252,I Swear,0.498418,1
+359,Ám Ảnh Kinh Hoàng: Ma Xui Quỷ Khiến,485,İki Dünya Bir Dilek,0.491193,2
+359,Ám Ảnh Kinh Hoàng: Ma Xui Quỷ Khiến,499,Qua Ô Cửa Sổ,0.328507,3
+359,Ám Ảnh Kinh Hoàng: Ma Xui Quỷ Khiến,440,Kẻ Kiến Tạo,0.301258,4
+359,Ám Ảnh Kinh Hoàng: Ma Xui Quỷ Khiến,184,Điện Thoại Đen 2,0.264189,5
+360,Bên Lề: Chàng Tiền Vệ Và Tôi,148,Marty Vô Song,0.325888,1
+360,Bên Lề: Chàng Tiền Vệ Và Tôi,277,Cô Gái Thế Kỷ 20,0.321901,2
+360,Bên Lề: Chàng Tiền Vệ Và Tôi,187,Cắt Ngón Thử Hài,0.285156,3
+360,Bên Lề: Chàng Tiền Vệ Và Tôi,346,Lọ Lem Thời Hiện Đại,0.269864,4
+360,Bên Lề: Chàng Tiền Vệ Và Tôi,171,Cruella,0.26265,5
+361,Nhím Sonic 2,310,Nhím Sonic,0.635353,1
+361,Nhím Sonic 2,143,Nhím Sonic 3,0.553802,2
+361,Nhím Sonic 2,128,Hành Trình Của Moana 2,0.236074,3
+361,Nhím Sonic 2,138,Một bộ phim Minecraft,0.233428,4
+361,Nhím Sonic 2,447,Học Viện Anh Hùng: You're Next,0.23122,5
+362,Garfield - Mèo Béo Siêu Quậy,497,Argylle: Siêu Điệp Viên,0.354331,1
+362,Garfield - Mèo Béo Siêu Quậy,322,Báo Thủ Báo Nhà,0.302478,2
+362,Garfield - Mèo Béo Siêu Quậy,222,Lạc Trôi,0.300158,3
+362,Garfield - Mèo Béo Siêu Quậy,476,Nhà Búp Bê Của Gabby: Phim Điện Ảnh,0.260427,4
+362,Garfield - Mèo Béo Siêu Quậy,256,Ngục Tối & Rồng: Danh Dự Của Kẻ Trộm,0.25544,5
+363,Solo Mio,36,¿Quieres ser mi novia?,1.0,1
+363,Solo Mio,249,¿Quieres ser mi hijo?,1.0,2
+363,Solo Mio,274,లైలా,1.0,3
+363,Solo Mio,479,"You, Me & Tuscany",1.0,4
+363,Solo Mio,423,யூத்,0.859695,5
+364,Troll: Quỷ núi khổng lồ 2,397,Thanh Gươm Diệt Quỷ: Chuyến Tàu Vô Tận,0.334449,1
+364,Troll: Quỷ núi khổng lồ 2,296,Nhiệm Vụ: Bất Khả Thi - Nghiệp Báo Phần 1,0.32974,2
+364,Troll: Quỷ núi khổng lồ 2,15,Thanh Gươm Diệt Quỷ: Vô Hạn Thành,0.326707,3
+364,Troll: Quỷ núi khổng lồ 2,111,Chainsaw Man - The Movie: Chương Reze,0.306369,4
+364,Troll: Quỷ núi khổng lồ 2,401,Phiên Chợ Của Quỷ,0.301387,5
+365,Худалдагч Охин,103,Stepdaddy,1.0,1
+365,Худалдагч Охин,159,Sundutan,1.0,2
+365,Худалдагч Охин,188,Check-In,1.0,3
+365,Худалдагч Охин,218,Sarah's Oil,1.0,4
+365,Худалдагч Охин,255,Kesong Puti,1.0,5
+366,Ngày Thứ Sáu Siêu Kỳ Quái,346,Lọ Lem Thời Hiện Đại,0.442952,1
+366,Ngày Thứ Sáu Siêu Kỳ Quái,34,Tiếng Thét 7,0.41787,2
+366,Ngày Thứ Sáu Siêu Kỳ Quái,273,Cô Gái Bị Nhốt Dưới Hầm,0.385776,3
+366,Ngày Thứ Sáu Siêu Kỳ Quái,448,Đứa Trẻ Bị Đánh Cắp,0.385192,4
+366,Ngày Thứ Sáu Siêu Kỳ Quái,313,Tội Lỗi: London,0.383594,5
+367,예쁜 여동생 3,265,Princess Cut 3: Beauty from Ashes,1.0,1
+367,예쁜 여동생 3,245,여직원들 : 직장 연애사 3,0.908945,2
+367,예쁜 여동생 3,6,Твоё сердце будет разбито,0.701063,3
+367,예쁜 여동생 3,127,Дур тачаалын эрэлд,0.701063,4
+367,예쁜 여동생 3,131,Donselya,0.701063,5
+368,Kế Hoạch Bảo Vệ Gia Đình - The Family Plan,236,Kế Hoạch Bảo Vệ Gia Đình 2 - The Family Plan 2,0.347514,1
+368,Kế Hoạch Bảo Vệ Gia Đình - The Family Plan,203,Kẻ Vô Danh,0.333296,2
+368,Kế Hoạch Bảo Vệ Gia Đình - The Family Plan,425,Những Kẻ Thách Đấu,0.309094,3
+368,Kế Hoạch Bảo Vệ Gia Đình - The Family Plan,315,Phát Súng Cuối Cùng,0.294416,4
+368,Kế Hoạch Bảo Vệ Gia Đình - The Family Plan,358,Otto: Bác Hàng Xóm Khó Ở,0.285435,5
+369,Kentucky Roses,475,Paging Mr. Darcy,0.801465,1
+369,Kentucky Roses,282,Chúng Tôi Đơn Giản Là Gấu,0.529816,2
+369,Kentucky Roses,207,Abot Langit,0.510505,3
+369,Kentucky Roses,160,La caja azul,0.447293,4
+369,Kentucky Roses,6,Твоё сердце будет разбито,0.444839,5
+370,중년부부 스와핑 워크샵,207,Abot Langit,0.942557,1
+370,중년부부 스와핑 워크샵,47,तू या मैं,0.758694,2
+370,중년부부 스와핑 워크샵,36,¿Quieres ser mi novia?,0.731061,3
+370,중년부부 스와핑 워크샵,249,¿Quieres ser mi hijo?,0.731061,4
+370,중년부부 스와핑 워크샵,274,లైలా,0.731061,5
+371,Nòng Súng: Hang Ổ của Sói,382,Khế Ước,0.301472,1
+371,Nòng Súng: Hang Ổ của Sói,447,Học Viện Anh Hùng: You're Next,0.29808,2
+371,Nòng Súng: Hang Ổ của Sói,463,Ngồi Bên Nòng Súng,0.289173,3
+371,Nòng Súng: Hang Ổ của Sói,17,Brothers Under Fire,0.285245,4
+371,Nòng Súng: Hang Ổ của Sói,129,给阿嬷的情书,0.285239,5
+372,Gia Đình Cho Thuê,358,Otto: Bác Hàng Xóm Khó Ở,0.357536,1
+372,Gia Đình Cho Thuê,289,Cuộc Sống Nhiệm Màu,0.284751,2
+372,Gia Đình Cho Thuê,262,Làn Sóng Mới,0.279479,3
+372,Gia Đình Cho Thuê,270,Kẻ Thế Thân,0.27486,4
+372,Gia Đình Cho Thuê,421,Biệt Đội Đánh Thuê 4,0.265793,5
+373,Thực Đơn Bí Ẩn,117,Cú Sốc,0.42861,1
+373,Thực Đơn Bí Ẩn,262,Làn Sóng Mới,0.329293,2
+373,Thực Đơn Bí Ẩn,467,Dính Lẹo,0.291891,3
+373,Thực Đơn Bí Ẩn,125,Robot Hoang Dã,0.258772,4
+373,Thực Đơn Bí Ẩn,105,Cô Dâu!,0.256488,5
+374,Khu Chó 51,189,Oscar Shaw,0.633725,1
+374,Khu Chó 51,248,Normal,0.626276,2
+374,Khu Chó 51,404,Ikatan Darah,0.626276,3
+374,Khu Chó 51,164,धुरंधर: द रिवेंज,0.600205,4
+374,Khu Chó 51,178,धुरंधर,0.600205,5
+375,Chiếc Xe Tank,197,बॉर्डर २,0.797048,1
+375,Chiếc Xe Tank,394,Primitive War,0.635405,2
+375,Chiếc Xe Tank,22,Rise of the Conqueror,0.582974,3
+375,Chiếc Xe Tank,263,Vanaveera,0.563521,4
+375,Chiếc Xe Tank,482,One Spoon of Chocolate,0.512688,5
+376,Janur Ireng: Sewu Dino the Prequel,95,The Yeti,1.0,1
+376,Janur Ireng: Sewu Dino the Prequel,16,The Crucifix: Blood of the Exorcist,0.899314,2
+376,Janur Ireng: Sewu Dino the Prequel,30,The Red Book Ritual: Gates of Hell,0.899314,3
+376,Janur Ireng: Sewu Dino the Prequel,31,Slaughterhouse On The Hill,0.899314,4
+376,Janur Ireng: Sewu Dino the Prequel,156,The Deadly Little Mermaid,0.899314,5
+377,18th Rose,6,Твоё сердце будет разбито,1.0,1
+377,18th Rose,127,Дур тачаалын эрэлд,1.0,2
+377,18th Rose,131,Donselya,1.0,3
+377,18th Rose,199,Beauty from Pain,1.0,4
+377,18th Rose,232,Tayuan,1.0,5
+378,"Sobriedad, me estás matando",174,飞驰人生3,0.905346,1
+378,"Sobriedad, me estás matando",461,Et plus si affinités,0.905346,2
+378,"Sobriedad, me estás matando",454,বনলতা এক্সপ্রেস,0.688612,3
+378,"Sobriedad, me estás matando",453,Một Người Đàn Ông Khác,0.592462,4
+378,"Sobriedad, me estás matando",403,Lứa mới,0.315883,5
+379,Sát Thủ Nhân Tạo 2 : Mẫu Vật Còn Lại,17,Brothers Under Fire,0.342591,1
+379,Sát Thủ Nhân Tạo 2 : Mẫu Vật Còn Lại,286,M3GAN 2.0,0.323596,2
+379,Sát Thủ Nhân Tạo 2 : Mẫu Vật Còn Lại,277,Cô Gái Thế Kỷ 20,0.291424,3
+379,Sát Thủ Nhân Tạo 2 : Mẫu Vật Còn Lại,312,Apex,0.282064,4
+379,Sát Thủ Nhân Tạo 2 : Mẫu Vật Còn Lại,292,Cuộc Chiến Đa Vũ Trụ,0.272519,5
+380,Selena Gomez: My Mind & Me,144,Clemente,0.425245,1
+380,Selena Gomez: My Mind & Me,439,Halina Ni Aliya,0.425245,2
+380,Selena Gomez: My Mind & Me,301,Obi-Wan Kenobi: Sự Trở Lại Của Jedi,0.351143,3
+380,Selena Gomez: My Mind & Me,480,Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),0.350744,4
+380,Selena Gomez: My Mind & Me,35,Cảnh ăn tiền: Câu chuyện về Pornhub,0.336746,5
+381,Bộ Chiến Tranh Bất Lịch Sự,197,बॉर्डर २,0.321297,1
+381,Bộ Chiến Tranh Bất Lịch Sự,306,Ký Ức Chiến Tranh,0.282618,2
+381,Bộ Chiến Tranh Bất Lịch Sự,168,Nhà Ven Đường,0.278483,3
+381,Bộ Chiến Tranh Bất Lịch Sự,394,Primitive War,0.270976,4
+381,Bộ Chiến Tranh Bất Lịch Sự,41,Cỗ máy chiến tranh,0.269497,5
+382,Khế Ước,110,Già Gân Báo Thù 2,0.384448,1
+382,Khế Ước,138,Một bộ phim Minecraft,0.33314,2
+382,Khế Ước,484,Điện Thoại Đen,0.302518,3
+382,Khế Ước,371,Nòng Súng: Hang Ổ của Sói,0.301472,4
+382,Khế Ước,474,Beetlejuice: Ma Siêu Quậy,0.284389,5
+383,Mật Mã Đỏ,29,Xạ Thủ Bắn Tỉa: Vô Tổ Quốc,0.339352,1
+383,Mật Mã Đỏ,450,Tyler Rake: Nhiệm vụ giải cứu 2,0.339097,2
+383,Mật Mã Đỏ,448,Đứa Trẻ Bị Đánh Cắp,0.331138,3
+383,Mật Mã Đỏ,444,Tyler Rake: Nhiệm vụ giải cứu,0.329252,4
+383,Mật Mã Đỏ,317,Thành phố sợ hãi,0.298209,5
+384,L'Été dernier,103,Stepdaddy,1.0,1
+384,L'Été dernier,159,Sundutan,1.0,2
+384,L'Été dernier,188,Check-In,1.0,3
+384,L'Été dernier,218,Sarah's Oil,1.0,4
+384,L'Été dernier,255,Kesong Puti,1.0,5
+385,Năm Đêm Kinh Hoàng,23,Trợ lý nhà xác,0.393905,1
+385,Năm Đêm Kinh Hoàng,121,Năm Đêm Kinh Hoàng 2,0.34199,2
+385,Năm Đêm Kinh Hoàng,403,Lứa mới,0.329229,3
+385,Năm Đêm Kinh Hoàng,325,Hannah Waddingham: Đêm Giáng Sinh Ấm Áp,0.25416,4
+385,Năm Đêm Kinh Hoàng,356,Sát Nhân Giấu Mặt: Chương 2,0.249705,5
+386,"Miraculous World : Tokyo, Stellar Force",336,Chú Thuật Hồi Chiến 0,0.915334,1
+386,"Miraculous World : Tokyo, Stellar Force",78,Chú Thuật Hồi Chiến: -BIến Cố Shibuya x Tử Diệt Hồi Du-,0.882568,2
+386,"Miraculous World : Tokyo, Stellar Force",405,Pinocchio and the Water of Life,0.827392,3
+386,"Miraculous World : Tokyo, Stellar Force",229,熊猫计划之部落奇遇记,0.803157,4
+386,"Miraculous World : Tokyo, Stellar Force",259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.80088,5
+387,Ekis,181,Linh Trưởng,0.253917,1
+387,Ekis,402,Em Yêu,0.250548,2
+387,Ekis,18,Ống Kính Ma Quái,0.247644,3
+387,Ekis,182,Khách Sạn Của Quỷ,0.225892,4
+387,Ekis,415,Cười,0.223479,5
+388,Joker: Điên Có Đôi,337,Điệp Viên 007: Không Phải Lúc Chết,0.294042,1
+388,Joker: Điên Có Đôi,180,Venom: Kèo Cuối,0.291749,2
+388,Joker: Điên Có Đôi,119,Wicked,0.287012,3
+388,Joker: Điên Có Đôi,408,Transformers Một,0.277917,4
+388,Joker: Điên Có Đôi,153,Người Dơi: Vạch Trần Sự Thật,0.276253,5
+389,Sát Nhân Giấu Mặt: Chương 1,356,Sát Nhân Giấu Mặt: Chương 2,0.377794,1
+389,Sát Nhân Giấu Mặt: Chương 1,138,Một bộ phim Minecraft,0.36456,2
+389,Sát Nhân Giấu Mặt: Chương 1,20,Quái Thú Vô Hình: Vùng Đất Chết Chóc,0.324403,3
+389,Sát Nhân Giấu Mặt: Chương 1,184,Điện Thoại Đen 2,0.316966,4
+389,Sát Nhân Giấu Mặt: Chương 1,67,F1 Phim Điện Ảnh,0.316506,5
+390,Dự Án Đẫm Máu,168,Nhà Ven Đường,0.334935,1
+390,Dự Án Đẫm Máu,262,Làn Sóng Mới,0.3254,2
+390,Dự Án Đẫm Máu,29,Xạ Thủ Bắn Tỉa: Vô Tổ Quốc,0.319916,3
+390,Dự Án Đẫm Máu,322,Báo Thủ Báo Nhà,0.291012,4
+390,Dự Án Đẫm Máu,389,Sát Nhân Giấu Mặt: Chương 1,0.282004,5
+391,Sisu: Già Gân Báo Thù,167,Gã Điên Báo Thù,0.31751,1
+391,Sisu: Già Gân Báo Thù,286,M3GAN 2.0,0.309999,2
+391,Sisu: Già Gân Báo Thù,197,बॉर्डर २,0.309943,3
+391,Sisu: Già Gân Báo Thù,353,Godzilla Minus One,0.297864,4
+391,Sisu: Già Gân Báo Thù,120,Lửa Địa Ngục,0.28094,5
+392,Lốc Xoáy Tử Thần,138,Một bộ phim Minecraft,0.362312,1
+392,Lốc Xoáy Tử Thần,181,Linh Trưởng,0.322761,2
+392,Lốc Xoáy Tử Thần,200,Quái Thú Vô Hình: Săn Mồi,0.311922,3
+392,Lốc Xoáy Tử Thần,106,Trái Cấm,0.306091,4
+392,Lốc Xoáy Tử Thần,182,Khách Sạn Của Quỷ,0.29366,5
+393,SCARLET,220,Yêu Em Nhé,0.338366,1
+393,SCARLET,344,Sirat: Chuyến Đi Bão Cát,0.327783,2
+393,SCARLET,430,Poor Things,0.323309,3
+393,SCARLET,346,Lọ Lem Thời Hiện Đại,0.313881,4
+393,SCARLET,337,Điệp Viên 007: Không Phải Lúc Chết,0.31295,5
+394,Primitive War,197,बॉर्डर २,0.75091,1
+394,Primitive War,201,Phục Tùng,0.677394,2
+394,Primitive War,22,Rise of the Conqueror,0.670175,3
+394,Primitive War,312,Apex,0.645797,4
+394,Primitive War,375,Chiếc Xe Tank,0.635405,5
+395,Prep & Landing: The Snowball Protocol,405,Pinocchio and the Water of Life,0.798038,1
+395,Prep & Landing: The Snowball Protocol,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.796449,2
+395,Prep & Landing: The Snowball Protocol,386,"Miraculous World : Tokyo, Stellar Force",0.738563,3
+395,Prep & Landing: The Snowball Protocol,229,熊猫计划之部落奇遇记,0.691335,4
+395,Prep & Landing: The Snowball Protocol,142,SpongeBob: Lời Nguyền Hải Tặc,0.664721,5
+396,Raya và Rồng Thần Cuối Cùng,340,Hành Tinh Khỉ: Vương Quốc Mới,0.313495,1
+396,Raya và Rồng Thần Cuối Cùng,283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.298221,2
+396,Raya và Rồng Thần Cuối Cùng,256,Ngục Tối & Rồng: Danh Dự Của Kẻ Trộm,0.279671,3
+396,Raya và Rồng Thần Cuối Cùng,344,Sirat: Chuyến Đi Bão Cát,0.274374,4
+396,Raya và Rồng Thần Cuối Cùng,84,Kung Fu Panda 4,0.273139,5
+397,Thanh Gươm Diệt Quỷ: Chuyến Tàu Vô Tận,111,Chainsaw Man - The Movie: Chương Reze,0.374323,1
+397,Thanh Gươm Diệt Quỷ: Chuyến Tàu Vô Tận,15,Thanh Gươm Diệt Quỷ: Vô Hạn Thành,0.360885,2
+397,Thanh Gươm Diệt Quỷ: Chuyến Tàu Vô Tận,364,Troll: Quỷ núi khổng lồ 2,0.334449,3
+397,Thanh Gươm Diệt Quỷ: Chuyến Tàu Vô Tận,401,Phiên Chợ Của Quỷ,0.331706,4
+397,Thanh Gươm Diệt Quỷ: Chuyến Tàu Vô Tận,427,Nữ Chiến Binh Sonja,0.275989,5
+398,भूत बंगला,28,Monster on a Plane,1.0,1
+398,भूत बंगला,50,หมู่บ้านโคกะโหลก,1.0,2
+398,भूत बंगला,342,Gator Lake,0.833368,3
+398,भूत बंगला,25,Insidious Inferno,0.763569,4
+398,भूत बंगला,89,He Sees You When You're Sleeping,0.763569,5
+399,Ngày Tàn Của Đế Quốc,197,बॉर्डर २,0.564662,1
+399,Ngày Tàn Của Đế Quốc,244,镖人：风起大漠,0.458352,2
+399,Ngày Tàn Của Đế Quốc,436,राजा शिवाजी,0.458352,3
+399,Ngày Tàn Của Đế Quốc,375,Chiếc Xe Tank,0.454797,4
+399,Ngày Tàn Của Đế Quốc,486,Tay Đua Cự Phách,0.433361,5
+400,Transformers: Quái Thú Trỗi Dậy,168,Nhà Ven Đường,0.302479,1
+400,Transformers: Quái Thú Trỗi Dậy,330,Godzilla Đại Chiến Kong,0.302276,2
+400,Transformers: Quái Thú Trỗi Dậy,286,M3GAN 2.0,0.30098,3
+400,Transformers: Quái Thú Trỗi Dậy,148,Marty Vô Song,0.299393,4
+400,Transformers: Quái Thú Trỗi Dậy,345,Babylon,0.286516,5
+401,Phiên Chợ Của Quỷ,397,Thanh Gươm Diệt Quỷ: Chuyến Tàu Vô Tận,0.331706,1
+401,Phiên Chợ Của Quỷ,111,Chainsaw Man - The Movie: Chương Reze,0.303629,2
+401,Phiên Chợ Của Quỷ,364,Troll: Quỷ núi khổng lồ 2,0.301387,3
+401,Phiên Chợ Của Quỷ,15,Thanh Gươm Diệt Quỷ: Vô Hạn Thành,0.267332,4
+401,Phiên Chợ Của Quỷ,427,Nữ Chiến Binh Sonja,0.260398,5
+402,Em Yêu,500,Nơi Tình Yêu Kết Thúc,0.450641,1
+402,Em Yêu,246,Xứ Sở Các Nguyên Tố,0.412308,2
+402,Em Yêu,171,Cruella,0.359939,3
+402,Em Yêu,194,Hãy Hỏi Tôi Điều Bạn Muốn,0.357877,4
+402,Em Yêu,467,Dính Lẹo,0.326137,5
+403,Lứa mới,385,Năm Đêm Kinh Hoàng,0.329229,1
+403,Lứa mới,378,"Sobriedad, me estás matando",0.315883,2
+403,Lứa mới,174,飞驰人生3,0.285984,3
+403,Lứa mới,461,Et plus si affinités,0.285984,4
+403,Lứa mới,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.246735,5
+404,Ikatan Darah,248,Normal,1.0,1
+404,Ikatan Darah,189,Oscar Shaw,0.988245,2
+404,Ikatan Darah,164,धुरंधर: द रिवेंज,0.985035,3
+404,Ikatan Darah,178,धुरंधर,0.985035,4
+404,Ikatan Darah,141,Graphic Desires,0.75379,5
+405,Pinocchio and the Water of Life,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.99236,1
+405,Pinocchio and the Water of Life,142,SpongeBob: Lời Nguyền Hải Tặc,0.832944,2
+405,Pinocchio and the Water of Life,386,"Miraculous World : Tokyo, Stellar Force",0.827392,3
+405,Pinocchio and the Water of Life,395,Prep & Landing: The Snowball Protocol,0.798038,4
+405,Pinocchio and the Water of Life,68,Buen Camino,0.773241,5
+406,Án Mạng ở Tòa Đại Sứ,11,Avatar: Lửa và Tro Tàn,0.330225,1
+406,Án Mạng ở Tòa Đại Sứ,86,Đồi Câm Lặng: Ác Mộng Trong Sương,0.325313,2
+406,Án Mạng ở Tòa Đại Sứ,241,Captain America: Thế Giới Mới,0.311168,3
+406,Án Mạng ở Tòa Đại Sứ,17,Brothers Under Fire,0.308071,4
+406,Án Mạng ở Tòa Đại Sứ,348,Em Sẽ Khử Anh,0.296743,5
+407,Elvis,5,Michael,0.432601,1
+407,Elvis,112,Oppenheimer,0.397762,2
+407,Elvis,148,Marty Vô Song,0.369103,3
+407,Elvis,75,28 Năm Sau: Ngôi Đền Tử Thần,0.342972,4
+407,Elvis,98,Vua David,0.341009,5
+408,Transformers Một,217,Flash,0.303985,1
+408,Transformers Một,147,Barbie,0.281787,2
+408,Transformers Một,368,Kế Hoạch Bảo Vệ Gia Đình - The Family Plan,0.280706,3
+408,Transformers Một,283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.279748,4
+408,Transformers Một,388,Joker: Điên Có Đôi,0.277917,5
+409,Mật Danh: Kế Toán 2,484,Điện Thoại Đen,0.400032,1
+409,Mật Danh: Kế Toán 2,230,Thunderbolts*,0.378652,2
+409,Mật Danh: Kế Toán 2,203,Kẻ Vô Danh,0.376228,3
+409,Mật Danh: Kế Toán 2,351,Thảm Kịch Dị Giáo,0.373059,4
+409,Mật Danh: Kế Toán 2,120,Lửa Địa Ngục,0.366783,5
+410,La parte de su vida que quiere mostrarme,103,Stepdaddy,1.0,1
+410,La parte de su vida que quiere mostrarme,159,Sundutan,1.0,2
+410,La parte de su vida que quiere mostrarme,188,Check-In,1.0,3
+410,La parte de su vida que quiere mostrarme,218,Sarah's Oil,1.0,4
+410,La parte de su vida que quiere mostrarme,255,Kesong Puti,1.0,5
+411,صوت هند رجب,244,镖人：风起大漠,0.784973,1
+411,صوت هند رجب,436,राजा शिवाजी,0.784973,2
+411,صوت هند رجب,252,I Swear,0.712239,3
+411,صوت هند رجب,22,Rise of the Conqueror,0.629805,4
+411,صوت هند رجب,204,Nuremberg: Phiên Tòa Lịch Sử,0.560834,5
+412,Minions: Sự Trỗi Dậy Của Gru,150,Kẻ Trộm Mặt Trăng 4,0.531342,1
+412,Minions: Sự Trỗi Dậy Của Gru,405,Pinocchio and the Water of Life,0.352312,2
+412,Minions: Sự Trỗi Dậy Của Gru,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.340947,3
+412,Minions: Sự Trỗi Dậy Của Gru,193,Cuộc phiêu lưu trong giấc mộng,0.335919,4
+412,Minions: Sự Trỗi Dậy Của Gru,386,"Miraculous World : Tokyo, Stellar Force",0.334329,5
+413,Cá Voi,289,Cuộc Sống Nhiệm Màu,0.345913,1
+413,Cá Voi,187,Cắt Ngón Thử Hài,0.344524,2
+413,Cá Voi,321,Thor: Tình Yêu và Sấm Sét,0.327478,3
+413,Cá Voi,327,Phi Vụ Cuối Cùng,0.31482,4
+413,Cá Voi,278,Cười 2,0.312087,5
+414,Versa,242,Animal Farm,0.856075,1
+414,Versa,126,रॉकी और रानी की प्रेम कहानी,0.685634,2
+414,Versa,336,Chú Thuật Hồi Chiến 0,0.634917,3
+414,Versa,454,বনলতা এক্সপ্রেস,0.620683,4
+414,Versa,78,Chú Thuật Hồi Chiến: -BIến Cố Shibuya x Tử Diệt Hồi Du-,0.614284,5
+415,Cười,278,Cười 2,0.393755,1
+415,Cười,100,tần số ngầm,0.293189,2
+415,Cười,138,Một bộ phim Minecraft,0.278566,3
+415,Cười,34,Tiếng Thét 7,0.277108,4
+415,Cười,429,Ma Cà Rồng Nosferatu,0.273298,5
+416,Ngộ Sát II,141,Graphic Desires,0.648335,1
+416,Ngộ Sát II,433,Wardriver,0.648335,2
+416,Ngộ Sát II,438,No Ordinary Heist,0.648335,3
+416,Ngộ Sát II,482,One Spoon of Chocolate,0.526293,4
+416,Ngộ Sát II,189,Oscar Shaw,0.521634,5
+417,Tiếng Vọng Kinh Hoàng,16,The Crucifix: Blood of the Exorcist,0.315679,1
+417,Tiếng Vọng Kinh Hoàng,30,The Red Book Ritual: Gates of Hell,0.315679,2
+417,Tiếng Vọng Kinh Hoàng,31,Slaughterhouse On The Hill,0.315679,3
+417,Tiếng Vọng Kinh Hoàng,156,The Deadly Little Mermaid,0.315679,4
+417,Tiếng Vọng Kinh Hoàng,169,The House on Haunted Grounds,0.315679,5
+418,Thảm Họa Chernobyl,304,Tenet,0.365642,1
+418,Thảm Họa Chernobyl,105,Cô Dâu!,0.356065,2
+418,Thảm Họa Chernobyl,344,Sirat: Chuyến Đi Bão Cát,0.316828,3
+418,Thảm Họa Chernobyl,123,Avatar:  Dòng Chảy Của Nước,0.312475,4
+418,Thảm Họa Chernobyl,283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.310702,5
+419,Scorpio Nights 4,103,Stepdaddy,0.749348,1
+419,Scorpio Nights 4,159,Sundutan,0.749348,2
+419,Scorpio Nights 4,188,Check-In,0.749348,3
+419,Scorpio Nights 4,218,Sarah's Oil,0.749348,4
+419,Scorpio Nights 4,255,Kesong Puti,0.749348,5
+420,Lằn Ranh Đỏ,118,Mùa Săn,0.344465,1
+420,Lằn Ranh Đỏ,76,Kỳ Nghỉ Thác Loạn,0.343998,2
+420,Lằn Ranh Đỏ,409,Mật Danh: Kế Toán 2,0.343385,3
+420,Lằn Ranh Đỏ,66,Phi Vụ Thế Kỷ 3: Thoắt Ẩn Thoắt Hiện,0.339511,4
+420,Lằn Ranh Đỏ,102,Na Tra 2: Ma Đồng Náo Hải,0.32613,5
+421,Biệt Đội Đánh Thuê 4,435,Дур тачаалын эрэлд 4,0.347937,1
+421,Biệt Đội Đánh Thuê 4,82,Deadpool và Wolverine,0.332951,2
+421,Biệt Đội Đánh Thuê 4,338,Con Đường Băng 2: Trả Đũa,0.291821,3
+421,Biệt Đội Đánh Thuê 4,179,Sát Thủ John Wick: Phần 4,0.273727,4
+421,Biệt Đội Đánh Thuê 4,419,Scorpio Nights 4,0.269545,5
+422,Toàn Trí Độc Giả,327,Phi Vụ Cuối Cùng,0.261054,1
+422,Toàn Trí Độc Giả,75,28 Năm Sau: Ngôi Đền Tử Thần,0.258941,2
+422,Toàn Trí Độc Giả,339,Pizza Phê Pha,0.256461,3
+422,Toàn Trí Độc Giả,348,Em Sẽ Khử Anh,0.243752,4
+422,Toàn Trí Độc Giả,138,Một bộ phim Minecraft,0.233523,5
+423,யூத்,6,Твоё сердце будет разбито,0.861056,1
+423,யூத்,127,Дур тачаалын эрэлд,0.861056,2
+423,யூத்,131,Donselya,0.861056,3
+423,யூத்,199,Beauty from Pain,0.861056,4
+423,யூத்,232,Tayuan,0.861056,5
+424,Căn Nhà Ký Ức,132,Shang-Chi và Huyền Thoại Thập Luân,0.317795,1
+424,Căn Nhà Ký Ức,470,Bá tước Monte-Cristo,0.299664,2
+424,Căn Nhà Ký Ức,8,Yêu Nữ Thích Hàng Hiệu 2,0.286969,3
+424,Căn Nhà Ký Ức,262,Làn Sóng Mới,0.286393,4
+424,Căn Nhà Ký Ức,5,Michael,0.280672,5
+425,Những Kẻ Thách Đấu,94,Phi Công Siêu Đẳng: Maverick,0.389864,1
+425,Những Kẻ Thách Đấu,220,Yêu Em Nhé,0.336667,2
+425,Những Kẻ Thách Đấu,203,Kẻ Vô Danh,0.331437,3
+425,Những Kẻ Thách Đấu,283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.330641,4
+425,Những Kẻ Thách Đấu,346,Lọ Lem Thời Hiện Đại,0.325762,5
+426,Phía Tây Không Có Gì Lạ,485,İki Dünya Bir Dilek,0.310857,1
+426,Phía Tây Không Có Gì Lạ,252,I Swear,0.279009,2
+426,Phía Tây Không Có Gì Lạ,197,बॉर्डर २,0.272357,3
+426,Phía Tây Không Có Gì Lạ,464,Quái Vật,0.256743,4
+426,Phía Tây Không Có Gì Lạ,319,Thiếu Niên Và Chim Diệc,0.252903,5
+427,Nữ Chiến Binh Sonja,352,ಕಾಂತಾರ: ಅಧ್ಯಾಯ - ೧,0.399148,1
+427,Nữ Chiến Binh Sonja,55,Starbright,0.338413,2
+427,Nữ Chiến Binh Sonja,263,Vanaveera,0.330684,3
+427,Nữ Chiến Binh Sonja,136,Mardaani 3,0.317581,4
+427,Nữ Chiến Binh Sonja,111,Chainsaw Man - The Movie: Chương Reze,0.316603,5
+428,Kẻ Gom Xác,182,Khách Sạn Của Quỷ,0.374945,1
+428,Kẻ Gom Xác,33,Cô Hầu Gái,0.362102,2
+428,Kẻ Gom Xác,484,Điện Thoại Đen,0.342289,3
+428,Kẻ Gom Xác,75,28 Năm Sau: Ngôi Đền Tử Thần,0.329957,4
+428,Kẻ Gom Xác,425,Những Kẻ Thách Đấu,0.322698,5
+429,Ma Cà Rồng Nosferatu,100,tần số ngầm,0.345611,1
+429,Ma Cà Rồng Nosferatu,415,Cười,0.273298,2
+429,Ma Cà Rồng Nosferatu,266,Ma Cây Trỗi Dậy,0.261565,3
+429,Ma Cà Rồng Nosferatu,121,Năm Đêm Kinh Hoàng 2,0.25801,4
+429,Ma Cà Rồng Nosferatu,155,Bí Kíp Luyện Rồng,0.255332,5
+430,Poor Things,346,Lọ Lem Thời Hiện Đại,0.416927,1
+430,Poor Things,275,Kaguya – Công chúa vũ trụ!,0.347608,2
+430,Poor Things,307,Encanto: Vùng Đất Thần Kỳ,0.341557,3
+430,Poor Things,108,Señorita yêu dấu của tôi,0.328268,4
+430,Poor Things,407,Elvis,0.325216,5
+431,Resident Evil: Quỷ Dữ Trỗi Dậy,111,Chainsaw Man - The Movie: Chương Reze,0.315321,1
+431,Resident Evil: Quỷ Dữ Trỗi Dậy,345,Babylon,0.313344,2
+431,Resident Evil: Quỷ Dữ Trỗi Dậy,266,Ma Cây Trỗi Dậy,0.299231,3
+431,Resident Evil: Quỷ Dữ Trỗi Dậy,412,Minions: Sự Trỗi Dậy Của Gru,0.27499,4
+431,Resident Evil: Quỷ Dữ Trỗi Dậy,148,Marty Vô Song,0.25447,5
+432,아들의 여친 아빠의 여친 2,281,시누이의 맛 2,1.0,1
+432,아들의 여친 아빠의 여친 2,207,Abot Langit,0.645561,2
+432,아들의 여친 아빠의 여친 2,370,중년부부 스와핑 워크샵,0.608478,3
+432,아들의 여친 아빠의 여친 2,160,La caja azul,0.523616,4
+432,아들의 여친 아빠의 여친 2,6,Твоё сердце будет разбито,0.520743,5
+433,Wardriver,141,Graphic Desires,1.0,1
+433,Wardriver,438,No Ordinary Heist,1.0,2
+433,Wardriver,189,Oscar Shaw,0.777725,3
+433,Wardriver,248,Normal,0.75379,4
+433,Wardriver,404,Ikatan Darah,0.75379,5
+434,Venom: Đối Mặt Tử Thù,486,Tay Đua Cự Phách,0.367744,1
+434,Venom: Đối Mặt Tử Thù,230,Thunderbolts*,0.323517,2
+434,Venom: Đối Mặt Tử Thù,153,Người Dơi: Vạch Trần Sự Thật,0.272218,3
+434,Venom: Đối Mặt Tử Thù,241,Captain America: Thế Giới Mới,0.266218,4
+434,Venom: Đối Mặt Tử Thù,425,Những Kẻ Thách Đấu,0.260554,5
+435,Дур тачаалын эрэлд 4,419,Scorpio Nights 4,0.589287,1
+435,Дур тачаалын эрэлд 4,207,Abot Langit,0.519028,2
+435,Дур тачаалын эрэлд 4,370,중년부부 스와핑 워크샵,0.489213,3
+435,Дур тачаалын эрэлд 4,160,La caja azul,0.420984,4
+435,Дур тачаалын эрэлд 4,6,Твоё сердце будет разбито,0.418674,5
+436,राजा शिवाजी,244,镖人：风起大漠,1.0,1
+436,राजा शिवाजी,411,صوت هند رجب,0.784973,2
+436,राजा शिवाजी,252,I Swear,0.559088,3
+436,राजा शिवाजी,486,Tay Đua Cự Phách,0.554103,4
+436,राजा शिवाजी,22,Rise of the Conqueror,0.49438,5
+437,Những Kẻ Xấu Xa,105,Cô Dâu!,0.30364,1
+437,Những Kẻ Xấu Xa,407,Elvis,0.297593,2
+437,Những Kẻ Xấu Xa,171,Cruella,0.284733,3
+437,Những Kẻ Xấu Xa,322,Báo Thủ Báo Nhà,0.278114,4
+437,Những Kẻ Xấu Xa,290,Muôn Kiếp Nhân Duyên,0.273106,5
+438,No Ordinary Heist,141,Graphic Desires,1.0,1
+438,No Ordinary Heist,433,Wardriver,1.0,2
+438,No Ordinary Heist,189,Oscar Shaw,0.777725,3
+438,No Ordinary Heist,248,Normal,0.75379,4
+438,No Ordinary Heist,404,Ikatan Darah,0.75379,5
+439,Halina Ni Aliya,144,Clemente,1.0,1
+439,Halina Ni Aliya,301,Obi-Wan Kenobi: Sự Trở Lại Của Jedi,0.787051,2
+439,Halina Ni Aliya,92,Michael Jackson: Faking It,0.636362,3
+439,Halina Ni Aliya,480,Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),0.558377,4
+439,Halina Ni Aliya,35,Cảnh ăn tiền: Câu chuyện về Pornhub,0.500193,5
+440,Kẻ Kiến Tạo,267,Cuộc Chiến Tương Lai,0.364275,1
+440,Kẻ Kiến Tạo,359,Ám Ảnh Kinh Hoàng: Ma Xui Quỷ Khiến,0.301258,2
+440,Kẻ Kiến Tạo,14,Kẻ Ẩn Dật,0.287818,3
+440,Kẻ Kiến Tạo,322,Báo Thủ Báo Nhà,0.283585,4
+440,Kẻ Kiến Tạo,330,Godzilla Đại Chiến Kong,0.277238,5
+441,Quỷ Dữ,477,Cô Bé Ma Cà Rồng,0.356202,1
+441,Quỷ Dữ,317,Thành phố sợ hãi,0.310718,2
+441,Quỷ Dữ,61,Thực Thi Công Lý,0.304912,3
+441,Quỷ Dữ,146,Mật Vụ Phụ Hồ,0.298935,4
+441,Quỷ Dữ,14,Kẻ Ẩn Dật,0.284625,5
+442,A Desert,49,A Breed Apart,0.800245,1
+442,A Desert,99,A metros de distancia,0.6593,2
+442,A Desert,305,Deep Water,0.632055,3
+442,A Desert,288,ข้างบ้าน,0.613729,4
+442,A Desert,201,Phục Tùng,0.53526,5
+443,Cuộc Săn Lùng,193,Cuộc phiêu lưu trong giấc mộng,0.380819,1
+443,Cuộc Săn Lùng,239,Kẻ Dòm Ngó,0.318367,2
+443,Cuộc Săn Lùng,102,Na Tra 2: Ma Đồng Náo Hải,0.311262,3
+443,Cuộc Săn Lùng,344,Sirat: Chuyến Đi Bão Cát,0.303719,4
+443,Cuộc Săn Lùng,111,Chainsaw Man - The Movie: Chương Reze,0.295683,5
+444,Tyler Rake: Nhiệm vụ giải cứu,29,Xạ Thủ Bắn Tỉa: Vô Tổ Quốc,0.337433,1
+444,Tyler Rake: Nhiệm vụ giải cứu,383,Mật Mã Đỏ,0.329252,2
+444,Tyler Rake: Nhiệm vụ giải cứu,450,Tyler Rake: Nhiệm vụ giải cứu 2,0.317614,3
+444,Tyler Rake: Nhiệm vụ giải cứu,226,Những Gã Trai Hư: Chơi Hay Bị Xơi,0.302411,4
+444,Tyler Rake: Nhiệm vụ giải cứu,101,Bóng ma Anh Quốc: Người bất tử,0.275059,5
+445,Đại hồng thủy,399,Ngày Tàn Của Đế Quốc,0.293206,1
+445,Đại hồng thủy,4,Cứu,0.262775,2
+445,Đại hồng thủy,251,Đừng nhìn lên,0.247102,3
+445,Đại hồng thủy,284,Cá Voi Sát Thủ,0.245636,4
+445,Đại hồng thủy,13,Thoát Khỏi Tận Thế,0.244087,5
+446,Bên Lề 2: Pha Chặn Bóng,281,시누이의 맛 2,0.271041,1
+446,Bên Lề 2: Pha Chặn Bóng,432,아들의 여친 아빠의 여친 2,0.271041,2
+446,Bên Lề 2: Pha Chặn Bóng,254,Wicked: Phần 2,0.265381,3
+446,Bên Lề 2: Pha Chặn Bóng,97,Hẻm Núi - The Gorge,0.257021,4
+446,Bên Lề 2: Pha Chặn Bóng,106,Trái Cấm,0.253999,5
+447,Học Viện Anh Hùng: You're Next,283,Liên Minh Công Lý Phiên bản của Zack Snyder,0.413606,1
+447,Học Viện Anh Hùng: You're Next,138,Một bộ phim Minecraft,0.364468,2
+447,Học Viện Anh Hùng: You're Next,2,Phim Super Mario Thiên Hà,0.357277,3
+447,Học Viện Anh Hùng: You're Next,253,Chiến Binh Báo Đen: Wakanda Bất Diệt,0.354022,4
+447,Học Viện Anh Hùng: You're Next,472,Kingsman: Khởi Nguồn,0.349096,5
+448,Đứa Trẻ Bị Đánh Cắp,366,Ngày Thứ Sáu Siêu Kỳ Quái,0.385192,1
+448,Đứa Trẻ Bị Đánh Cắp,48,Người bảo vệ,0.383929,2
+448,Đứa Trẻ Bị Đánh Cắp,277,Cô Gái Thế Kỷ 20,0.363375,3
+448,Đứa Trẻ Bị Đánh Cắp,307,Encanto: Vùng Đất Thần Kỳ,0.352424,4
+448,Đứa Trẻ Bị Đánh Cắp,273,Cô Gái Bị Nhốt Dưới Hầm,0.346725,5
+449,Hào Quang Trở Lại,260,Đấu Trường Âm Nhạc 2,0.294663,1
+449,Hào Quang Trở Lại,425,Những Kẻ Thách Đấu,0.267273,2
+449,Hào Quang Trở Lại,148,Marty Vô Song,0.26702,3
+449,Hào Quang Trở Lại,240,Todos los lados de la cama,0.241663,4
+449,Hào Quang Trở Lại,301,Obi-Wan Kenobi: Sự Trở Lại Của Jedi,0.235793,5
+450,Tyler Rake: Nhiệm vụ giải cứu 2,29,Xạ Thủ Bắn Tỉa: Vô Tổ Quốc,0.481279,1
+450,Tyler Rake: Nhiệm vụ giải cứu 2,383,Mật Mã Đỏ,0.339097,2
+450,Tyler Rake: Nhiệm vụ giải cứu 2,248,Normal,0.326483,3
+450,Tyler Rake: Nhiệm vụ giải cứu 2,404,Ikatan Darah,0.326483,4
+450,Tyler Rake: Nhiệm vụ giải cứu 2,189,Oscar Shaw,0.322645,5
+451,Đấu Trường Sinh Tử: Khúc Hát Của Chim Ca & Rắn Độc,280,Black Widow: Góa Phụ Đen,0.309638,1
+451,Đấu Trường Sinh Tử: Khúc Hát Của Chim Ca & Rắn Độc,225,Võ Sĩ Giác Đấu II,0.301297,2
+451,Đấu Trường Sinh Tử: Khúc Hát Của Chim Ca & Rắn Độc,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.290573,3
+451,Đấu Trường Sinh Tử: Khúc Hát Của Chim Ca & Rắn Độc,425,Những Kẻ Thách Đấu,0.287361,4
+451,Đấu Trường Sinh Tử: Khúc Hát Của Chim Ca & Rắn Độc,254,Wicked: Phần 2,0.284497,5
+452,Nguyên Thủ Đối Đầu,29,Xạ Thủ Bắn Tỉa: Vô Tổ Quốc,0.348174,1
+452,Nguyên Thủ Đối Đầu,14,Kẻ Ẩn Dật,0.290683,2
+452,Nguyên Thủ Đối Đầu,299,"""Sói"" Thủ Đối Đầu - Wolfs",0.277956,3
+452,Nguyên Thủ Đối Đầu,172,Don't Mess with Grandma,0.269734,4
+452,Nguyên Thủ Đối Đầu,420,Lằn Ranh Đỏ,0.266516,5
+453,Một Người Đàn Ông Khác,174,飞驰人生3,0.668233,1
+453,Một Người Đàn Ông Khác,461,Et plus si affinités,0.668233,2
+453,Một Người Đàn Ông Khác,378,"Sobriedad, me estás matando",0.592462,3
+453,Một Người Đàn Ông Khác,454,বনলতা এক্সপ্রেস,0.508262,4
+453,Một Người Đàn Ông Khác,482,One Spoon of Chocolate,0.42211,5
+454,বনলতা এক্সপ্রেস,174,飞驰人生3,0.760606,1
+454,বনলতা এক্সপ্রেস,461,Et plus si affinités,0.760606,2
+454,বনলতা এক্সপ্রেস,378,"Sobriedad, me estás matando",0.688612,3
+454,বনলতা এক্সপ্রেস,126,रॉकी और रानी की प्रेम कहानी,0.639061,4
+454,বনলতা এক্সপ্রেস,242,Animal Farm,0.628869,5
+455,Đặc Vụ Mật,327,Phi Vụ Cuối Cùng,0.279999,1
+455,Đặc Vụ Mật,87,Trốn Chạy Tử Thần,0.279203,2
+455,Đặc Vụ Mật,65,Hokum,0.272103,3
+455,Đặc Vụ Mật,344,Sirat: Chuyến Đi Bão Cát,0.262473,4
+455,Đặc Vụ Mật,338,Con Đường Băng 2: Trả Đũa,0.2622,5
+456,Alpha,71,Kẻ Phá Vỡ Thế Giới,0.316203,1
+456,Alpha,366,Ngày Thứ Sáu Siêu Kỳ Quái,0.310272,2
+456,Alpha,205,Gấu Đỏ Biến Hình,0.295499,3
+456,Alpha,460,Người Khổng Lồ Cuối Cùng,0.294904,4
+456,Alpha,474,Beetlejuice: Ma Siêu Quậy,0.287275,5
+457,Biệt Tích - Ghosted,277,Cô Gái Thế Kỷ 20,0.337407,1
+457,Biệt Tích - Ghosted,33,Cô Hầu Gái,0.312841,2
+457,Biệt Tích - Ghosted,273,Cô Gái Bị Nhốt Dưới Hầm,0.298452,3
+457,Biệt Tích - Ghosted,83,Humint,0.294814,4
+457,Biệt Tích - Ghosted,344,Sirat: Chuyến Đi Bão Cát,0.292127,5
+458,Ký Ức Vô Tận,306,Ký Ức Chiến Tranh,0.278294,1
+458,Ký Ức Vô Tận,135,Exit 8: Ga Tàu Vô Tận,0.229712,2
+458,Ký Ức Vô Tận,424,Căn Nhà Ký Ức,0.225488,3
+458,Ký Ức Vô Tận,368,Kế Hoạch Bảo Vệ Gia Đình - The Family Plan,0.211165,4
+458,Ký Ức Vô Tận,217,Flash,0.202455,5
+459,PAW Patrol: Phim Siêu Đẳng,405,Pinocchio and the Water of Life,0.421525,1
+459,PAW Patrol: Phim Siêu Đẳng,68,Buen Camino,0.411731,2
+459,PAW Patrol: Phim Siêu Đẳng,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.411162,3
+459,PAW Patrol: Phim Siêu Đẳng,170,L'Homme qui rétrécit,0.398811,4
+459,PAW Patrol: Phim Siêu Đẳng,3,Cuộc phiêu lưu biến hóa,0.374635,5
+460,Người Khổng Lồ Cuối Cùng,290,Muôn Kiếp Nhân Duyên,0.308338,1
+460,Người Khổng Lồ Cuối Cùng,456,Alpha,0.294904,2
+460,Người Khổng Lồ Cuối Cùng,254,Wicked: Phần 2,0.278426,3
+460,Người Khổng Lồ Cuối Cùng,11,Avatar: Lửa và Tro Tàn,0.268064,4
+460,Người Khổng Lồ Cuối Cùng,41,Cỗ máy chiến tranh,0.25392,5
+461,Et plus si affinités,174,飞驰人生3,1.0,1
+461,Et plus si affinités,378,"Sobriedad, me estás matando",0.905346,2
+461,Et plus si affinités,454,বনলতা এক্সপ্রেস,0.760606,3
+461,Et plus si affinités,453,Một Người Đàn Ông Khác,0.668233,4
+461,Et plus si affinités,263,Vanaveera,0.417844,5
+462,Vùng Đất Câm Lặng: Phần II,64,Thợ săn quỷ Kpop,0.309944,1
+462,Vùng Đất Câm Lặng: Phần II,213,Phù Thủy Tối Thượng: Đa Vũ Trụ Hỗn Loạn,0.291896,2
+462,Vùng Đất Câm Lặng: Phần II,2,Phim Super Mario Thiên Hà,0.28585,3
+462,Vùng Đất Câm Lặng: Phần II,201,Phục Tùng,0.273701,4
+462,Vùng Đất Câm Lặng: Phần II,285,Thời Vận - Luck,0.261469,5
+463,Ngồi Bên Nòng Súng,14,Kẻ Ẩn Dật,0.336503,1
+463,Ngồi Bên Nòng Súng,327,Phi Vụ Cuối Cùng,0.321317,2
+463,Ngồi Bên Nòng Súng,71,Kẻ Phá Vỡ Thế Giới,0.314124,3
+463,Ngồi Bên Nòng Súng,48,Người bảo vệ,0.312185,4
+463,Ngồi Bên Nòng Súng,152,Hành Tinh Cát: Phần Hai,0.306788,5
+464,Quái Vật,344,Sirat: Chuyến Đi Bão Cát,0.40218,1
+464,Quái Vật,319,Thiếu Niên Và Chim Diệc,0.352939,2
+464,Quái Vật,98,Vua David,0.351302,3
+464,Quái Vật,205,Gấu Đỏ Biến Hình,0.326678,4
+464,Quái Vật,300,Shin - Cậu Bé Bút Chì 33: Nóng Bỏng Tay! Những Vũ Công Siêu Cay Kasukabe,0.3242,5
+465,Mượn Hồn Đoạt Xác,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.345652,1
+465,Mượn Hồn Đoạt Xác,5,Michael,0.302595,2
+465,Mượn Hồn Đoạt Xác,337,Điệp Viên 007: Không Phải Lúc Chết,0.249508,3
+465,Mượn Hồn Đoạt Xác,262,Làn Sóng Mới,0.249083,4
+465,Mượn Hồn Đoạt Xác,400,Transformers: Quái Thú Trỗi Dậy,0.242668,5
+466,Nhóc Trùm: Nối Nghiệp Gia Đình,176,Không Còn Lựa Chọn,0.31724,1
+466,Nhóc Trùm: Nối Nghiệp Gia Đình,236,Kế Hoạch Bảo Vệ Gia Đình 2 - The Family Plan 2,0.30736,2
+466,Nhóc Trùm: Nối Nghiệp Gia Đình,38,Tân Nương Khát Tình,0.295685,3
+466,Nhóc Trùm: Nối Nghiệp Gia Đình,474,Beetlejuice: Ma Siêu Quậy,0.290417,4
+466,Nhóc Trùm: Nối Nghiệp Gia Đình,12,"Tuyển Thủ Dê: ""Mùi"" Vị Chiến Thắng",0.277504,5
+467,Dính Lẹo,117,Cú Sốc,0.358789,1
+467,Dính Lẹo,402,Em Yêu,0.326137,2
+467,Dính Lẹo,69,Tên tôi là Agneta,0.32467,3
+467,Dính Lẹo,500,Nơi Tình Yêu Kết Thúc,0.313815,4
+467,Dính Lẹo,113,Con trai của Shakespeare,0.309088,5
+468,Look Back: Liệu Ta Có Dám Nhìn Lại?,167,Gã Điên Báo Thù,0.300741,1
+468,Look Back: Liệu Ta Có Dám Nhìn Lại?,407,Elvis,0.265898,2
+468,Look Back: Liệu Ta Có Dám Nhìn Lại?,388,Joker: Điên Có Đôi,0.261997,3
+468,Look Back: Liệu Ta Có Dám Nhìn Lại?,418,Thảm Họa Chernobyl,0.24074,4
+468,Look Back: Liệu Ta Có Dám Nhìn Lại?,278,Cười 2,0.224171,5
+469,Sagaran,103,Stepdaddy,1.0,1
+469,Sagaran,159,Sundutan,1.0,2
+469,Sagaran,188,Check-In,1.0,3
+469,Sagaran,218,Sarah's Oil,1.0,4
+469,Sagaran,255,Kesong Puti,1.0,5
+470,Bá tước Monte-Cristo,424,Căn Nhà Ký Ức,0.299664,1
+470,Bá tước Monte-Cristo,53,Khá nguy hiểm,0.275321,2
+470,Bá tước Monte-Cristo,125,Robot Hoang Dã,0.273121,3
+470,Bá tước Monte-Cristo,61,Thực Thi Công Lý,0.264763,4
+470,Bá tước Monte-Cristo,225,Võ Sĩ Giác Đấu II,0.256467,5
+471,Mantis,179,Sát Thủ John Wick: Phần 4,0.293879,1
+471,Mantis,248,Normal,0.268292,2
+471,Mantis,404,Ikatan Darah,0.268292,3
+471,Mantis,189,Oscar Shaw,0.265138,4
+471,Mantis,284,Cá Voi Sát Thủ,0.264398,5
+472,Kingsman: Khởi Nguồn,203,Kẻ Vô Danh,0.370247,1
+472,Kingsman: Khởi Nguồn,447,Học Viện Anh Hùng: You're Next,0.349096,2
+472,Kingsman: Khởi Nguồn,267,Cuộc Chiến Tương Lai,0.334946,3
+472,Kingsman: Khởi Nguồn,409,Mật Danh: Kế Toán 2,0.325924,4
+472,Kingsman: Khởi Nguồn,490,Người Sói Tuổi Teen: Bản Điện Ảnh,0.304395,5
+473,Kaiju No.8: Nhiệm Vụ Trinh Sát,258,Quái Vật Dưới Gầm Giường,0.281258,1
+473,Kaiju No.8: Nhiệm Vụ Trinh Sát,168,Nhà Ven Đường,0.265302,2
+473,Kaiju No.8: Nhiệm Vụ Trinh Sát,483,Khách Sạn Huyền Bí: Ma Cà Rồng Biến Hình,0.25857,3
+473,Kaiju No.8: Nhiệm Vụ Trinh Sát,353,Godzilla Minus One,0.254946,4
+473,Kaiju No.8: Nhiệm Vụ Trinh Sát,431,Resident Evil: Quỷ Dữ Trỗi Dậy,0.228364,5
+474,Beetlejuice: Ma Siêu Quậy,138,Một bộ phim Minecraft,0.336092,1
+474,Beetlejuice: Ma Siêu Quậy,85,Tội Đồ,0.315527,2
+474,Beetlejuice: Ma Siêu Quậy,273,Cô Gái Bị Nhốt Dưới Hầm,0.304877,3
+474,Beetlejuice: Ma Siêu Quậy,366,Ngày Thứ Sáu Siêu Kỳ Quái,0.301765,4
+474,Beetlejuice: Ma Siêu Quậy,428,Kẻ Gom Xác,0.296954,5
+475,Paging Mr. Darcy,369,Kentucky Roses,0.801465,1
+475,Paging Mr. Darcy,36,¿Quieres ser mi novia?,0.638893,2
+475,Paging Mr. Darcy,249,¿Quieres ser mi hijo?,0.638893,3
+475,Paging Mr. Darcy,274,లైలా,0.638893,4
+475,Paging Mr. Darcy,363,Solo Mio,0.638893,5
+476,Nhà Búp Bê Của Gabby: Phim Điện Ảnh,459,PAW Patrol: Phim Siêu Đẳng,0.328627,1
+476,Nhà Búp Bê Của Gabby: Phim Điện Ảnh,96,Mật Vụ Ong,0.297771,2
+476,Nhà Búp Bê Của Gabby: Phim Điện Ảnh,222,Lạc Trôi,0.290887,3
+476,Nhà Búp Bê Của Gabby: Phim Điện Ảnh,350,Phim Xì Trum,0.276957,4
+476,Nhà Búp Bê Của Gabby: Phim Điện Ảnh,66,Phi Vụ Thế Kỷ 3: Thoắt Ẩn Thoắt Hiện,0.271263,5
+477,Cô Bé Ma Cà Rồng,441,Quỷ Dữ,0.356202,1
+477,Cô Bé Ma Cà Rồng,346,Lọ Lem Thời Hiện Đại,0.285976,2
+477,Cô Bé Ma Cà Rồng,120,Lửa Địa Ngục,0.282009,3
+477,Cô Bé Ma Cà Rồng,448,Đứa Trẻ Bị Đánh Cắp,0.279115,4
+477,Cô Bé Ma Cà Rồng,273,Cô Gái Bị Nhốt Dưới Hầm,0.27066,5
+478,Mùa Hè Của Luca,300,Shin - Cậu Bé Bút Chì 33: Nóng Bỏng Tay! Những Vũ Công Siêu Cay Kasukabe,0.349014,1
+478,Mùa Hè Của Luca,154,Solo Leveling -reawakening-,0.338512,2
+478,Mùa Hè Của Luca,118,Mùa Săn,0.322527,3
+478,Mùa Hè Của Luca,464,Quái Vật,0.30289,4
+478,Mùa Hè Của Luca,123,Avatar:  Dòng Chảy Của Nước,0.302491,5
+479,"You, Me & Tuscany",36,¿Quieres ser mi novia?,1.0,1
+479,"You, Me & Tuscany",249,¿Quieres ser mi hijo?,1.0,2
+479,"You, Me & Tuscany",274,లైలా,1.0,3
+479,"You, Me & Tuscany",363,Solo Mio,1.0,4
+479,"You, Me & Tuscany",423,யூத்,0.859695,5
+480,Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),144,Clemente,0.558377,1
+480,Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),439,Halina Ni Aliya,0.558377,2
+480,Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),240,Todos los lados de la cama,0.488997,3
+480,Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),301,Obi-Wan Kenobi: Sự Trở Lại Của Jedi,0.439471,4
+480,Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),245,여직원들 : 직장 연애사 3,0.399486,5
+481,Vầng Trăng Máu,204,Nuremberg: Phiên Tòa Lịch Sử,0.388482,1
+481,Vầng Trăng Máu,411,صوت هند رجب,0.37551,2
+481,Vầng Trăng Máu,244,镖人：风起大漠,0.294766,3
+481,Vầng Trăng Máu,436,राजा शिवाजी,0.294766,4
+481,Vầng Trăng Máu,168,Nhà Ven Đường,0.288115,5
+482,One Spoon of Chocolate,190,Hard Matter,0.89042,1
+482,One Spoon of Chocolate,263,Vanaveera,0.875657,2
+482,One Spoon of Chocolate,17,Brothers Under Fire,0.872042,3
+482,One Spoon of Chocolate,10,Venganza,0.871296,4
+482,One Spoon of Chocolate,163,Infiltrate,0.871296,5
+483,Khách Sạn Huyền Bí: Ma Cà Rồng Biến Hình,405,Pinocchio and the Water of Life,0.315799,1
+483,Khách Sạn Huyền Bí: Ma Cà Rồng Biến Hình,259,Tom & Jerry: Chiến La Bàn Kỳ Bí,0.309225,2
+483,Khách Sạn Huyền Bí: Ma Cà Rồng Biến Hình,258,Quái Vật Dưới Gầm Giường,0.288293,3
+483,Khách Sạn Huyền Bí: Ma Cà Rồng Biến Hình,282,Chúng Tôi Đơn Giản Là Gấu,0.268807,4
+483,Khách Sạn Huyền Bí: Ma Cà Rồng Biến Hình,386,"Miraculous World : Tokyo, Stellar Force",0.26681,5
+484,Điện Thoại Đen,409,Mật Danh: Kế Toán 2,0.400032,1
+484,Điện Thoại Đen,184,Điện Thoại Đen 2,0.398661,2
+484,Điện Thoại Đen,105,Cô Dâu!,0.361319,3
+484,Điện Thoại Đen,428,Kẻ Gom Xác,0.342289,4
+484,Điện Thoại Đen,225,Võ Sĩ Giác Đấu II,0.332702,5
+485,İki Dünya Bir Dilek,252,I Swear,0.734462,1
+485,İki Dünya Bir Dilek,6,Твоё сердце будет разбито,0.623201,2
+485,İki Dünya Bir Dilek,127,Дур тачаалын эрэлд,0.623201,3
+485,İki Dünya Bir Dilek,131,Donselya,0.623201,4
+485,İki Dünya Bir Dilek,199,Beauty from Pain,0.623201,5
+486,Tay Đua Cự Phách,244,镖人：风起大漠,0.554103,1
+486,Tay Đua Cự Phách,436,राजा शिवाजी,0.554103,2
+486,Tay Đua Cự Phách,300,Shin - Cậu Bé Bút Chì 33: Nóng Bỏng Tay! Những Vũ Công Siêu Cay Kasukabe,0.443463,3
+486,Tay Đua Cự Phách,399,Ngày Tàn Của Đế Quốc,0.433361,4
+486,Tay Đua Cự Phách,55,Starbright,0.370375,5
+487,Anaconda: Khu Rừng Nguyền Rủa,40,Đụng Độ Siêu Trăn,0.290501,1
+487,Anaconda: Khu Rừng Nguyền Rủa,210,Suicide Squad: Điệp Vụ Cảm Tử,0.289503,2
+487,Anaconda: Khu Rừng Nguyền Rủa,165,Những Kẻ Theo Dõi,0.271746,3
+487,Anaconda: Khu Rừng Nguyền Rủa,374,Khu Chó 51,0.269109,4
+487,Anaconda: Khu Rừng Nguyền Rủa,181,Linh Trưởng,0.253266,5
+488,Phi Vụ Toàn Sao,489,Sinh Vật Huyền Bí: Những Bí Mật của Dumbledore,0.280279,1
+488,Phi Vụ Toàn Sao,21,Tội Phạm 101,0.267511,2
+488,Phi Vụ Toàn Sao,66,Phi Vụ Thế Kỷ 3: Thoắt Ẩn Thoắt Hiện,0.266572,3
+488,Phi Vụ Toàn Sao,29,Xạ Thủ Bắn Tỉa: Vô Tổ Quốc,0.257849,4
+488,Phi Vụ Toàn Sao,32,Balls Up,0.257403,5
+489,Sinh Vật Huyền Bí: Những Bí Mật của Dumbledore,488,Phi Vụ Toàn Sao,0.280279,1
+489,Sinh Vật Huyền Bí: Những Bí Mật của Dumbledore,2,Phim Super Mario Thiên Hà,0.266492,2
+489,Sinh Vật Huyền Bí: Những Bí Mật của Dumbledore,478,Mùa Hè Của Luca,0.256651,3
+489,Sinh Vật Huyền Bí: Những Bí Mật của Dumbledore,491,Giai Điệu Con Tim - CODA,0.249944,4
+489,Sinh Vật Huyền Bí: Những Bí Mật của Dumbledore,119,Wicked,0.242701,5
+490,Người Sói Tuổi Teen: Bản Điện Ảnh,337,Điệp Viên 007: Không Phải Lúc Chết,0.414391,1
+490,Người Sói Tuổi Teen: Bản Điện Ảnh,203,Kẻ Vô Danh,0.398355,2
+490,Người Sói Tuổi Teen: Bản Điện Ảnh,465,Mượn Hồn Đoạt Xác,0.345652,3
+490,Người Sói Tuổi Teen: Bản Điện Ảnh,171,Cruella,0.32943,4
+490,Người Sói Tuổi Teen: Bản Điện Ảnh,105,Cô Dâu!,0.325964,5
+491,Giai Điệu Con Tim - CODA,464,Quái Vật,0.301471,1
+491,Giai Điệu Con Tim - CODA,344,Sirat: Chuyến Đi Bão Cát,0.274307,2
+491,Giai Điệu Con Tim - CODA,474,Beetlejuice: Ma Siêu Quậy,0.262006,3
+491,Giai Điệu Con Tim - CODA,354,Nàng Tiên Cá,0.261193,4
+491,Giai Điệu Con Tim - CODA,6,Твоё сердце будет разбито,0.251789,5
+492,Thế giới của tình yêu,500,Nơi Tình Yêu Kết Thúc,0.299749,1
+492,Thế giới của tình yêu,113,Con trai của Shakespeare,0.28675,2
+492,Thế giới của tình yêu,463,Ngồi Bên Nòng Súng,0.285842,3
+492,Thế giới của tình yêu,474,Beetlejuice: Ma Siêu Quậy,0.280326,4
+492,Thế giới của tình yêu,273,Cô Gái Bị Nhốt Dưới Hầm,0.259507,5
+493,蜂蜜的针,6,Твоё сердце будет разбито,1.0,1
+493,蜂蜜的针,127,Дур тачаалын эрэлд,1.0,2
+493,蜂蜜的针,131,Donselya,1.0,3
+493,蜂蜜的针,199,Beauty from Pain,1.0,4
+493,蜂蜜的针,232,Tayuan,1.0,5
+494,Thợ Săn Cổ Vật,154,Solo Leveling -reawakening-,0.297705,1
+494,Thợ Săn Cổ Vật,257,Kraven: Thợ Săn Thủ Lĩnh,0.264036,2
+494,Thợ Săn Cổ Vật,111,Chainsaw Man - The Movie: Chương Reze,0.253955,3
+494,Thợ Săn Cổ Vật,383,Mật Mã Đỏ,0.252201,4
+494,Thợ Săn Cổ Vật,128,Hành Trình Của Moana 2,0.246307,5
+495,Colorful Stage! Một Miku Không Thể Hát,408,Transformers Một,0.219799,1
+495,Colorful Stage! Một Miku Không Thể Hát,278,Cười 2,0.193624,2
+495,Colorful Stage! Một Miku Không Thể Hát,344,Sirat: Chuyến Đi Bão Cát,0.185076,3
+495,Colorful Stage! Một Miku Không Thể Hát,152,Hành Tinh Cát: Phần Hai,0.18351,4
+495,Colorful Stage! Một Miku Không Thể Hát,289,Cuộc Sống Nhiệm Màu,0.183384,5
+496,Play Dead,25,Insidious Inferno,1.0,1
+496,Play Dead,89,He Sees You When You're Sleeping,1.0,2
+496,Play Dead,124,Conspiração Fatal,1.0,3
+496,Play Dead,305,Deep Water,0.802759,4
+496,Play Dead,288,ข้างบ้าน,0.793854,5
+497,Argylle: Siêu Điệp Viên,362,Garfield - Mèo Béo Siêu Quậy,0.354331,1
+497,Argylle: Siêu Điệp Viên,44,Sát Nhân Giấu Mặt: Chương 3,0.239427,2
+497,Argylle: Siêu Điệp Viên,185,Quá Nhanh Quá Nguy Hiểm 10,0.234967,3
+497,Argylle: Siêu Điệp Viên,65,Hokum,0.219177,4
+497,Argylle: Siêu Điệp Viên,270,Kẻ Thế Thân,0.216373,5
+498,Ác Quỷ Ma Sơ II,111,Chainsaw Man - The Movie: Chương Reze,0.30376,1
+498,Ác Quỷ Ma Sơ II,313,Tội Lỗi: London,0.276914,2
+498,Ác Quỷ Ma Sơ II,397,Thanh Gươm Diệt Quỷ: Chuyến Tàu Vô Tận,0.273749,3
+498,Ác Quỷ Ma Sơ II,184,Điện Thoại Đen 2,0.265772,4
+498,Ác Quỷ Ma Sơ II,402,Em Yêu,0.259093,5
+499,Qua Ô Cửa Sổ,104,Bạn cùng phòng,0.561231,1
+499,Qua Ô Cửa Sổ,359,Ám Ảnh Kinh Hoàng: Ma Xui Quỷ Khiến,0.328507,2
+499,Qua Ô Cửa Sổ,295,Kẻ Đồng Hành,0.257795,3
+499,Qua Ô Cửa Sổ,423,யூத்,0.245428,4
+499,Qua Ô Cửa Sổ,35,Cảnh ăn tiền: Câu chuyện về Pornhub,0.232327,5
+500,Nơi Tình Yêu Kết Thúc,402,Em Yêu,0.450641,1
+500,Nơi Tình Yêu Kết Thúc,186,Lỗi Tại Anh,0.358756,2
+500,Nơi Tình Yêu Kết Thúc,171,Cruella,0.324802,3
+500,Nơi Tình Yêu Kết Thúc,254,Wicked: Phần 2,0.322413,4
+500,Nơi Tình Yêu Kết Thúc,467,Dính Lẹo,0.313815,5

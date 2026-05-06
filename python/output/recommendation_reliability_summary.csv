@@ -1,0 +1,2 @@
+﻿movie_count,tfidf_feature_count,top_k_evaluated,avg_top1_cosine,avg_topk_cosine,avg_confidence_score,high_confidence_ratio,pairwise_cosine_mean,pairwise_cosine_std,pairwise_cosine_p90
+500,500,5,0.505094,0.444688,0.363151,0.34,0.107513,0.092376,0.202768
